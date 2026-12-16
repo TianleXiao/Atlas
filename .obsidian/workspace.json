@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "working capital",
+                "query": "mass",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -76,7 +76,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -199,7 +200,7 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "e21ce7b242c5bc27",
+  "active": "e1c3bc49e54783d1",
   "lastOpenFiles": [
     "Humanities/Buffett-Business/Business 3.4.5.md",
     "Humanities/Buffett-Business/Business 3.4.4.md",
