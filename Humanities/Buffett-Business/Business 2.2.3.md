@@ -1,5 +1,7 @@
 ## Centralization And Decentralization
-![[ec11185d32627d6d518f500caf468a1e.jpg]]
+
+![[ec11185d32627d6d518f500caf468a1e.jpg|560]]
+
 - In a centralized structure, decision-making is made by senior management team without consultation with other members of the organization.
 - In a decentralized structures, decision-making authority and responsibility is shared with others.
   - Departments or regional offices might be empowered to make decisions on behalf of the overall organization.
@@ -7,7 +9,9 @@
 
 ---
 ## Centralization
-![[a2d974c5605dce2ffa6f4d3fe55184ab.jpg]]
+
+![[a2d974c5605dce2ffa6f4d3fe55184ab.jpg|560]]
+
 Advantages
 - Avoid decision-making: no need to consult staffs for opinions
 - Better control: managers can have a better overview and tighter control of what is happening in their organisations.
@@ -21,7 +25,9 @@ Disadvantages
 
 ---
 ## Organisational Chart By Function And By Product
-![[da2f22ac9c3c61fbd0309c0ee4d1b24a.jpg]]
+
+![[da2f22ac9c3c61fbd0309c0ee4d1b24a.jpg|560]]
+
 ORGANISATIONAL CHART BY FUNCTION
 - CEO
   - Marketing Director
@@ -43,7 +49,9 @@ Organization by product means structuring a workforce according to the goods or 
 
 ---
 ## Organisational Chart By Region
-![[0ff01b8b397d7302e111da30da5ed422.jpg]]
+
+![[0ff01b8b397d7302e111da30da5ed422.jpg|560]]
+
 ORGANISATIONAL CHART BY REGION
 - Director General (IBO)
   - The Americas

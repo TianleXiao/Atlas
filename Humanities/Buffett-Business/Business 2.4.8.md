@@ -1,5 +1,7 @@
 ## Internal Recruitment
-![[20261123_134353.jpg]]
+
+![[20261123_134353.jpg|560]]
+
 Internal recruitment
 
 Internal recruitment is the process of filling out a vacant post with someone already employed in the business.
@@ -18,7 +20,9 @@ Disadvantages:
 
 ---
 ## External Recruitment
-![[20261123_134947.jpg]]
+
+![[20261123_134947.jpg|560]]
+
 External recruitment
 
 Methods include:
@@ -41,7 +45,9 @@ Disadvantages:
 
 ---
 ## Financial Rewards: Hourly Wage Rate
-![[20261123_135607.jpg]]
+
+![[20261123_135607.jpg|560]]
+
 Financial rewards: hourly wage rate
 
 Hourly wage rate / time rate: pay per hour.

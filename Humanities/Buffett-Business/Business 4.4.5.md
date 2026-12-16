@@ -1,6 +1,9 @@
 ## Observations advantages
-![[pic_20260605111514_0.jpg]]
-![[pic_20260605113357_0.jpg]]
+
+![[pic_20260605111514_0.jpg|560]]
+
+![[pic_20260605113357_0.jpg|560]]
+
 - Observations are not reliant on the willingness of people to participate in market research, unlike with surveys and interviews.
 - Observations can obtain information that people are unwilling or unable to provide.
 - Results are likely to be accurate, realistic and representative as behaviours are monitored. In any case, observations tend to be more objective than interviews or surveys as bias is largely removed.
@@ -18,14 +21,18 @@ Information available on the internet
 
 ---
 ## Methods of secondary research
-![[e95865e3b8fbf2213372ee18912aed1c.jpg]]
+
+![[e95865e3b8fbf2213372ee18912aed1c.jpg|560]]
+
 - Government & non-government agencies
 - Public libraries
 - Educational institutions
 
 ---
 ## Market analyses
-![[bca38b6a4651adc162aa4bf8110e4fe2.jpg]]
+
+![[bca38b6a4651adc162aa4bf8110e4fe2.jpg|560]]
+
 A market analysis report contains data and information about a particular product, market or industry. The market research information might include up-to-date data such as market size, market growth, and information on competitors.
 Examples of such sources include: Business Insider, Statista, Euromonitor, Eurostat, Datamonitor and Nielsen.
 **Market research report**

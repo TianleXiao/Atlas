@@ -1,6 +1,9 @@
 ## Market orientation vs product orientation
-![[2d17288f6d32c3d8a5fee2c3f4418830.jpg]]
-![[caa70c51d07666110f56bd3dfcc70ccd.jpg]]
+
+![[2d17288f6d32c3d8a5fee2c3f4418830.jpg|560]]
+
+![[caa70c51d07666110f56bd3dfcc70ccd.jpg|560]]
+
 - Table 4.1.1 Comparison of market orientation and product orientation
 | Market orientation                             | Product orientation                                                                               |
 | ---------------------------------------------- | ------------------------------------------------------------------------------------------------- |
@@ -11,14 +14,18 @@
 
 ---
 ## Market growth
-![[da3ef7902acd197dfd2422860ac5fd04.jpg]]
+
+![[da3ef7902acd197dfd2422860ac5fd04.jpg|560]]
+
 Market growth refers to an increase in the size of a market, usually measured by the rise in total sales revenue of the market or industry. Market growth is also a business objective.
 Growth is generally beneficial for a business (such as the IBO) as it gains from an increase in sales revenue and profits. However, an increase in the demand for a particular good or service also attracts new suppliers (such as publishers of IB textbooks and digital resources) due to the potential to earn a share of the higher sales revenue and profits.
 The chart hereby shows the number of final year candidates that took the DP Business Management examinations from 2005 to 2021 (May and November centres). The numbers represent outstanding market growth of 752% during the period shown.
 
 ---
 ## Market growth
-![[aea4cc6b56f79ff46483b23a09c73087.jpg]]
+
+![[aea4cc6b56f79ff46483b23a09c73087.jpg|560]]
+
 | Year         | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | ------------ | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | Sales ($ tr) | 0.32 | 0.35 | 0.36 | 0.39 | 0.4  | 0.42 | 0.45 | 0.42 | 0.48 |
@@ -33,7 +40,9 @@ If the market growth rate is positive, it means the market size is growing. An e
 
 ---
 ## Worked examples
-![[2ac7f6d40de5013fa8bf9fc85fcd1182.jpg]]
+
+![[2ac7f6d40de5013fa8bf9fc85fcd1182.jpg|560]]
+
 1. Calculate the market growth in the market for candidates studying IB Diploma Business Management based on the following figures. [2 marks]
 $$
 32,773 - 3,622 = 27,239

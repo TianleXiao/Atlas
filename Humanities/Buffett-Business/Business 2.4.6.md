@@ -1,5 +1,7 @@
 ## Vroom's Expectancy Theory of Motivation
-![[c6e445ce8142d9428a0d3fd048922f7e.jpg]]
+
+![[c6e445ce8142d9428a0d3fd048922f7e.jpg|560]]
+
 Vroom's Expectancy Theory of Motivation (1964)
 
 M = E x I x V
@@ -16,7 +18,9 @@ Expectancy x Instrumentality x Valence = Motivation
 
 ---
 ## Employee Turnover: Causes and Costs
-![[38bab8c8fb9565714cb7a70c6f2010c6.jpg]]
+
+![[38bab8c8fb9565714cb7a70c6f2010c6.jpg|560]]
+
 Employee turnover
 
 Beyond retaining talented and capable workers, businesses should take a keen interest in the recruitment process in employee retention, if only to avoid the staggering costs of employee turnover.
@@ -32,7 +36,9 @@ Employee turnover cost as annual direct cost of turnover: $5,500 COST OF TURNOVE
 
 ---
 ## Performance Appraisal and Its Objectives
-![[e1d7642a10933738d0ac0223b21e308e.jpg]]
+
+![[e1d7642a10933738d0ac0223b21e308e.jpg|560]]
+
 Appraisal
 
 Performance management is a continuous process involving the planning, monitoring, reviewing and mentoring of employees in order to enhance their performance at work.
@@ -45,7 +51,9 @@ Appraisal: assessment of an individual's performance in line with his/her job de
 
 ---
 ## Appraisal: Objectives and Outcomes
-![[e5114240218210d172ffda1f302ac34b.jpg]]
+
+![[e5114240218210d172ffda1f302ac34b.jpg|560]]
+
 Appraisal objectives:
 - Assess and record an employee's performance in line with his/her job description and targets.
 - Assist staff in reflecting on their performance at work.

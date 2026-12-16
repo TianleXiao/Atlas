@@ -1,5 +1,6 @@
 ## Elkington's Triple Bottom Line
-![[8a04de9ef31967ef93e28009de916aa6.jpg]]
+
+![[8a04de9ef31967ef93e28009de916aa6.jpg|430]]
 
 ---
 ## CSR
@@ -30,7 +31,9 @@ A firm’s objectives don’t remain the same forever. As market situations chan
 
 ---
 ## SWOT Analysis
-![[0bcb513e40977873920b56fff1cb5b2f.png]]
+
+![[0bcb513e40977873920b56fff1cb5b2f.png|560]]
+
 SWOT analysis is a situational decision-making tool. It's an acronym for Strengths, Weaknesses, Opportunities, and Threats.
 It can be used to assess the current situation of a business by considering both internal and relevant external factors.
 

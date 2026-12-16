@@ -1,5 +1,7 @@
 ## Branding
-![[711b9f07999ec199526255f220e3c098.jpg]]
+
+![[711b9f07999ec199526255f220e3c098.jpg|560]]
+
 **Branding is a marketing technique used to give a product or business a unique name or identity.**
 Examples include: Amazon, Lego, IKEA, Apple, McDonald's, Nintendo, and BMW.
 
@@ -11,7 +13,9 @@ Examples include: Amazon, Lego, IKEA, Apple, McDonald's, Nintendo, and BMW.
 
 ---
 ## Aspects of branding include:
-![[3d596bcef03292753af457a5317db661.jpg]]
+
+![[3d596bcef03292753af457a5317db661.jpg|560]]
+
 - **brand awareness,**
 - **brand development,**
 - **brand loyalty, and**
@@ -19,7 +23,9 @@ Examples include: Amazon, Lego, IKEA, Apple, McDonald's, Nintendo, and BMW.
 
 ---
 ## The Role Of Branding
-![[95119650fb648fd9d329e91be535ed9e.jpg]]
+
+![[95119650fb648fd9d329e91be535ed9e.jpg|560]]
+
 "It takes 20 years to build a reputation and five minutes to ruin it. If you think about that, you'll do things differently."
 - Warren Buffett (b. 1930), CEO of Berkshire Hathaway
 The role, or purpose, of branding includes:
@@ -32,7 +38,9 @@ A good brand name (good brand reputation) helps an organization to gain or susta
 
 ---
 ## Brand Development
-![[1297d2e10aecaa6b9cb0015ff8873674.jpg]]
+
+![[1297d2e10aecaa6b9cb0015ff8873674.jpg|560]]
+
 "A product can be quickly outdated, but a successful brand is timeless."
 - Stephen King (b. 1947), author
 Brand development is part of a firm's marketing strategy in communicating the value of a brand and what the brand stands for. It is ultimately about building sales by making more people attracted to the brand.

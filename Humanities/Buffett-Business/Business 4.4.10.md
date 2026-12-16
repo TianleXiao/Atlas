@@ -1,20 +1,27 @@
 ## Random sampling
-![[a22d9bbe77edd7ba8f55362fcbe46a02.jpg]]
-![[ee4210321f3f8fc323b9435842ed4013.jpg]]
+
+![[a22d9bbe77edd7ba8f55362fcbe46a02.jpg|560]]
+
+![[ee4210321f3f8fc323b9435842ed4013.jpg|560]]
+
 As the name suggests, researchers using random sampling select anyone in the population for market research. It is based on an arbitrary method, allowing all respondents the same equal chance of being selected.
 To avoid or minimise potential bias, a variation is to use a systematic method, such as sampling every nth person from a list. This can improve the randomizing in order to get a good mix of participants, and therefore more representative views.
 For example, if a sample of 20 employees are needed to gather some feedback, then a list of all workers could be entered into a random name generator, with the first 20 names listed being selected for interviews to determine their opinions on work-related matters.
 
 ---
 ## Random sampling advantages
-![[5b2e923b97cce27bef1c001a5693f19f.jpg]]
+
+![[5b2e923b97cce27bef1c001a5693f19f.jpg|560]]
+
 - Results are, in theory, random as everyone in the population has an equal chance of being selected for research.
 - Results are therefore (in theory) free from researcher bias and sampling errors, so are more likely to be accurate and representative.
 - It is a quick and simple method of sampling, particularly if research participants are freely available.
 
 ---
 ## Random sampling disadvantages
-![[a0048765c7380cec509f775ae1b31f0d.jpg]]
+
+![[a0048765c7380cec509f775ae1b31f0d.jpg|560]]
+
 - Random sampling only tends to work well if members of a population are likely to have similar views or characteristics.
 - The sample, being just random, could be very skewed, so is not necessarily representative of the population.
 - The sample needs to be large enough to generate results consistent with the opinions and views of the target population, but this can be time consuming and costly to implement.

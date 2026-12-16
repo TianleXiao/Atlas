@@ -1,6 +1,9 @@
 ## Television Advertising
-![[24cb1c9bcc981ff8559bfcec5728e7e4.jpg]]
-![[183fbf3e9e5e53b792392353de3c964e.jpg]]
+
+![[24cb1c9bcc981ff8559bfcec5728e7e4.jpg|560]]
+
+![[183fbf3e9e5e53b792392353de3c964e.jpg|560]]
+
 **Advantages—**
 - It exploits the power of combining sound and moving images to convey very powerful messages to viewers.
 **Disadvantages—**
@@ -10,7 +13,9 @@
 
 ---
 ## Radio Advertising
-![[d104416fcca540c528a4431bf6e937ae.jpg]]
+
+![[d104416fcca540c528a4431bf6e937ae.jpg|560]]
+
 **Advantages—**
 Radio advertising is able to reach a very large audience yet it is significantly cheaper than TV advertising.
 Radio listeners are exposed to promotional campaigns whilst they continue to do other things, such as driving, eating a meal, working, etc.
@@ -20,7 +25,9 @@ Audiences have lower attention levels compared with TV advertisements.
 
 ---
 ## Cinemas
-![[6cb21386f57348b4acfb387af5929c9a.jpg]]
+
+![[6cb21386f57348b4acfb387af5929c9a.jpg|560]]
+
 **Advantages—**
 Statistics show growing visitor numbers at cinemas around the world.
 Audiences can be directly targeted. Promotion can be tailored to the specific market segments.

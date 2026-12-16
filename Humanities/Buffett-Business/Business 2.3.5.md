@@ -1,5 +1,7 @@
 ## Activity - Leadership Style
-![[32356dd702195c750401a46df3364dd7.jpg]]
+
+![[32356dd702195c750401a46df3364dd7.jpg|560]]
+
 - 4. A business that operates in a market where competitors are constantly changing their marketing decisions.
   - More autocratic than democratic
 - 5. The Research and Development of a games softs design company.
@@ -9,7 +11,9 @@
 
 ---
 ## Managers vs Leaders
-![[8618c552d2121bf7d07ea5eab2f7dc23.jpg]]
+
+![[8618c552d2121bf7d07ea5eab2f7dc23.jpg|560]]
+
 | Manager | Leaders |
 | --- | --- |
 | Do things right (achieve goals) | Do the right thing (sets goals) |
@@ -29,7 +33,9 @@
 
 ---
 ## Effective Leadership Style
-![[c2070723b29cdf793afab7aaa7474d39.jpg]]
+
+![[c2070723b29cdf793afab7aaa7474d39.jpg|560]]
+
 Whether a leadership style will be effective will depend on several factors such as:
 - The traits, personality and experiences of the manager or leader
 - The level of skills, experience, motivation and confidence of the employees
@@ -39,7 +45,9 @@ Whether a leadership style will be effective will depend on several factors such
 
 ---
 ## Management vs Leadership
-![[9ff67bbde8858764fe6c5e4924325279.jpg]]
+
+![[9ff67bbde8858764fe6c5e4924325279.jpg|560]]
+
 Management
 - Deal with tactical decisions (task-orientated)
 - Deal with how and when questions (day-to-day problems)

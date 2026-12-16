@@ -1,12 +1,17 @@
 ## Dealing with cash flow problems
-![[00c896fc349b9b723bf1fc8bb696c198.jpg]]
-![[6958874896b72e3a63e5b74173dbedee.jpg]]
+
+![[00c896fc349b9b723bf1fc8bb696c198.jpg|560]]
+
+![[6958874896b72e3a63e5b74173dbedee.jpg|560]]
+
 There are three general ways for an organization to improve its cash flow position:
 strategies to reduce cash outflows, strategies to increase cash inflows, and strategies that seek additional sources of finance.
 
 ---
 ## Strategies to reduce cash outflows
-![[pic_20260413102401_0.jpg]]
+
+![[pic_20260413102401_0.jpg|560]]
+
 - **Possible strategies to reduce cash outflows include:**
   - Negotiate with creditors and suppliers to improve trade credit terms. Securing a longer credit period helps to delay cash outflows.
   - Pay for purchases of goods and services on trade credit, rather than using cash/immediate payments.
@@ -24,7 +29,9 @@ strategies to reduce cash outflows, strategies to increase cash inflows, and str
 
 ---
 ## Visual elements:
-![[pic_20260413103443_0.jpg]]
+
+![[pic_20260413103443_0.jpg|560]]
+
 - **Top left**: A stack of coins with a hand holding a coin, symbolizing money.
 - **Top right**: A cartoon character climbing a ladder labeled "10% OFF" and "25% OFF".
 - **Bottom right**: A group of people standing around a table with a large bag of money, indicating savings or financial gain.

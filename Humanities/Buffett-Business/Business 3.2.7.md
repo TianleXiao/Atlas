@@ -11,7 +11,9 @@
 
 ---
 ## The Benefits and Drawbacks of the Major Sources of Finance.
-![[7.png]]
+
+![[7.png|260]]
+
 Table 3.2.3 Advantages and disadvantages of the major sources of finance
 | Source of finance | Advantages | Disadvantages |
 | --- | --- | --- |

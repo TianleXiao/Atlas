@@ -1,5 +1,6 @@
 ## Qualitative vs quantitative research
-![[ab000281bd5e39b443f523bef22e430a.jpg]]
+
+![[ab000281bd5e39b443f523bef22e430a.jpg|560]]
 
 ---
 ## Qualitative research
@@ -12,7 +13,9 @@
 
 ---
 ## Quantitative research
-![[849dbe5c8305f10b4cecc06164f119ac.jpg]]
+
+![[849dbe5c8305f10b4cecc06164f119ac.jpg|560]]
+
 - Addresses the "what" (closed and quantifiable) questions
 - Generally easier to collect, collate and interpret quantitative research results
 - Helps researchers to identify trends and correlations in order to inform their marketing strategies
@@ -22,7 +25,9 @@
 
 ---
 ## Sampling
-![[a94f2bf7021da30b55382cc250c50bc5.jpg]]
+
+![[a94f2bf7021da30b55382cc250c50bc5.jpg|560]]
+
 A sample refers to the proportion or subgroup of the population selected for market research purposes.
 There are three sampling methods that can be used:
 - **Quota**
@@ -33,7 +38,9 @@ There are three sampling methods that can be used:
 
 ---
 ## Quota sampling advantages
-![[a510886c7b354494d84ee7318cd5f4ab.jpg]]
+
+![[a510886c7b354494d84ee7318cd5f4ab.jpg|560]]
+
 - It is suitable when researchers want to detect possible relationships between sub-groups.
 - It enables researchers to investigate particular traits (characteristics) of a certain sub-group in order to improve its marketing strategies.
 - The researcher has control of who is included in the sample.

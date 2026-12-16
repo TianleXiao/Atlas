@@ -1,7 +1,11 @@
 ## Cost-Plus Pricing Disadvs
-![[5ef22f46cb9d78eb5b69c74dd20829b5.jpg]]
-![[b25b17d6ac620663cffbdaf27abd12e5.jpg]]
-![[36749e52fe77b24145f6278c50881c57.jpg]]
+
+![[5ef22f46cb9d78eb5b69c74dd20829b5.jpg|560]]
+
+![[b25b17d6ac620663cffbdaf27abd12e5.jpg|560]]
+
+![[36749e52fe77b24145f6278c50881c57.jpg|560]]
+
 - It ignores prices being charged by competitors, including those that charge a much lower price.
 - It can give firms very few incentives to reduce costs.
 - It does not directly consider the needs of customers when the price is set.
@@ -11,7 +15,9 @@ Netflix, when it first started out as a DVD rental service, used penetration pri
 
 ---
 ## Penetration Pricing Advs
-![[0054b8c1ef5a558387b29aa31c8cf550.jpg]]
+
+![[0054b8c1ef5a558387b29aa31c8cf550.jpg|560]]
+
 - Allows a business to enter a market and/or to launch a new product into an existing market, acquiring brand recognition rapidly.
 - It can discourage other firms from entering the industry due to the low prices and low profit margins.
 - Lower prices can give the business a price advantage over its competitors, thus leading to high sales and gaining market share.

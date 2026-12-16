@@ -4,7 +4,9 @@
 
 ---
 ## Internal VS External Stakeholders
-![[286dc4357a589314600562d009938e8e.jpg]]
+
+![[286dc4357a589314600562d009938e8e.jpg|560]]
+
 + Stakeholders are groups or individuals who have a vested interest in a business.
 
 ---

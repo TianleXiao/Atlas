@@ -1,5 +1,7 @@
 # Cash vs cash flow
-![[258085cec68fdb80a0fbd0bd2d5099da.jpg]]
+
+![[258085cec68fdb80a0fbd0bd2d5099da.jpg|560]]
+
 # Cash vs cash flow
 Cash is a business's most liquid asset – it is notes and coins held in hand/in a safe as well as funds held in the business's bank accounts.
 Cash flow refers to the movement of a business organization's cash inflows (cash received from the sale of goods and/or services) and cash outflows (used to pay for the costs of running the business).
@@ -7,12 +9,16 @@ Cash flow forecasting and cash flow statements are often used to measure the fin
 
 ---
 ## Cash flow statement
-![[21bdd1418efd3a3f5162964cd1acd563.jpg]]
+
+![[21bdd1418efd3a3f5162964cd1acd563.jpg|560]]
+
 A financial statement that aggregates a company's cash inflows and outflows from operations, investing, and financing over a set period of time.
 
 ---
 ## Profit vs cash flow
-![[28dd225811155f7eaaf7f58e35fea984.jpg]]
+
+![[28dd225811155f7eaaf7f58e35fea984.jpg|560]]
+
 Cash flow is the movement of cash into and out of a business over a period of time.
 Profit is the value of sales revenue after all costs have been accounted for.
 Remember the good old formula: Profit = Sales revenue - Total costs
@@ -27,7 +33,9 @@ Remember the good old formula: Profit = Sales revenue - Total costs
 
 ---
 ## Tesla’s race towards profitability
-![[38b5b510d557c464d618c7d55237033e.jpg]]
+
+![[38b5b510d557c464d618c7d55237033e.jpg|560]]
+
 **Example: Tesla**
 For example, both Amazon and Netflix took about 7 years of operation before becoming profitable. Tesla took just a little longer and did not reach break-even until 2020.
 → It is therefore more important to pay attention to the firm’s cash flow than to profit in the early stages. Ultimately, a business must have sufficient cash flow to continue operating, whether it is profitable or not.

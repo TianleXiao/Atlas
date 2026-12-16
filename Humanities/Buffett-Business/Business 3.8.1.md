@@ -1,6 +1,9 @@
 ## Investment appraisal
-![[051460bea5ebc6b54743ad44c33ab972.jpg]]
-![[9b0ae277bb793e5dc279fa0eed84e41e.jpg]]
+
+![[051460bea5ebc6b54743ad44c33ab972.jpg|560]]
+
+![[9b0ae277bb793e5dc279fa0eed84e41e.jpg|560]]
+
 The learning outcomes (or assessment objectives) for this section are:
 - Investment opportunities using payback period
 - Investment opportunities using average rate of return or ARR
@@ -9,14 +12,18 @@ The learning outcomes (or assessment objectives) for this section are:
 
 ---
 ## The importance of investment decisions
-![[03b65d43d00c947c4852cd6923061b59.jpg]]
+
+![[03b65d43d00c947c4852cd6923061b59.jpg|560]]
+
 - Along with Steve Wozniak and Steve Jobs, Ronald Wayne co-founded Apple. Ronald Wayne sold his shares for only $800 after just 12 days with the company. He had a 10% stake in the company, which would be worth over $200 billion today (with Apple's valuation being around $2 trillion). This could have made Wayne one of the top 5 richest people on the planet.
 - In 1999, a web portal company called Excite passed on the offer to buy Google for $1 million. According to Forbes, Google now has a market valuation of around $1 trillion.
 - Blockbuster refused a partnership proposal made by Netflix back in 2000. Blockbuster went bankrupt in 2011. At the start of 2021, Netflix had more than 200 million paid subscribers. The company had sales revenues in excess of $25 billion in 2020 – or more than $68.49 million per day.
 
 ---
 ## Investing or not investing?
-![[26cdc3d25d096a918d705444d1a439b9.jpg]]
+
+![[26cdc3d25d096a918d705444d1a439b9.jpg|560]]
+
 **Investment refers to the capital expenditure of a business (i.e. the purchase of fixed assets or a business venture by acquisition/takeover) with the intention of a financial return on the investment in the future.**
 The essential questions that managers need to ask regarding any investment are:
 - What are the financial costs of the investment?

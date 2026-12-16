@@ -1,6 +1,9 @@
 ## Dynamic Pricing
-![[44a42b5299a31e2c64dcd6aec616becd.jpg]]
-![[9ee54ea162e2ec459d0cfbfcdcdc42c6.jpg]]
+
+![[44a42b5299a31e2c64dcd6aec616becd.jpg|560]]
+
+![[9ee54ea162e2ec459d0cfbfcdcdc42c6.jpg|560]]
+
 Dynamic pricing is a pricing method that strives to determine the optimum price at different periods of time. Prices are based on the ability and willingness of customers to pay at a specific time for a good or service. Dynamic pricing (often referred to as surge pricing or time-based pricing) is flexible and based on real-time data that reflect changing market conditions.
 For example, all major airlines use dynamic pricing to set ticket prices. When customers try to book a seat on a flight, the price might depend on numerous factors, such as:
 - how many seats are left on that particular flight (the price tends to increase with fewer available seats)
@@ -9,7 +12,9 @@ For example, all major airlines use dynamic pricing to set ticket prices. When c
 
 ---
 ## Dynamic Pricing Advs
-![[b059d79b5875fe1ceab1f52dc4388c6a.jpg]]
+
+![[b059d79b5875fe1ceab1f52dc4388c6a.jpg|560]]
+
 - Businesses that use dynamic (surge) pricing can increase sales revenue by capturing the willingness of customers to pay more during peak periods.
 - Without dynamic pricing, it may be harder to incentivize business to supply their services, such as trying to catch a taxi during off-peak times when taxi drivers are less willing to work.
 - Dynamic pricing enables customers to avoid queues (caused by excess demand) and surpluses (caused by excess supply).
@@ -17,7 +22,9 @@ For example, all major airlines use dynamic pricing to set ticket prices. When c
 
 ---
 ## Dynamic Pricing Disadvs
-![[b9c883317cf294b14ac28c6cacc36152 1.jpg]]
+
+![[b9c883317cf294b14ac28c6cacc36152 1.jpg|560]]
+
 - Consumers who are charged higher prices may feel disgruntled (ripped off or cheated).
 - Surge pricing is often associated with being unethical as it is perceived to exploit customers, such as pharmaceutical companies charging higher prices during a major pandemic.
 - It can be time-consuming for customers to have to spend time finding the best deals/prices.

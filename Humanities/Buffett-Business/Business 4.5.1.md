@@ -1,6 +1,9 @@
 ## The 7 ps of the marketing mix
-![[3401a8f259c7c443a92c6637156b442d.jpg]]
-![[405a7394adfdb1eb4a29d9e62a24a8da.png]]
+
+![[3401a8f259c7c443a92c6637156b442d.jpg|560]]
+
+![[405a7394adfdb1eb4a29d9e62a24a8da.png|560]]
+
 ## The 7 ps of the marketing mix
 + The marketing mix is a term coined by Jerome McCarthy (1964), originally used to describe the four key components of marketing physical goods: product, price, promotion and place.
 + Bernard H. Booms and Mary J. Bitner (1981) added an extra 3 Ps to the marketing mix to cover the marketing of intangible services: people, processes and physical evidence.
@@ -15,7 +18,9 @@ This is the largest section of the IB Business Management syllabus, focusing on 
 
 ---
 ## The 7 ps of the marketing mix
-![[85e94833de664facce1b7b893f4c5ebc.jpg]]
+
+![[85e94833de664facce1b7b893f4c5ebc.jpg|560]]
+
 01 Product
 - Design
 - Technology
@@ -59,7 +64,9 @@ This is the largest section of the IB Business Management syllabus, focusing on 
 
 ---
 ## Why is product vital in the marketing mix?
-![[3f4616846debc6ffc770949164a8a4bf.jpg]]
+
+![[3f4616846debc6ffc770949164a8a4bf.jpg|560]]
+
 + "The best advert is a good product" – Professor Alan H. Meyer
 + "Advertising and promotion alone will not sustain a bad product or a product that is not right for the times." – From 'Made in Japan' by Akio Morita, co-founder of Sony
 + "It is not the employer who pays wages – he only handles the money. It is the product who pays the wages." – Henry Ford (1863–1947), Founder of the Ford Motor Company

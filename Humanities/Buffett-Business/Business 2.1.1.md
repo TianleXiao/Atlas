@@ -1,10 +1,14 @@
 ## Human Resources Management
-![[Pasted image 20261020092947.png]]
+
+![[Pasted image 20261020092947.png|560]]
+
 Human Resources Management
 
 ---
 ## Intro to HRM
-![[Pasted image 20261020093007.png]]
+
+![[Pasted image 20261020093007.png|560]]
+
 "The world is moving at a tremendous rate. Going no one knows where. We must prepare our children, not for the world of the past. Not for our world. But for their world. The world of the future."
 - John Dewey (1859 - 1952), American philosopher, psychologist, and educational reformer
 Human resource management (HRM) is a broad term used to describe the overall management of an organization's workforce. This includes roles such as attracting, selecting, training, assessing, motivating, rewarding, and retaining employees.
@@ -14,7 +18,9 @@ HR managers play a vital role in ensuring that the right people in the right num
 
 ---
 ## HRM Functions
-![[Pasted image 20261020093030.png]]
+
+![[Pasted image 20261020093030.png|560]]
+
 Human resource management involves numerous roles or functions, which include:
 - Recruitment - hiring the right number of appropriately qualified and suitable workers at the right times to fill job vacancies.
 - Induction - training for new employees to get acclimatized with the norms and operations of the organization.
@@ -28,7 +34,9 @@ Human resource management involves numerous roles or functions, which include:
 
 ---
 ## Amazon Layoffs
-![[Pasted image 20261020093051.png]]
+
+![[Pasted image 20261020093051.png|560]]
+
 Layoffs Reach Amazon After Years of Unabashed Growth
 Number of Amazon employees worldwide at the end of the respective period*
 Chart labels:

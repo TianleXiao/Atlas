@@ -1,5 +1,7 @@
 ## Tannenbaum-Schmidt Continuum
-![[5cfffd30612e06b4149aaf4456e71d0f.jpg]]
+
+![[5cfffd30612e06b4149aaf4456e71d0f.jpg|560]]
+
 TANNENBAUM-SCHMIDT CONTINUUM
 Manager-centred leadership
 Subordinate-centred leadership

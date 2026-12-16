@@ -1,6 +1,9 @@
 ## Media articles advs
-![[c50a5eb33dd7b4c28a3cca57e505a418.jpg]]
-![[acb90def6d55db6b34ed4dcf20724810.jpg]]
+
+![[c50a5eb33dd7b4c28a3cca57e505a418.jpg|560]]
+
+![[acb90def6d55db6b34ed4dcf20724810.jpg|560]]
+
 - The online versions of media articles are readily available to users, 24 hours a day, every day. With advances in technology, many more people have access to websites and apps of the larger newspapers and news broadcasters.
 - News media articles are released extremely frequently, providing market researchers with easy, usually free and frequent access to up-to-date information.
 - Many media sources large archives are well indexed, making searching for old stories easy.
@@ -8,14 +11,18 @@
 
 ---
 ## Media articles disadvantages
-![[92f64742e9c1382ff1e0e560432d83ff.jpg]]
+
+![[92f64742e9c1382ff1e0e560432d83ff.jpg|560]]
+
 - There is potential bias from the journalists and authors, especially op-eds, opinions and editorials, which are usually subjective commentaries on the zeitgeist.
 - Articles can become out of date (and hence irrelevant) quite quickly.
 - Many magazines, such as IB Review, require a paid subscription in order for users to access the resource.
 
 ---
 ## Online content
-![[8d771aa29393db534240e28b3ceddfdd.jpg]]
+
+![[8d771aa29393db534240e28b3ceddfdd.jpg|560]]
+
 Online content, in the context of market research, refers to the gathering of data and information from the Internet, such as company websites on the world wide web.
 Online sources provide market researchers with access to an abundance of information and data using computers and mobile devices.
 Many of the aforementioned sources of secondary market research (market analyses, academic journals, government publications, and media articles) can also be found online.

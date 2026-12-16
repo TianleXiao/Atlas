@@ -7,7 +7,9 @@ A financial statement that reports a company's assets, liabilities, and sharehol
 
 ---
 ## How To Read a Balance Sheet
-![[Pasted image 20260306102753.png]]
+
+![[Pasted image 20260306102753.png|560]]
+
 **Balance sheets are based upon the equation:**
 $$Assets - Liabilities = Shareholders' \ Equity$$
 $$Equity = Share \ Capital + Retained \ Profit$$

@@ -1,5 +1,7 @@
 ## Frederick Herzberg — Two Factor Theory (1959)
-![[c4d04f32eabc4d65b0465d76fc1062cc.jpg]]
+
+![[c4d04f32eabc4d65b0465d76fc1062cc.jpg|560]]
+
 Herzberg's research identified two groups of factors that motivated people at work:
 - Hygiene/ maintenance factors: are aspects of work that do not motivate but must be met to prevent dissatisfaction, essentially, they are factors that meet people's basic needs. For example:
   - pay must not fall below the level considered to be acceptable by the workforce.
@@ -9,7 +11,9 @@ Herzberg's research identified two groups of factors that motivated people at wo
 
 ---
 ## Frederick Herzberg — Two Factor Theory: Hygiene Factors and Motivators
-![[0b753e88ce491f1aac5b69d95c89e27f.jpg]]
+
+![[0b753e88ce491f1aac5b69d95c89e27f.jpg|560]]
+
 | Hygiene factors | Motivators |
 | --- | --- |
 | Working conditions: clean & safe | The work itself (varied and challenging) |
@@ -22,7 +26,9 @@ Herzberg's research identified two groups of factors that motivated people at wo
 
 ---
 ## Herzberg's Two Factor Theory — Motivators and Hygiene Factors Scale
-![[73e2a175fa951135b1a72ba0d62b0d98.jpg]]
+
+![[73e2a175fa951135b1a72ba0d62b0d98.jpg|560]]
+
 Herzberg's motivators – these satisfiers relate to the job itself and can create positive motivation
 - Personal achievement
 - Recognition
@@ -41,7 +47,9 @@ Herzberg's hygiene factors – these relate to the job environment and have the 
 
 ---
 ## Herzberg's Two Factor Theory — Consequences for Today's Business
-![[b1c23cd2a37ce8525bfaad1c1b119b3d.jpg]]
+
+![[b1c23cd2a37ce8525bfaad1c1b119b3d.jpg|560]]
+
 - Pay and working conditions can be improved and these will help to remove dissatisfaction about the work.
 - Money gets people to do a job but does not motivate them to do well/ better.
 - Motivators need to be put in place for workers to be prepared to work willingly and to always do their best.

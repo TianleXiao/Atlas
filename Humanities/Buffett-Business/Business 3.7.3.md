@@ -1,11 +1,16 @@
 ## Cash Outflows
-![[a4c357a52d2bdd046c73c7785b9e6b48.jpg]]
+
+![[a4c357a52d2bdd046c73c7785b9e6b48.jpg|560]]
+
 $$ Cost \ of \ sales = Opening \ stock + Purchases - Closing \ stock$$
 
 ---
 ## Cash outflows
-![[6aa931b72bd3faae5ff92f9e4d64dfe6.jpg]]
-![[12ba48e58bf0f2e132ee456cb7ba4002.jpg]]
+
+![[6aa931b72bd3faae5ff92f9e4d64dfe6.jpg|560]]
+
+![[12ba48e58bf0f2e132ee456cb7ba4002.jpg|560]]
+
 Cash outflows are simply the money going out of a business to pay for its spending.
 Examples of cash outflows include payments for:
 - Utility bills, e.g. gas, water, electricity, and phone/internet
@@ -24,7 +29,9 @@ $$ Net \ cash \ flow = Cash \ inflows - Cash \ outflows $$
 
 ---
 ## Cash flow forecasting
-![[499c072ec896629ddd12a7f62ef67513.jpg]]
+
+![[499c072ec896629ddd12a7f62ef67513.jpg|560]]
+
 The opening balance in a cash flow forecast refers to the value of cash held by a business at the start of a trading period (usually the beginning of the month).
 - **Net cash flow (NCF)** refers to an organization's estimated difference between its cash inflows and cash outflows for a particular time period.
 The closing balance in a cash flow forecast refers to the value of cash held by a business at the end of a trading period (usually the final day of the month), which therefore becomes the opening balance for the next time period.

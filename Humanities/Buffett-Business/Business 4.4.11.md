@@ -1,6 +1,9 @@
 ## Convenience sampling advantages
-![[1dc9154d4abf2261a4233c68f207082d.jpg]]
-![[c6055d9e83a228c3671524f57541f2a9.jpg]]
+
+![[1dc9154d4abf2261a4233c68f207082d.jpg|560]]
+
+![[c6055d9e83a228c3671524f57541f2a9.jpg|560]]
+
 - Samples are created by using research subjects who are easily and readily accessible.
 - It is the quickest, easiest, and cheapest method of sampling.
 

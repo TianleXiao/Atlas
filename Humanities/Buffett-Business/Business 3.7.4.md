@@ -1,6 +1,9 @@
 ## Amending cash flow forecasts
-![[bd38fa3e5e1ad45201a8982f62f6e16d.jpg]]
-![[Pasted image 20260410111553.png]]
+
+![[bd38fa3e5e1ad45201a8982f62f6e16d.jpg|560]]
+
+![[Pasted image 20260410111553.png|560]]
+
 ![[5040bf1b2c0d4de0b1fd579537362396.jpg|691]]
 Changes in a business's circumstances can have a substantial effect on a business's cash-flow forecast and it may have to be amended as a consequence. A cash-flow forecast may need amending for two main reasons:
 - Inflows differ from the forecast: This will be a concern if inflows are lower than forecast, perhaps because sales are lower than was expected or because payments are received later than anticipated.
@@ -8,7 +11,9 @@ Changes in a business's circumstances can have a substantial effect on a busines
 
 ---
 ## Investment, profit and cash flow
-![[c07249bbe914e4bc7affea6d8cdd9317.jpg]]
+
+![[c07249bbe914e4bc7affea6d8cdd9317.jpg|560]]
+
 - **Investment** refers to the purchase of fixed assets (such as equipment and machinery), with the intention of creating a financial return (profit) in the future. It is therefore often referred to as **capital expenditure**.
 - Investment often requires a large initial amount of cash, so this can have a negative impact on the organization's net cash flow. Despite the risks, investment expenditure is important for an organization's survival and sustainability. By contrast, the lack of investment can negatively affect businesses as they fail to adapt to changing needs and wants in the marketplace.
 - In the short run, investment expenditure will negatively affect cash flow and profit due to the higher costs involved. However, in the long run, capital expenditure used to fund the expansion of a business can increase the firm's cash flow and profits.

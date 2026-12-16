@@ -1,11 +1,15 @@
 ## The Importance of Different Distribution Channels
-![[Pasted image 20261016152253.png]]
+
+![[Pasted image 20261016152253.png|560]]
+
 - The price of the product – An expensive luxury product, such as a Ferrari car or Tiffany & Co jewelry, will be distributed in a very limited number of retail outlets. This helps to keep the products exclusive and maintains the high prices being charged. By contrast, mass-market goods sold at relatively low prices, such as bottled water, lightbulbs and batteries, are sold in a wide range of distribution channels.
 - The frequency of purchases – Some products are bought on a regular or even daily basis, such as fruits, milk, shampoo and soft drinks. These need to be readily available, using distribution channels such as retailers. By contrast, some products are bought less frequently, such as horse saddles, window frames, home cinema entertainment systems, and grand pianos. Hence, specialist distributors and agents may be a more effective choice of distribution channel.
 
 ---
 ## P for People
-![[Pasted image 20261016152312.png]]
+
+![[Pasted image 20261016152312.png|560]]
+
 "I've learned that people will forget what you said, people will forget what you did, but people will never forget how you made them feel."
 - Maya Angelou (1928 - 2014), American poet and civil rights activist
 - People – the importance of employee-customer relationships in marketing a service.
@@ -16,7 +20,9 @@ In the context of a high school, for example, the calibre of the teaching staff 
 
 ---
 ## P for People
-![[Pasted image 20261016152333.png]]
+
+![[Pasted image 20261016152333.png|560]]
+
 "A rude waiter at your restaurant will spoil even the best of meals. Unhappy customers can destroy your reputation."
 - Gordon Ramsey - Celebrity chef and entrepreneur
 By contrast, shortcomings and inadequacies in employee-customer relationships make it more difficult for the organization to market its services.
@@ -27,7 +33,9 @@ However, is there ever a case for rude service to be part of a successful busine
 
 ---
 ## P for Processes
-![[Pasted image 20261016152404.png]]
+
+![[Pasted image 20261016152404.png|560]]
+
 - Processes – the importance of delivery processes in the marketing of a service.
 Process in the extended marketing mix is about the way in which a service is provided or delivered to customers. It refers to the operational aspects of a service, such as the management of booking and queueing systems at a cinema, theme park, sports arena or a restaurant. It also includes processes for managing customer feedback and complaints, processes for identifying customer needs and requirements, and processes for taking orders.
 Businesses that do not effectively manage the waiting time for their services will upset customers. The consequences include: disgruntled customers, customer complaints, a poorer corporate image and negative word of mouth marketing. Customers might seek compensation and may switch to alternative suppliers.

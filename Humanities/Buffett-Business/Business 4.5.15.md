@@ -1,6 +1,9 @@
 ## Newspapers
-![[52f468ea76b08e722ae37fb4c38560cb 1.jpg]]
-![[b8ab0b3661f641b1b92c68adca801db2.jpg]]
+
+![[52f468ea76b08e722ae37fb4c38560cb 1.jpg|560]]
+
+![[b8ab0b3661f641b1b92c68adca801db2.jpg|560]]
+
 **Advantages—**
 Newspaper advertisements can target different markets better.
 For example, teaching jobs are advertised in The Times Educational Supplement, a specialist newspaper for teachers, and on its website (www.tes.co.uk).
@@ -10,7 +13,9 @@ Unlike other print media, such as magazines or outdoor posters, newspapers have 
 
 ---
 ## Outdoor Advertising
-![[5afafa4d5c719c410d504905255e099b.jpg]]
+
+![[5afafa4d5c719c410d504905255e099b.jpg|560]]
+
 Outdoor advertising refers to the use of commercial billboards, banners and posters to promote a business, its brands or its products.
 **Advantages—**
 It has high exposure and a wider reach, especially if businesses use the same advertisement in many different locations.
@@ -21,7 +26,9 @@ Outdoor advertising media is prone to damage from vandalism or extreme weather c
 
 ---
 ## Celebrity Endorsements
-![[9885f84161f53379e9a2d2d5082af33d.jpg]]
+
+![[9885f84161f53379e9a2d2d5082af33d.jpg|560]]
+
 Celebrity endorsement (or celebrity branding) refers to the use of celebrities (such as famous film stars, musicians, singers and sports personalities) to promote a brand or an organization. E.g. celebrities used by Pepsi to endorse its products have included: Britney Spears, David Beckham, Beyoncé, One Direction, Nicole Kidman and Michael Jackson.
 **Advantages—**
 It helps customers to remember certain products and brands when they watch or listen to their favorite celebrities, thus building brand awareness/ brand value and helping to increase sales revenues.

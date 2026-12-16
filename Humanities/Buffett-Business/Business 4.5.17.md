@@ -1,5 +1,7 @@
 ## E-Mail
-![[79bb10214ab5d0de89d862a76abd2efd.jpg]]
+
+![[79bb10214ab5d0de89d862a76abd2efd.jpg|560]]
+
 Electronic mail (e-mail) is the use of Internet technologies used to send and receive electronic messages and attachments. It is still a popular form of below-the-line promotion.
 Advantages—
 - The Internet provides a highly cost effective way for businesses to reach a potentially global audience.
@@ -10,7 +12,9 @@ Disadvantages—
 
 ---
 ## Customer Loyalty Schemes
-![[5c378e67d77ea8b962c17793a1a04a58.jpg]]
+
+![[5c378e67d77ea8b962c17793a1a04a58.jpg|560]]
+
 Customer loyalty schemes reward those who make repurchases. Customers who are members of the loyalty programme can accumulate points to qualify for price discounts and free gifts.
 Advantages—
 - This BTL strategy also enables the business organization to gain access to customer data and details which can be used for direct marketing purposes (such as retargeted direct mail & e-mail).
@@ -22,7 +26,9 @@ Tier Program
 
 ---
 ## Merchandising
-![[4e921e5ab1ca81dcb888f44a8a9c1506.jpg]]
+
+![[4e921e5ab1ca81dcb888f44a8a9c1506.jpg|560]]
+
 Merchandising is any practice which contributes to the sale of products to a retail consumer. At a retail in-store level, merchandising refers to displaying products that are for sale in a creative way that entices customers to purchase more items or products. It is commonly used by operators of amusement parks (theme parks) such as Universal Studios and the Walt Disney Company.
 Advantages—
 - It involves strategies to display the organization's products in such a way so as to stimulate demand.
@@ -33,7 +39,9 @@ Disadvantages—
 
 ---
 ## Sales Promotion
-![[7e3ced22b362926ec378fbf274aeadde.jpg]]
+
+![[7e3ced22b362926ec378fbf274aeadde.jpg|560]]
+
 Sales promotion is a short-term promotional tactic used to entice customers to buy a certain product. It is a temporary measure to boost sales using methods such as:
   - Free samples/ free gifts,
   - Discount vouchers,

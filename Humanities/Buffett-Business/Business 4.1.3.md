@@ -1,6 +1,9 @@
 ## Market orientation disadvantages
-![[pic_20260514152153_0.jpg]]
-![[1256c1705ae446c7d8038d20d8a760e9.jpg]]
+
+![[pic_20260514152153_0.jpg|560]]
+
+![[1256c1705ae446c7d8038d20d8a760e9.jpg|560]]
+
 The disadvantages of market orientation as an approach to marketing include:
 - Gathering meaningful and representative market research information and data can be very expensive for the organization, so have a negative impact on its finances.
 - Market research data, especially secondary sources, is often easily accessible to rival firms, so any competitive advantage and attractive profit margin can quickly disappear.
@@ -8,7 +11,9 @@ The disadvantages of market orientation as an approach to marketing include:
 
 ---
 ## Product orientation advantages
-![[82c5a99e74640ba0be65791ffde5986a.jpg]]
+
+![[82c5a99e74640ba0be65791ffde5986a.jpg|560]]
+
 The advantages of product orientation as an approach to marketing include:
 - By being **innovative**, product orientation can give firms a competitive advantage or unique selling proposition (USP). E.g., Toyota gained a USP for its Prius, which went on to become the world's best-selling hybrid car.
 - This can also help a business to gain a positive corporate image for being innovative, thereby helping to strengthen customer loyalty. For example, Apple enjoys a very high retention rate for each new product launch of its iPhones.
@@ -16,7 +21,9 @@ The advantages of product orientation as an approach to marketing include:
 
 ---
 ## Product orientation disadvantages
-![[0afc5696054cd99aec10640011c85d5d.jpg]]
+
+![[0afc5696054cd99aec10640011c85d5d.jpg|560]]
+
 However, the disadvantages of product orientation as an approach to marketing include:
 - It requires highly skilled and costly staff (such as product designers) to come up with new and innovative ideas.
 - It can be very risky to ignore the (changing) demands of the market, especially if competitors are market oriented. For example, Kodak collapsed mainly because it failed to embrace digital technologies and the potential of the digital cameras market.

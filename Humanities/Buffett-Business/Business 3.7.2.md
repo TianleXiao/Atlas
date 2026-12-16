@@ -1,6 +1,9 @@
 ## Short vs long working capital cycle
-![[f9ff2e0f4055a2839a2c92bd710fc668.jpg]]
-![[2bba0c8eb22e709113d74782547e2497.jpg]]
+
+![[f9ff2e0f4055a2839a2c92bd710fc668.jpg|560]]
+
+![[2bba0c8eb22e709113d74782547e2497.jpg|560]]
+
 For some businesses, the working capital cycle is very short (quick) as they receive cash immediately from their sales.
 - For example, cash/immediate payments are commonly used in hair salons, restaurants, cinemas, convenience stores, and taxis.
 For other businesses, the working capital cycle is much longer (slow) due to the long production process and/or the high price of their products.
@@ -9,7 +12,9 @@ They are also likely to wait longer for air Airbus aircraft to be delivered, due
 
 ---
 ## Liquidity/cash flow position
-![[b3f0f8a998d99e5ee75df8d9ab8201e2.jpg]]
+
+![[b3f0f8a998d99e5ee75df8d9ab8201e2.jpg|560]]
+
 The liquidity/cash flow position of an organization indicates the extent to which it has sufficient liquidity to continue its business activities.
 The liquidity/cash position of a business is important as it shows its ability to repay short-term liabilities without having to rely on external sources of finance, which could dilute ownership and control and/or incur debt interest payments.
 The main method of measuring a firm's liquidity/cash position is liquidity ratio analysis.
@@ -20,7 +25,9 @@ Liquidity ratios examine an organization's ability to pay its short-term liabili
 
 ---
 ## Cash flow forecasts
-![[a9f8a7669739dd13ad4c069a95482a86.jpg]]
+
+![[a9f8a7669739dd13ad4c069a95482a86.jpg|560]]
+
 Cash flow forecasting is a quantitative technique used by business managers to predict how cash is likely to flow into and out of the organization for a period of time, such as for the next twelve months, mainly to avoid future liquidity problems, or to support applications for bank loans.
 Net cash flow is the difference between inflows and outflows of cash over a period of time. The formula to calculate it is:
 $$

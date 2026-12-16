@@ -1,6 +1,9 @@
 ## The role of marketing planning
-![[a0c08c937ad15d205f47268715c249c4.jpg]]
-![[11f28815db3ea3d77a2fc7df1ab5a230.jpg]]
+
+![[a0c08c937ad15d205f47268715c249c4.jpg|560]]
+
+![[11f28815db3ea3d77a2fc7df1ab5a230.jpg|560]]
+
 Marketing planning refers to the structured process of formulating marketing objectives and appropriate marketing strategies to achieve these goals.
 The role of marketing planning for a business is to identify the needs and desires of its customers and devise approaches to meet these. Hence, it helps to improve the firm's overall marketing and its chances of success.
 A marketing plan shows the marketing objectives and marketing strategy of a particular business. Marketing objectives are goals that help to give marketing teams a sense of purpose and direction, and holds them accountable towards the objectives.
@@ -10,7 +13,9 @@ Marketing strategies are the different long-term actions used by an organization
 
 ---
 ## The marketing plan
-![[4c20ec18a967899ab76b8fd9a93093ef.jpg]]
+
+![[4c20ec18a967899ab76b8fd9a93093ef.jpg|560]]
+
 A marketing plan requires consideration of all elements of the marketing mix (comprised of: product, price, promotion, place, people, processes, and physical evidence) in order to meet the marketing objectives of the organization.
 The main elements of a marketing plan usually include:
 - an executive summary outlining the main points of the marketing plan
@@ -25,7 +30,9 @@ The main elements of a marketing plan usually include:
 
 ---
 ## Advantages of marketing plans
-![[434685e39d46b08dac90f3ac5f952410.jpg]]
+
+![[434685e39d46b08dac90f3ac5f952410.jpg|560]]
+
 Advantages of marketing plans (i.e. the role of marketing planning) include:
 - **Helping marketing managers to formulate more effective marketing strategies in order to meet the needs and wants of the firm's customers.**
 - **It helps marketers to identify potential problems and plan appropriate solutions to these issues.**

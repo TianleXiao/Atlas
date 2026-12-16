@@ -1,6 +1,9 @@
 ## The average rate of return (arr) method
-![[50d5bf654f82babd9b35ab5e2dcbbd19.jpg]]
-![[pic_20260427104254_0.jpg]]
+
+![[50d5bf654f82babd9b35ab5e2dcbbd19.jpg|560]]
+
+![[pic_20260427104254_0.jpg|560]]
+
 - The average rate of return (**ARR**) is a method of investment appraisal that calculates the average annual profit of an investment project expressed as a percentage of the initial amount of money invested in the project.
 - The average rate of return measures the forecast annual profit from a particular investment project. The **ARR** figure for any given investment project is compared to the firm's predetermined acceptable rate of return, as it helps managers to decide whether to accept or reject the proposed investment project. The average rate of return (**ARR**) is calculated by using the formula:
 $$
@@ -14,7 +17,9 @@ $$
 
 ---
 ## The arr method benefits
-![[pic_20260427105223_0.jpg]]
+
+![[pic_20260427105223_0.jpg|560]]
+
 - It is relatively straightforward to calculate, and easy for people to understand.
 - Unlike the PBP (payback period), the ARR focuses on the profits of a particular project, rather than the length of time it takes for a project to pay for itself.
 - The ARR can be used by managers and decision-makers to judge or evaluate the firm's financial performance.

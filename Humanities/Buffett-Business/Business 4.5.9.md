@@ -1,13 +1,18 @@
 ## Predatory Pricing Advs
-![[d5f8451c20f3b89dc2d670563ab2f3e9.jpg]]
-![[de40a0299398b920a0ad33c9b79a693d.jpg]]
+
+![[d5f8451c20f3b89dc2d670563ab2f3e9.jpg|560]]
+
+![[de40a0299398b920a0ad33c9b79a693d.jpg|560]]
+
 - Low prices tempt customers to buy more of the product and for non-customers to switch to buying the product (ditching the rival product in the process).
 - Low prices can be a barrier to entry, preventing potential rivals from competing in the industry.
 - A dominant firm that uses predatory pricing can inflict losses on its rivals that cannot compete by continually reducing prices.
 
 ---
 ## Predatory Pricing Disadvs
-![[252b9e80164d00658a37f10320bb156b.jpg]]
+
+![[252b9e80164d00658a37f10320bb156b.jpg|560]]
+
 - Predatory pricing is anti-competitive, so is illegal in many countries and violates competition laws. For example, in the European Union (EU), it is illegal for a business to sell its products at a loss in order to eliminate competition.
 - Lower prices can cause some customers to question or doubt the quality of the product.
 - Predatory pricing is likely to cause rival firms to retaliate by reducing their own prices. This can therefore lead to a price war, with no obvious winner in the long term.
@@ -15,7 +20,9 @@
 
 ---
 ## Premium Pricing
-![[14fc237bc5a8619a07f5d130577aee01.jpg]]
+
+![[14fc237bc5a8619a07f5d130577aee01.jpg|560]]
+
 Premium pricing involves a business permanently setting a high price for its products because of the associated image, reputation, or status associated with its high-quality products. For example, Apple and Ferrari use premium pricing (their products are generally more expensive than those from similar competitors). Other examples include:
 - Premium economy air travel (more expensive than an economy class ticket but with premium add-ons such as extra leg room and baggage allowance).
 - Tailor-made clothing - Tailors will charge premium prices for bespoke products, such as shirts, suits, wedding dresses, and shoes, due to the uniqueness of the items.

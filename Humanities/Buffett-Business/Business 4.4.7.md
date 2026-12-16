@@ -1,6 +1,9 @@
 ## Government publications
-![[18dfd8239d6bd7b32cf9b3bc7f257952.jpg]]
-![[eae77f46eb540f0f6cbc75fc759edd14.jpg]]
+
+![[18dfd8239d6bd7b32cf9b3bc7f257952.jpg|560]]
+
+![[eae77f46eb540f0f6cbc75fc759edd14.jpg|560]]
+
 Government publications are official documents released by governments and government agencies. Unlike academic journals, and more like market analyses, there is no standardized format in the presentation of government publications. Governments publish data and statistics that cover a wide range of topics, such as:
 - **Economic forecasts, e.g. economic growth, unemployment, inflation, and interest rates**
 - **Demographic trends, i.e. changes to the composition of the population**
@@ -12,14 +15,18 @@ Two excellent websites that contain data from governments, which could be useful
 
 ---
 ## Government publications advantages
-![[50395fd61227906012f2cc01702ee13b.jpg]]
+
+![[50395fd61227906012f2cc01702ee13b.jpg|560]]
+
 - Official data and statistics from the government are usually comprehensive, reliable and up-to-date.
 - There is a large volume of government publications, covering a wide range of topics, so this provides market researchers with a wealth of data and information.
 - A lot of government publications are available for free.
 
 ---
 ## Government publications disadvantages
-![[555dfff05ee60b424243201374b35249.jpg]]
+
+![[555dfff05ee60b424243201374b35249.jpg|560]]
+
 Due to the vast amount of information available, identifying and locating government publications can be difficult.
 
 ---
