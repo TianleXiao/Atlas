@@ -25,6 +25,8 @@ PEOPLE ARE DIFFERENT
 
 ---
 
+## Vroom's Expectancy Theory of Motivation
+
 ![[95e41e13691ecadad49ba761ac4c4e52.jpg|560]]
 
 ![[ab8d292db22db0e40d5b1e5fb0198557.jpg|560]]

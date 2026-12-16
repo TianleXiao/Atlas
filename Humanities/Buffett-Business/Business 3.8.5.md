@@ -2,8 +2,6 @@
 
 ![[50d5bf654f82babd9b35ab5e2dcbbd19.jpg|560]]
 
-![[pic_20260427104254_0.jpg|560]]
-
 - The average rate of return (**ARR**) is a method of investment appraisal that calculates the average annual profit of an investment project expressed as a percentage of the initial amount of money invested in the project.
 - The average rate of return measures the forecast annual profit from a particular investment project. The **ARR** figure for any given investment project is compared to the firm's predetermined acceptable rate of return, as it helps managers to decide whether to accept or reject the proposed investment project. The average rate of return (**ARR**) is calculated by using the formula:
 $$
@@ -18,7 +16,7 @@ $$
 ---
 ## The arr method benefits
 
-![[pic_20260427105223_0.jpg|560]]
+![[pic_20260427104254_0.jpg|560]]
 
 - It is relatively straightforward to calculate, and easy for people to understand.
 - Unlike the PBP (payback period), the ARR focuses on the profits of a particular project, rather than the length of time it takes for a project to pay for itself.
@@ -27,6 +25,9 @@ $$
 
 ---
 ## The arr method drawbacks
+
+![[pic_20260427105223_0.jpg|560]]
+
 - The **ARR** ignores the timings of future net cash flows, so money received in the future is worth less than it would be if received today. This means the **ARR** may overestimate the real or true value of the financial returns on an investment.
 - The **ARR** focuses on profits (which are estimates at best, and not entirely received until the distant future), rather than on cash flow (which is the 'lifeblood' of a business). Irrespective of the forecast **ARR**, without sufficient cash flow, the business will not survive.
 - The figures used to calculate the **ARR** are only estimates, so the results or forecasts need to be treated with some caution. The longer the investment project under consideration, the less accurate the forecasts will be; i.e. we might know what we have planned to do tomorrow or next week, but less certain about it for 5 or 10 years' time.****

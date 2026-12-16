@@ -2,8 +2,6 @@
 
 ![[Pasted image 20260520093758.png|560]]
 
-![[Pasted image 20260520094711.png|560]]
-
 Market share is the single most important measure used by marketers to judge the effectiveness of their marketing campaigns and marketing strategies. Hence, market leadership or a greater market share is highly desirable because:
 - It puts the firm in a position where it can shape and set the industry's future trends whilst competitors merely follow.
 - The positive corporate reputation and its status as market leader can help the business to attract more investors, as well as higher quality employees.
@@ -12,7 +10,7 @@ Market share is the single most important measure used by marketers to judge the
 ---
 ## The importance of market share and market leadership
 
-![[Pasted image 20260520095432.png|560]]
+![[Pasted image 20260520094711.png|560]]
 
 Market leadership or a greater market share is highly desirable because:
 - For firms that rely on other businesses to sell their products, such as Coca-Cola or Heinz, retailers and other distributors are more likely to hold the products of market leaders as part of their inventory (in order to improve their own sales and profits).
@@ -21,6 +19,9 @@ Market leadership or a greater market share is highly desirable because:
 
 ---
 ## The significance of market share and market growth
+
+![[Pasted image 20260520095432.png|560]]
+
 - **Market share is highly dependent on total sales or market size.**
   - If a market remains the same size or is growing, then an increasing market share means higher sales.
   - However, if the market is declining, the market share could be increasing even if sales are falling.

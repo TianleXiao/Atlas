@@ -2,8 +2,6 @@
 
 ![[pic_20260514152153_0.jpg|560]]
 
-![[1256c1705ae446c7d8038d20d8a760e9.jpg|560]]
-
 The disadvantages of market orientation as an approach to marketing include:
 - Gathering meaningful and representative market research information and data can be very expensive for the organization, so have a negative impact on its finances.
 - Market research data, especially secondary sources, is often easily accessible to rival firms, so any competitive advantage and attractive profit margin can quickly disappear.
@@ -12,7 +10,7 @@ The disadvantages of market orientation as an approach to marketing include:
 ---
 ## Product orientation advantages
 
-![[82c5a99e74640ba0be65791ffde5986a.jpg|560]]
+![[1256c1705ae446c7d8038d20d8a760e9.jpg|560]]
 
 The advantages of product orientation as an approach to marketing include:
 - By being **innovative**, product orientation can give firms a competitive advantage or unique selling proposition (USP). E.g., Toyota gained a USP for its Prius, which went on to become the world's best-selling hybrid car.
@@ -22,7 +20,7 @@ The advantages of product orientation as an approach to marketing include:
 ---
 ## Product orientation disadvantages
 
-![[0afc5696054cd99aec10640011c85d5d.jpg|560]]
+![[82c5a99e74640ba0be65791ffde5986a.jpg|560]]
 
 However, the disadvantages of product orientation as an approach to marketing include:
 - It requires highly skilled and costly staff (such as product designers) to come up with new and innovative ideas.
@@ -31,6 +29,9 @@ However, the disadvantages of product orientation as an approach to marketing in
 
 ---
 ## Market share
+
+![[0afc5696054cd99aec10640011c85d5d.jpg|560]]
+
 Market share refers to the sales revenue that an organization accounts for within a given market or industry. It is measured by expressing the firm's sales revenue as a percentage of the whole industry's sales revenue.
 Market share is expressed as a percentage figure to show the firm's sales as a proportion of the total sales in the market, which is more meaningful than just showing the absolute value of the firm's sales revenue. It allows a firm to compare its size with that of its closest rivals.
 **Knowledge of the market size is therefore necessary in order to calculate market share.**

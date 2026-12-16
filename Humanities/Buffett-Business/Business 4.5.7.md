@@ -2,9 +2,9 @@
 
 ![[5ef22f46cb9d78eb5b69c74dd20829b5.jpg|560]]
 
-![[b25b17d6ac620663cffbdaf27abd12e5.jpg|560]]
+## Penetration Pricing
 
-![[36749e52fe77b24145f6278c50881c57.jpg|560]]
+![[b25b17d6ac620663cffbdaf27abd12e5.jpg|560]]
 
 - It ignores prices being charged by competitors, including those that charge a much lower price.
 - It can give firms very few incentives to reduce costs.
@@ -16,7 +16,7 @@ Netflix, when it first started out as a DVD rental service, used penetration pri
 ---
 ## Penetration Pricing Advs
 
-![[0054b8c1ef5a558387b29aa31c8cf550.jpg|560]]
+![[36749e52fe77b24145f6278c50881c57.jpg|560]]
 
 - Allows a business to enter a market and/or to launch a new product into an existing market, acquiring brand recognition rapidly.
 - It can discourage other firms from entering the industry due to the low prices and low profit margins.
@@ -26,6 +26,9 @@ Netflix, when it first started out as a DVD rental service, used penetration pri
 
 ---
 ## Penetration Pricing Disadvs
+
+![[0054b8c1ef5a558387b29aa31c8cf550.jpg|560]]
+
 - Penetration pricing is not a sustainable (long-term) pricing strategy as low prices can lead to losses or very low profit margins.
 - If costs rise suddenly due to external factors, the business could find the low prices are no longer a profitable option.
 - Low prices can backfire as customers associate the organization and its products as being of 'cheap' or low quality (inferior). This will make it difficult for the business to raise prices at a later date.

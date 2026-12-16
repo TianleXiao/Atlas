@@ -2,8 +2,6 @@
 
 ![[pic_20260513093242_0.jpg|560]]
 
-![[pic_20260513095637_0.jpg|560]]
-
 Businesses are interested in knowing the market size of a good or service before launching a new product in the market.
 The size of a market can be defined as the total number of individual customers or the total value of sales revenue in a certain market. Alternatively, it can also refer to the number of potential buyers in the market.
 - **E.g.,** the market for smartphones is significantly larger than the market for lawnmowers.
@@ -16,7 +14,7 @@ The most common methods of measuring the size of a market are:
 ---
 ## Market orientation
 
-![[pic_20260514151209_0.jpg|560]]
+![[pic_20260513095637_0.jpg|560]]
 
 “Producing a hit without listening to customers is inefficient.”
 - Ryoji Chubachi (b. 1947), former Vice Chairman and President of Sony Corp.
@@ -27,7 +25,7 @@ Market-oriented firms use promotional strategies, such as television advertising
 ---
 ## Product orientation
 
-![[pic_20260514151804_0.jpg|560]]
+![[pic_20260514151209_0.jpg|560]]
 
 “A lot of times, people don’t know what they want until you show it to them.”
 - Steve Jobs (1955–2011), Co-founder of Apple
@@ -42,6 +40,9 @@ If you're a competitor, please pay attention to what your competitor is doing. B
 
 ---
 ## The advantages of market orientation as an approach to marketing include:
+
+![[pic_20260514151804_0.jpg|560]]
+
 - New product launches are more likely to be successful as they are based on market research, so are more likely to be accepted by the target market.
 - It helps to reduce the financial risks involved in product development by focusing on the changing needs and wants of customers and potential customers.
 - Being able to predict or anticipate market changes and trends will help businesses to be in a stronger position to handle the threats of new entrants in the market and to respond to changes in the needs and wants of people.

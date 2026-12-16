@@ -12,8 +12,6 @@ $$
 ---
 ## Payback period formula
 
-![[0bbcafa6f226b96db921961b605c1c0b.jpg|560]]
-
 $$
 \text{Payback period} = \frac{\text{Initial investment or original cost of the asset}}{\text{Cash inflows}}
 $$
@@ -22,7 +20,7 @@ $$
 ---
 ## Calculating the pbp (1)
 
-![[4db15aa830d320adf38f9226122f68c1.jpg|560]]
+![[0bbcafa6f226b96db921961b605c1c0b.jpg|560]]
 
 - Example 1: Constant net cash flow contribution
   Supreme Computing Inc. is considering spending $71,500 on new 3D printers. The annual contribution from this investment is forecast to be $33,000.
@@ -36,10 +34,12 @@ $$
 ---
 ## Calculating the pbp (2)
 
+![[fbc3af46b5cdf503a4d142015f17db11.jpg|560]]
+
 ---
 ## Example 2: Changing net cash flow (contribution)
 
-![[fbc3af46b5cdf503a4d142015f17db11.jpg|560]]
+![[4db15aa830d320adf38f9226122f68c1.jpg|560]]
 
 Suppose that Thornton Inc. is deciding whether to spend $78,000 on a new machine that is expected to generate net cash flows over 5 years.
 To calculate the PBP (when the net cash flow or contribution is not a fixed amount per time period), there are several important steps:

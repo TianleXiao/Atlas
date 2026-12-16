@@ -14,8 +14,6 @@
 ---
 ## Quantitative research
 
-![[849dbe5c8305f10b4cecc06164f119ac.jpg|560]]
-
 - Addresses the "what" (closed and quantifiable) questions
 - Generally easier to collect, collate and interpret quantitative research results
 - Helps researchers to identify trends and correlations in order to inform their marketing strategies
@@ -26,7 +24,7 @@
 ---
 ## Sampling
 
-![[a94f2bf7021da30b55382cc250c50bc5.jpg|560]]
+![[849dbe5c8305f10b4cecc06164f119ac.jpg|560]]
 
 A sample refers to the proportion or subgroup of the population selected for market research purposes.
 There are three sampling methods that can be used:
@@ -39,7 +37,7 @@ There are three sampling methods that can be used:
 ---
 ## Quota sampling advantages
 
-![[a510886c7b354494d84ee7318cd5f4ab.jpg|560]]
+![[a94f2bf7021da30b55382cc250c50bc5.jpg|560]]
 
 - It is suitable when researchers want to detect possible relationships between sub-groups.
 - It enables researchers to investigate particular traits (characteristics) of a certain sub-group in order to improve its marketing strategies.
@@ -48,5 +46,8 @@ There are three sampling methods that can be used:
 
 ---
 ## Quota sampling disadvantages
+
+![[a510886c7b354494d84ee7318cd5f4ab.jpg|560]]
+
 - Researchers need time to determine the characteristics on which they will base the quota sample in order to generate representative results.
 - Selection is not random, so can be subject to researcher bias and sampling errors. This means that results might not be statistically representative.

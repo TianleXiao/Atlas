@@ -14,8 +14,6 @@ Examples include: Amazon, Lego, IKEA, Apple, McDonald's, Nintendo, and BMW.
 ---
 ## Aspects of branding include:
 
-![[3d596bcef03292753af457a5317db661.jpg|560]]
-
 - **brand awareness,**
 - **brand development,**
 - **brand loyalty, and**
@@ -24,7 +22,7 @@ Examples include: Amazon, Lego, IKEA, Apple, McDonald's, Nintendo, and BMW.
 ---
 ## The Role Of Branding
 
-![[95119650fb648fd9d329e91be535ed9e.jpg|560]]
+![[3d596bcef03292753af457a5317db661.jpg|560]]
 
 "It takes 20 years to build a reputation and five minutes to ruin it. If you think about that, you'll do things differently."
 - Warren Buffett (b. 1930), CEO of Berkshire Hathaway
@@ -39,7 +37,7 @@ A good brand name (good brand reputation) helps an organization to gain or susta
 ---
 ## Brand Development
 
-![[1297d2e10aecaa6b9cb0015ff8873674.jpg|560]]
+![[95119650fb648fd9d329e91be535ed9e.jpg|560]]
 
 "A product can be quickly outdated, but a successful brand is timeless."
 - Stephen King (b. 1947), author
@@ -54,6 +52,9 @@ Common steps in the development of a brand include:
 
 ---
 ## Brand Loyalty
+
+![[1297d2e10aecaa6b9cb0015ff8873674.jpg|560]]
+
 "A brand that captures your mind gains behavior. A brand that captures your heart gains commitment."
 - Scott Talgo, management consultant
 Brand loyalty exists when customers repeatedly buy the same brand. A high degree of brand loyalty means that customers do not (like to) switch to a rival brand. It is the result of an organization's successful brand development strategy. Ultimately, brand loyalty means that customers prefer a certain brand.

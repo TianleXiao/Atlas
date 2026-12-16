@@ -10,14 +10,12 @@ Cash flow forecasting and cash flow statements are often used to measure the fin
 ---
 ## Cash flow statement
 
-![[21bdd1418efd3a3f5162964cd1acd563.jpg|560]]
-
 A financial statement that aggregates a company's cash inflows and outflows from operations, investing, and financing over a set period of time.
 
 ---
 ## Profit vs cash flow
 
-![[28dd225811155f7eaaf7f58e35fea984.jpg|560]]
+![[21bdd1418efd3a3f5162964cd1acd563.jpg|560]]
 
 Cash flow is the movement of cash into and out of a business over a period of time.
 Profit is the value of sales revenue after all costs have been accounted for.
@@ -34,7 +32,7 @@ Remember the good old formula: Profit = Sales revenue - Total costs
 ---
 ## Tesla’s race towards profitability
 
-![[38b5b510d557c464d618c7d55237033e.jpg|560]]
+![[28dd225811155f7eaaf7f58e35fea984.jpg|560]]
 
 **Example: Tesla**
 For example, both Amazon and Netflix took about 7 years of operation before becoming profitable. Tesla took just a little longer and did not reach break-even until 2020.
@@ -42,6 +40,9 @@ For example, both Amazon and Netflix took about 7 years of operation before beco
 
 ---
 ## Working capital cycle / cash conversion cycle
+
+![[38b5b510d557c464d618c7d55237033e.jpg|560]]
+
 - Working capital (sometimes called **net current assets or circulating capital**) refers to cash or other liquid assets available to a business for its daily operations.
   - Positive working capital shows that a business is able to pay off its short-term liabilities very quickly, while a negative working capital indicates the business is unable to do so.
 - The working capital cycle/cash conversion cycle refers to the duration between the firm paying for the production costs of a product and it receiving the cash from customers buying it.

@@ -1,7 +1,5 @@
 ## Direct Mail
 
-![[f7e78fc6a9da466e81c0859b8c75def4.jpg|560]]
-
 Direct mail refers to the use of postal correspondence for promotional purposes. Examples include the use of newsletters, letters, postcards, brochures and catalogues sent through the post to targeted customers.
 **Advantages—**
 It helps to keep customers informed and to persuade them to make purchases.
@@ -14,7 +12,7 @@ The sheer amount of promotional material create advertising clutter, thus making
 ---
 ## Public Relations
 
-![[7b430200eff3ba7f4520e815a688cfc1.jpg|560]]
+![[f7e78fc6a9da466e81c0859b8c75def4.jpg|560]]
 
 Public relations activities include: Publicity events; Speeches to targeted groups and professional organizations (such as seminars and receptions); Talk show appearances (radio or TV); Books and other writings; Direct communication (such as newsletters or email); Blogs and vlogs; Social media, such as Twitter, Instagram, TikTok, LinkedIn, and Facebook; Working with the Press/ news media.
 **Advantages—**
@@ -27,7 +25,7 @@ Despite the efforts (time and money) needed to put a good story together for the
 ---
 ## Sponsorship
 
-![[4aa3e29849a6535d8451e4fd878d804e.jpg|560]]
+![[7b430200eff3ba7f4520e815a688cfc1.jpg|560]]
 
 Sponsorship is a BTL promotional strategy that involves a business providing financial support (the sponsor) to another organization or event. For example, Adidas sponsors the FIFA World Cup, and Coca-Cola sponsors the Olympic Games. Arsenal Football Club received a €132 million for a 15-year sponsorship deal in 2006 with Emirates Airlines.
 **Advantages—**
@@ -39,6 +37,9 @@ Negative behaviour of the sponsor could harm the organization's reputation. E.g.
 
 ---
 ## Point Of Sale (Pos)
+
+![[4aa3e29849a6535d8451e4fd878d804e.jpg|560]]
+
 Point of sale (POS) is the promotion of goods in retail outlets where customers can buy the goods. For example, supermarkets use highly visible promotional materials in their supermarket aisles to attract customers with special offers. They also place snacks, batteries, candy and other small items at the checkouts as a last attempt/impulse buy to make more sales whilst customers queue to pay for the items in their baskets or trolleys.
 **Advantages—**
 It is used as a means of boosting sales in the short-term.

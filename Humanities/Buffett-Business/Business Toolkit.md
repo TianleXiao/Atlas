@@ -17,11 +17,15 @@ The Ansoff matrix was developed by Igor Ansoff (1918–2002). It examines strate
 ---
 ## 4Ps
 
-![[Pasted image 20260608102120.png|560]]
-
-![[98438409774515a1e14ab12d0aa9a784 1.jpg|560]]
-
 + Product
 + Price
 + Place
 + Promotion
+
+## Maslow's Hierarchy of Needs
+
+![[Pasted image 20260608102120.png|560]]
+
+## The 4 Concepts
+
+![[98438409774515a1e14ab12d0aa9a784 1.jpg|560]]

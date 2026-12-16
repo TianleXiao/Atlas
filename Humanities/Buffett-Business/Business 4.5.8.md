@@ -2,15 +2,13 @@ Loss leader pricing consist of pricing a product below its cost of production so
 
 ![[f5d953c7389d385cd543789b1f4b3b49.jpg|560]]
 
-![[1e2a93f771f9667918777c0b672c0445.jpg|560]]
-
 Of course, some customers might go into the store to only buy multiple quantities of the loss leader product. So, in order to preserve its finances, the business usually imposes a maximum limit on how many units of the loss leader per visit. Loss leaders are not sustainable in the long run so are often offered for a limited time period only.
 An example is hand-held shavers being sold relatively cheaply, but the razor blades sell at a price with significantly higher profit margins. Perhaps the best real-world example of a loss leader is Costco's hotdog meal, outselling most hot dog chains throughout the USA.
 
 ---
 ## Loss Leader Pricing Advs
 
-![[8ba524586df887b2104a47fb45ecc3c2.jpg|560]]
+![[1e2a93f771f9667918777c0b672c0445.jpg|560]]
 
 - Loss leaders can help a business to attract customers as most people tend to like getting a bargain.
 - The business can benefit from higher sales revenue from customers who buy other products in addition to the loss leader.
@@ -21,7 +19,7 @@ An example is hand-held shavers being sold relatively cheaply, but the razor bla
 ---
 ## Loss Leader Pricing Disadvs
 
-![[62e6561aead256b64151d4297626aa3f.jpg|560]]
+![[8ba524586df887b2104a47fb45ecc3c2.jpg|560]]
 
 - Customers may get used to and expect the business to continue offering loss leader products. This can be expensive for the business to sustain.
 - The business makes a loss on using this pricing method (hence its name), yet there is no guarantee that customers will buy other products with positive profit margins.
@@ -30,6 +28,9 @@ An example is hand-held shavers being sold relatively cheaply, but the razor bla
 
 ---
 ## Predatory Pricing
+
+![[62e6561aead256b64151d4297626aa3f.jpg|560]]
+
 Predatory pricing is a pricing method that involves charging a low price, sometimes even below the cost, so as to damage the sales of rivals. It is also used by established market leaders to restrict new entrants, thereby limiting competition.
 It can be a risky strategy to use, as many governments impose anti-competitive laws, so firms can be fined for using predatory pricing with the intent to restrict competition. In some cases, destruction pricing can lead to a price war, whereby existing firms repeatedly cut prices in an attempt to destroy the sales of their rivals. E.g. India's Reliance Jio, a telecom company, was accused of predatory pricing during its initial launch years.
 This can be good for consumers, at least in the short term, as they benefit from lower prices. However, price wars are unsustainable in the long term. Quite often, price wars will result in some (smaller) firms leaving the industry as there is mounting pressure to reduce costs.

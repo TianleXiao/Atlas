@@ -2,15 +2,13 @@
 
 ![[00c896fc349b9b723bf1fc8bb696c198.jpg|560]]
 
-![[6958874896b72e3a63e5b74173dbedee.jpg|560]]
-
 There are three general ways for an organization to improve its cash flow position:
 strategies to reduce cash outflows, strategies to increase cash inflows, and strategies that seek additional sources of finance.
 
 ---
 ## Strategies to reduce cash outflows
 
-![[pic_20260413102401_0.jpg|560]]
+![[6958874896b72e3a63e5b74173dbedee.jpg|560]]
 
 - **Possible strategies to reduce cash outflows include:**
   - Negotiate with creditors and suppliers to improve trade credit terms. Securing a longer credit period helps to delay cash outflows.
@@ -20,6 +18,8 @@ strategies to reduce cash outflows, strategies to increase cash inflows, and str
 
 ---
 ## Strategies to increase cash inflows
+
+![[pic_20260413102401_0.jpg|560]]
 
 ---
 ## Possible strategies to increase cash inflows include:
