@@ -10,7 +10,6 @@
 - Information flows downward from senior managers to subordinates, while feedback moves upward through the chain of command.
 
 ---
-
 ## Advantages of Formal Communication
 
 | Advantage | Explanation |
@@ -21,7 +20,6 @@
 | **Error reduction** | Formal messages come from authoritative sources and are generally easier to understand, reducing mistakes. |
 
 ---
-
 ## Formal Communication in the IB World
 
 - **Structure:** Communication in the IB is organised through regional offices (IBA, IBAEM and IBAP).

@@ -14,7 +14,6 @@ It also helps workers develop their skills and expertise so that they become mor
 - Improves relationships with consumers.
 
 ---
-
 ## Induction Training
 
 **Induction training** introduces new employees to the organisation and helps them settle in more quickly.

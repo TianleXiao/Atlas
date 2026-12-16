@@ -7,7 +7,6 @@
 | **Reduced initiative and creativity** | Rigid formal processes may stifle employee initiative and creative ideas, limiting innovation. |
 
 ---
-
 ## Disadvantages of Informal Methods of Communication
 
 | Problem | Explanation |
@@ -18,7 +17,6 @@
 | **Difficulty in control** | Informal conversations have no set rules or policies, making control difficult and the spread of sensitive information harder to manage. |
 
 ---
-
 ## Barriers to Communication
 
 **Barriers to communication** are factors that prevent information from being transferred effectively or accurately. They can cause messages to be misinterpreted or misunderstood.

@@ -7,7 +7,6 @@
 | New staff are more likely to perform tasks effectively from the start. | New employees may suffer from information overload. |
 
 ---
-
 ## On-the-Job Training
 
 **On-the-job training** is training carried out while the employee is at the workplace.
@@ -15,7 +14,6 @@
 It involves **learning by doing** — employees develop skills while performing real tasks in their normal working environment.
 
 ---
-
 ## On-the-Job Training: Benefits and Limitations
 
 | Benefits | Limitations |

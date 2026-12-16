@@ -15,7 +15,6 @@
 | **Recognition and reward:** shares provide tangible recognition of employee value and loyalty and act as a performance-based reward. | **Dilution:** ownership is spread among a larger pool of shareholders. |
 
 ---
-
 ## Non-Financial Methods: Empowerment, Delegation and Purpose
 
 | Method | Meaning | Link to motivation |
@@ -27,7 +26,6 @@
 > **Key point:** Many studies suggest that senior managers with satisfactory salaries need more than financial rewards to sustain motivation.
 
 ---
-
 ## Non-Financial Methods: Teamwork
 
 **Teamwork** refers to the combined efforts of a group of workers to achieve an organisational goal.
@@ -41,7 +39,6 @@
 - Better-motivated staff increase productivity and reduce labour turnover, helping to reduce business costs.
 
 ---
-
 ## Examples of Teamwork
 
 | Example | What it involves |

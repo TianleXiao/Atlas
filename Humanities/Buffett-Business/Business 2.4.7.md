@@ -9,7 +9,6 @@
 - Help managers recognise where staff are struggling so that problems can be addressed promptly.
 
 ---
-
 ## Summative Appraisal
 
 **Summative appraisal** is a written description of an employee's performance at work, with recommendations for improvement.
@@ -19,7 +18,6 @@
 - Evaluate the performance or contribution of workers by comparing it with a predetermined standard or benchmark.
 
 ---
-
 ## 360-Degree Appraisal
 
 A **360-degree appraisal** gathers feedback on an employee's performance from a range of people who work with them — subordinates, peers, line managers and, in some schemes, external stakeholders such as customers and suppliers — rather than relying on the line manager alone.
@@ -31,7 +29,6 @@ A **360-degree appraisal** gathers feedback on an employee's performance from a 
 | Encourages teamwork because peers have a formal voice in assessing one another. | Employees may distrust its anonymity; poorly handled feedback can damage working relationships. |
 
 ---
-
 ## Effective Interviews: Behavioural and Situational Questions
 
 There are two broad categories of interview questions.

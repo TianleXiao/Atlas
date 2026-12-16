@@ -8,7 +8,6 @@
 **Overtime ban:** a directive from the labour union telling members not to work overtime beyond their contracted hours.
 
 ---
-
 ## Strike Action
 
 **Strike action** is the collective refusal of employees to work. It is usually the result of major industrial unrest, such as widespread pay disputes or serious grievances.
@@ -17,7 +16,6 @@
 - The union usually votes on strike action beforehand and then notifies management of its intention.
 
 ---
-
 ## Employer Approaches to Conflict
 
 | Method | Meaning | Key points |
@@ -26,7 +24,6 @@
 | **Closure** | The employer temporarily closes the business in response to extreme industrial action, such as a strike. | An extreme measure and a last resort, used when other approaches are exhausted and unions reject the employer's final offer. |
 
 ---
-
 ## Bargaining Strengths
 
 The bargaining strength of employers and employee representatives depends on several factors:

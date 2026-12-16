@@ -9,7 +9,6 @@
 | **Leadership styles** | The way the organisation is led is a major element of its culture. |
 
 ---
-
 ## Importance of a Strong and Cohesive Organizational Culture
 
 - Creates a sense of belonging and security because staff feel part of the organisation. This supports teamwork and raises motivation.

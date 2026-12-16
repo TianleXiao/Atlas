@@ -10,7 +10,6 @@ Physical conditions in the workplace can create communication challenges.
 - **Status-related facilities:** reserved parking, separate catering and toilets for different hierarchical levels can make staff feel detached from senior management.
 
 ---
-
 ## Technological Barriers to Communication
 
 Technological barriers arise from inadequate tools and technology for effective communication.
@@ -27,7 +26,6 @@ Technological barriers arise from inadequate tools and technology for effective 
 - **Technological failures:** software crashes and poor internet connectivity.
 
 ---
-
 ## Organizational Barriers to Communication
 
 Organizational barriers result from a lack of understanding of internal functions, structures and individual roles within a business. They affect businesses of all sizes and stem from workers being unaware of, or only partly understanding, internal structures and procedures.
@@ -40,7 +38,6 @@ Organizational barriers result from a lack of understanding of internal function
 - **Grapevine communication:** informal channels such as gossip cause information to be misinterpreted.
 
 ---
-
 ## Psychological Barriers to Communication
 
 Psychological barriers arise from individuals with contrasting mindsets, opinions or priorities. Differences in how people interpret the world can lead to disagreement and conflict, hindering effective communication.
