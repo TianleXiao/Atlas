@@ -10,7 +10,6 @@ Through-the-line promotion is an aspect of promotion that relies on the use of c
 TTL Through the Line
 
 ---
-
 ## TTL Promotion (Digital & 360)
 ![[1f35709d9c19c218185ff200c478bcd5.jpg]]
 Digital marketing is a TTL promotional technique used to promote and sell goods or services on the Internet. It involves using different online marketing channels, such as search engines, social media platforms, and emails to reach the desired target markets. Examples include the use of online banners, pop-up adverts, social media posts/stories/reels, blogs & vlogs, etc.
@@ -18,14 +17,12 @@ Another commonly used form of TTL promotion is 360 degree marketing. This is a m
 Large multinational companies such as Adidas and McDonald's also use 360 degree TTL marketing during major sporting events that they sponsor, such as the FIFA World Cup and the Summer Olympic Games.
 
 ---
-
 ## 360 Digital Marketing
 ![[dd842d6ad9c6d554ce3154fe7c707e39.jpg]]
 - More detailed information can be communicated via online advertisements, as marketers can also use embedded video clips, audio and photos to promote their goods or services on different web platforms in a unified homogeneous way.
 - Online banners and pop-up advertisements of different sizes can be specifically targeted to potential consumers, depending on the web/social media platforms used and the device being used (whether it's mobile/tablet/laptop or Android/OS/Windows)
 
 ---
-
 ## 360 Digital Marketing
 ![[67fb681b39e9b23e9e5d314c27e34077.jpg]]
 - Many organizations have set up a 'frequently asked questions' (FAQs) section on their website to pass on important information to clients.

@@ -6,7 +6,6 @@
 - A dominant firm that uses predatory pricing can inflict losses on its rivals that cannot compete by continually reducing prices.
 
 ---
-
 ## Predatory Pricing Disadvs
 ![[252b9e80164d00658a37f10320bb156b.jpg]]
 - Predatory pricing is anti-competitive, so is illegal in many countries and violates competition laws. For example, in the European Union (EU), it is illegal for a business to sell its products at a loss in order to eliminate competition.
@@ -15,7 +14,6 @@
 - It is not a sustainable pricing strategy as firms cannot afford to keep reducing prices.
 
 ---
-
 ## Premium Pricing
 ![[14fc237bc5a8619a07f5d130577aee01.jpg]]
 Premium pricing involves a business permanently setting a high price for its products because of the associated image, reputation, or status associated with its high-quality products. For example, Apple and Ferrari use premium pricing (their products are generally more expensive than those from similar competitors). Other examples include:
@@ -24,7 +22,6 @@ Premium pricing involves a business permanently setting a high price for its pro
 - Organic produce and drinks - An organic version of a fruit, vegetable, or coffee will have a premium price than regular versions of these products.
 
 ---
-
 ## Premium Pricing
 Premium pricing is also used in the case of ostentatious consumption and conspicuous consumption.
 Ostentatious consumption is the purchase of expensive products which impress and make customers feel good about themselves. A large part of the satisfaction comes from knowing the premium price paid for the product itself. Examples include Christian Dior perfumes, Rolex watches, Chanel handbags, Armani suits, and Vera Wang wedding dresses.

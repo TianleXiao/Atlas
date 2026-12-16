@@ -18,7 +18,6 @@ The project is expected to generate the following net cash flows in the five yea
 [4 marks]
 
 ---
-
 ## Comparing investment returns
 ![[1a043687e7e40e49c34f9c0e07c0d265.jpg]]
 Two investment projects, A and B, each require an investment of $1 million.
@@ -34,7 +33,6 @@ Which investment project is more attractive?
 - ✅ Project A is obviously more attractive because it yields greater returns in the early years.
 
 ---
-
 ## The pbp method benefits
 ![[dbdda2cd77f229e333668fe776efa7de.jpg]]
 - It is the easiest and fastest method to appraise investment. The results are also easy to understand and interpret/comment.
@@ -45,7 +43,6 @@ Which investment project is more attractive?
 - **Illustration**: A person standing on a mountain peak, looking out over a vast landscape.
 
 ---
-
 ## The pbp method drawbacks
 - It does not take into account the timing of receipts/inflows – the reality is that money received in the future is worth less than money received today.
 - It is not usually suitable for determining long-term projects with a long PBP, as it is showing higher risks for these types of projects.

@@ -11,7 +11,6 @@ The most common methods of measuring the size of a market are:
 - The number of competitors (rivals) in the market, because the greater the barriers of entry into the market, the fewer the rivals will exist in a particular market.
 
 ---
-
 ## Market orientation
 ![[pic_20260514151209_0.jpg]]
 “Producing a hit without listening to customers is inefficient.”
@@ -21,7 +20,6 @@ Such information can be gathered from market research, rather than from research
 Market-oriented firms use promotional strategies, such as television advertising, to inform, remind and persuade customers to purchase the products.
 
 ---
-
 ## Product orientation
 ![[pic_20260514151804_0.jpg]]
 “A lot of times, people don’t know what they want until you show it to them.”
@@ -32,12 +30,10 @@ Market-oriented firms use promotional strategies, such as television advertising
 Such businesses prioritize research and development (R&D) over market research. Product orientation tends to be used by highly innovative and tech-savvy manufacturers. Examples include Apple, Boeing, Gillette, Google, and Tesla.
 
 ---
-
 ## Market orientation advice
 If you're a competitor, please pay attention to what your competitor is doing. Being customer-focused allows you to be more pioneering. – Jeff Bezos, founder of Amazon, Inc.
 
 ---
-
 ## The advantages of market orientation as an approach to marketing include:
 - New product launches are more likely to be successful as they are based on market research, so are more likely to be accepted by the target market.
 - It helps to reduce the financial risks involved in product development by focusing on the changing needs and wants of customers and potential customers.

@@ -17,7 +17,6 @@ Disadvantages:
 - It could cause conflict in the workplace if other internal candidates feel they should have the job.
 
 ---
-
 ## External Recruitment
 ![[20261123_134947.jpg]]
 External recruitment
@@ -41,7 +40,6 @@ Disadvantages:
 - External applicants will need induction training, which increases expenses.
 
 ---
-
 ## Financial Rewards: Hourly Wage Rate
 ![[20261123_135607.jpg]]
 Financial rewards: hourly wage rate

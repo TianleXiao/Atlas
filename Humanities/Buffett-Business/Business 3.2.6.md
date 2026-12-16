@@ -9,7 +9,6 @@ Internal sources of finance vs external sources of finance, split by timescale:
 | External sources | Overdrafts, Trade credit | Loan capital, Crowdfunding, Microfinance, Business angels, Share capital, Leasing |
 
 ---
-
 ## The Business's Legal Structure
 ![[Humanities/Buffett-Business/Assets/6.png]]
 | Legal form of business | Possible sources of finance | Key issues for consideration |
@@ -20,7 +19,6 @@ Internal sources of finance vs external sources of finance, split by timescale:
 | Publicly held company | Trade credit, loan capital, overdrafts, leasing, venture capital, public share issues via the stock exchange | State of economy and stock market; Ability to move to area receiving government aid; Recent financial performance; Reputation of company and senior managers |
 
 ---
-
 ## The Cost of the Source of Finance
 **The costs incurred by firms raising financial capital can take a number of forms:**
 + The interest rate charged will depend on the level of risk that the loan represents to the lender and the firm, period of the loan, as well as the approval of the loan. E.g. a short-term term to a high-risk business might be charged at a high rate of interest.
@@ -28,7 +26,6 @@ Internal sources of finance vs external sources of finance, split by timescale:
 + The opportunity cost in terms of what has to be given up as a consequence of the decision. E.g. receiving trade credit from a supplier may be attractive, but it carries a possible opportunity cost in that the supplier may charge a higher selling price because it is, in effect, providing an interest-free, short-term loan.
 
 ---
-
 ## The Need to Retain Control
 **Some sources of finance may result in the original owners of the business losing some, or even complete control of it, namely:**
 - Share capital: If a private or publicly held company makes a succession of share issues, it may be that the number of new shares issued is greater than the number of 'original' shares. In this case, the new shareholders may gain control of the company. However, it may be possible for the company to issue shares that do not carry full voting rights to retain control, but this is less attractive for potential investors.

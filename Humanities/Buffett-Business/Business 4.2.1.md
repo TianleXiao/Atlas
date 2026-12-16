@@ -9,7 +9,6 @@ A marketing plan shows the marketing objectives and marketing strategy of a part
 Marketing strategies are the different long-term actions used by an organization to achieve its marketing goals. A marketing plan is a prerequisite to formulating marketing strategies to achieve the objectives of the organization. This in turn requires careful consideration of the four components (4Ps) of the traditional marketing mix.
 
 ---
-
 ## The marketing plan
 ![[4c20ec18a967899ab76b8fd9a93093ef.jpg]]
 A marketing plan requires consideration of all elements of the marketing mix (comprised of: product, price, promotion, place, people, processes, and physical evidence) in order to meet the marketing objectives of the organization.
@@ -25,7 +24,6 @@ The main elements of a marketing plan usually include:
 - marketing budgets, including the resources required to execute the marketing plan.
 
 ---
-
 ## Advantages of marketing plans
 ![[434685e39d46b08dac90f3ac5f952410.jpg]]
 Advantages of marketing plans (i.e. the role of marketing planning) include:
@@ -36,7 +34,6 @@ Advantages of marketing plans (i.e. the role of marketing planning) include:
 - **It can inform and improve financial decision-making. Marketing budgets can be more appropriately set to ensure that resources are used in the most cost-effective way.**
 
 ---
-
 ## Disadvantages of marketing plans
 However, marketing plans also have limitations. Disadvantages of marketing plans include:
 - Time and money are used to ensure the marketing plans are prepared in a comprehensive way. This comes at an opportunity cost, i.e. the money and resources could have been better spent on other areas of the business.

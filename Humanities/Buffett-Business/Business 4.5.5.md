@@ -4,14 +4,12 @@
 Examples include: Amazon, Lego, IKEA, Apple, McDonald's, Nintendo, and BMW.
 
 ---
-
 ## A good brand will:
 - motivate people to buy and become loyal.
 - have clear values that position it relative to competitors.
 - connect your target prospects emotionally because they will identify with and want to be associated with the brand values.
 
 ---
-
 ## Aspects of branding include:
 ![[3d596bcef03292753af457a5317db661.jpg]]
 - **brand awareness,**
@@ -20,7 +18,6 @@ Examples include: Amazon, Lego, IKEA, Apple, McDonald's, Nintendo, and BMW.
 - **brand value.**
 
 ---
-
 ## The Role Of Branding
 ![[95119650fb648fd9d329e91be535ed9e.jpg]]
 "It takes 20 years to build a reputation and five minutes to ruin it. If you think about that, you'll do things differently."
@@ -34,7 +31,6 @@ The role, or purpose, of branding includes:
 A good brand name (good brand reputation) helps an organization to gain or sustain competitive advantages. Research has consistently shown that customer purchasing habits are affected by branding to a very large extent; and in many cases, $\rightarrow$ Branding is more important to customers than prices.
 
 ---
-
 ## Brand Development
 ![[1297d2e10aecaa6b9cb0015ff8873674.jpg]]
 "A product can be quickly outdated, but a successful brand is timeless."
@@ -49,7 +45,6 @@ Common steps in the development of a brand include:
 - Creating a focused marketing mix and marketing strategy for the brand.
 
 ---
-
 ## Brand Loyalty
 "A brand that captures your mind gains behavior. A brand that captures your heart gains commitment."
 - Scott Talgo, management consultant

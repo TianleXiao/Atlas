@@ -9,7 +9,6 @@ The more well-organized that a stakeholder group is, the more that managers need
 + A key supplier of a business's major component will have more influence over the business than a supplier of minor components.
 
 ---
-
 ## Vocabulary
 + Components
 + Utmost best

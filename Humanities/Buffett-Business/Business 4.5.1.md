@@ -14,7 +14,6 @@
 This is the largest section of the IB Business Management syllabus, focusing on the 7 Ps of the marketing mix: product, price, promotion, place, people, processes, and physical evidence.
 
 ---
-
 ## The 7 ps of the marketing mix
 ![[85e94833de664facce1b7b893f4c5ebc.jpg]]
 01 Product
@@ -59,7 +58,6 @@ This is the largest section of the IB Business Management syllabus, focusing on 
 - Organisation culture
 
 ---
-
 ## Why is product vital in the marketing mix?
 ![[3f4616846debc6ffc770949164a8a4bf.jpg]]
 + "The best advert is a good product" – Professor Alan H. Meyer
@@ -70,7 +68,6 @@ This is the largest section of the IB Business Management syllabus, focusing on 
 > Some marketers argue that product is the most important of the 7Ps in the marketing mix – after all, without a product, there is nothing to promote (promotion), distribute (place), or sell (price).
 
 ---
-
 ## The BCG Matrix
 - High
   - Low

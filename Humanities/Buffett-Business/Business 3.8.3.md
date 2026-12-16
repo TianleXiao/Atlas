@@ -8,7 +8,6 @@ PBP = \frac{\text{Cost of investment}}{\text{Contribution per month}}
 $$
 
 ---
-
 ## Payback period formula
 ![[0bbcafa6f226b96db921961b605c1c0b.jpg]]
 $$
@@ -17,7 +16,6 @@ $$
 - A shorter payback period is preferred to a longer one, as it minimizes the risks of an investment project and earns profit for the business at an earlier date. The larger the contribution (or net cash flow) per month, the shorter the payback period.
 
 ---
-
 ## Calculating the pbp (1)
 ![[4db15aa830d320adf38f9226122f68c1.jpg]]
 - Example 1: Constant net cash flow contribution
@@ -30,11 +28,9 @@ $$
 - The cumulative net cash flow for a particular year is the net cash flow in the previous year plus the net cash flow of the current year.
 
 ---
-
 ## Calculating the pbp (2)
 
 ---
-
 ## Example 2: Changing net cash flow (contribution)
 ![[fbc3af46b5cdf503a4d142015f17db11.jpg]]
 Suppose that Thornton Inc. is deciding whether to spend $78,000 on a new machine that is expected to generate net cash flows over 5 years.

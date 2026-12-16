@@ -8,7 +8,6 @@
 | Purpose (use) | To ensure that a firm covers all its costs and makes a predetermined profit. | To ensure that each sale contributes enough to cover variable costs and towards covering fixed costs so as to generate a profit. |
 
 ---
-
 ## Contribution Pricing Advs (HL)
 ![[c6bc2f9c95fff1b4cb082639419f071d.jpg]]
 - Contribution analysis enables managers to determine which products from the firm's product portfolio generate the highest (and the least) amount of total contribution. Products with the highest total contribution are prioritized as these contribute the most towards paying the firm's fixed costs. Products that contribute the least amount may be discontinued.
@@ -17,7 +16,6 @@
 - It is a useful pricing method to decide on the price to charge customers for a special or additional order.
 
 ---
-
 ## Contribution Pricing Disadvs (HL)
 ![[e3655bd24e7f8cecac496c929530e33f.jpg]]
 - Contribution pricing assumes that the selling price of a product is constant, but customers are often given price discounts.
@@ -26,7 +24,6 @@
 - Contribution analysis assumes that manufacturers produce and sell exactly the same number of units. In reality, producers often make more than they can sell, and there are often spoilages (damage) to stocks (inventories) which can therefore not be sold to customers.
 
 ---
-
 ## Price Elasticity Of Demand (Ped) (HL)
 Price elasticity of demand (PED) measures the extent to which the demand for a product changes due to a change in its price. For example, the demand for fresh flowers during Valentine's Day and Mothers' Day is less price-sensitive than during off-peak periods. Hence, florists know they are able to charge higher prices during these times of the year.
 - Knowledge of PED is not only about being able to set higher prices to customers who can afford to pay. Statistically, restaurants and cinemas throughout the world face their quietest trading day of the week on a Tuesday, which is why many of these businesses offer discounted prices to diners and cinema-goers on Tuesdays.

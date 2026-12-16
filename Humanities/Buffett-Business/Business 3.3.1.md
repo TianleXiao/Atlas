@@ -2,7 +2,6 @@
 Light industry VS Heavy industry (The differences in capital)
 
 ---
-
 ## Production Costs
 + Production costs refer to the costs a company incurs from manufacturing a product or providing a service that generates revenue.
 + Production costs can include a variety of expenses, such as labor, raw materials, consumable manufacturing supplies, and general overhead like rent and business rates.
@@ -11,16 +10,13 @@ $$ $$ATC=AVC+AFC$$
 →Total costs can be determined by adding together the total direct materials and labor costs as well as the total manufacturing overhead costs.
 
 ---
-
 ## Total VS Average cost
 $$ATC=\frac{TC}{Output}$$
 
 ---
-
 ## Fixed vs Variable Expenses
 
 ---
-
 ## Fixed Costs
 - Fixed costs (FC) are costs that are fixed in the short-term running of a business and have to be paid even when no production is taking place.
 - These costs do not depend on the amount of output produced.
@@ -28,7 +24,6 @@ $$ATC=\frac{TC}{Output}$$
 - Fixed Costs (FC) are sometimes referred to as overhead or indirect costs.
 
 ---
-
 ## Average Fixed Cost
 ![[3519e7c8ab30dea146c8c3a7ad255ac0.jpg]]
 - Average Fixed Cost (AFC) is the fixed cost per unit of output.
@@ -44,7 +39,6 @@ $$ATC=\frac{TC}{Output}$$
 $$Average \ Fixed \ Cost \ (AFC) = \frac{Total \ Fixed \ Cost \ (TFC)}{Total \ Output}$$
 
 ---
-
 ## Variable Costs
 - Variable costs (VC) are costs that are variable in the short-term running of a business and are paid according to the output produced.
 - The more the production, the more the variable costs are.
@@ -56,7 +50,6 @@ $$Average \ Fixed \ Cost \ (AFC) = \frac{Total \ Fixed \ Cost \ (TFC)}{Total \ O
 - Advertising and publicity
 
 ---
-
 ## Average Variable Cost
 Variable Cost (AVC) is the variable cost per unit of output.
 | Total variable cost ($) | Average variable cost ($) |
@@ -69,7 +62,6 @@ Variable Cost (AVC) is the variable cost per unit of output.
 $$ATC = AVC + AFC$$
 
 ---
-
 ## Total Costs
 ![[a17c80f6a51d5abd70a3ef07594b81ba.jpg]]
 ![[f5c22e68662df89f805c1f57664ef706.png]]
@@ -77,6 +69,5 @@ $$ATC = AVC + AFC$$
 *This is a simple graph showing the relationship between TC, FC and VC. The gap between the TC and the TVC indicates the TFC.*
 
 ---
-
 ## Vocabulary
 + Components

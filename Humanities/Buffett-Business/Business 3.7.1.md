@@ -6,13 +6,11 @@ Cash flow refers to the movement of a business organization's cash inflows (cash
 Cash flow forecasting and cash flow statements are often used to measure the financial health of a business. This is because the comparison of cash inflows and cash outflows enables managers to determine whether the organization is able to pay its costs in order to maintain its business operations.
 
 ---
-
 ## Cash flow statement
 ![[21bdd1418efd3a3f5162964cd1acd563.jpg]]
 A financial statement that aggregates a company's cash inflows and outflows from operations, investing, and financing over a set period of time.
 
 ---
-
 ## Profit vs cash flow
 ![[28dd225811155f7eaaf7f58e35fea984.jpg]]
 Cash flow is the movement of cash into and out of a business over a period of time.
@@ -28,7 +26,6 @@ Remember the good old formula: Profit = Sales revenue - Total costs
   - The initial hype for a new product may bring in plenty of cash, but unless the firm is able to control its costs (e.g. marketing costs), it will not be profitable.
 
 ---
-
 ## Tesla’s race towards profitability
 ![[38b5b510d557c464d618c7d55237033e.jpg]]
 **Example: Tesla**
@@ -36,7 +33,6 @@ For example, both Amazon and Netflix took about 7 years of operation before beco
 → It is therefore more important to pay attention to the firm’s cash flow than to profit in the early stages. Ultimately, a business must have sufficient cash flow to continue operating, whether it is profitable or not.
 
 ---
-
 ## Working capital cycle / cash conversion cycle
 - Working capital (sometimes called **net current assets or circulating capital**) refers to cash or other liquid assets available to a business for its daily operations.
   - Positive working capital shows that a business is able to pay off its short-term liabilities very quickly, while a negative working capital indicates the business is unable to do so.

@@ -8,7 +8,6 @@
 - Access to information influences organizational responses to external factors.
 
 ---
-
 ## Project-Based Organization: Example
 ![[ee7565979a2d2d5f9a2ee8f9a7bbdede.jpg]]
 - In the example below, 3 concurrent projects are managed by separate project managers in the organization, each overseeing 8 team members redeployed from different departments.
@@ -32,7 +31,6 @@ Project Z
   - Department E, × 1 staff
 
 ---
-
 ## Project-Based Organization: Advs/Disadvs
 ![[5feb0d2f606d8ce350c9255284854888.jpg]]
 Advantages:
@@ -47,7 +45,6 @@ Matrix organization — Multiple managers
 Project-based organization — Project managers
 
 ---
-
 ## Shamrock Organization: Outsourced Vendors
 ![[9ede8b8327266b01c1382c5c184cdd02.jpg]]
 Outsourced vendors, also known as outsourced workers or contractual fringe, are individuals or organizations hired on a contract basis for specific non-core roles like security, catering, accounting, or marketing.

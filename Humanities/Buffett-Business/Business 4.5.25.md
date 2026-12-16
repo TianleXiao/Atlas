@@ -12,7 +12,6 @@
 - Queueing systems and waiting times.
 
 ---
-
 ## P For Physical Evidence
 ![[Pasted image 20261016152440.png]]
 - Physical evidence – the importance of tangible physical evidence in marketing a service.
@@ -26,7 +25,6 @@
 - Presentation of staff, such as uniforms and business attire
 
 ---
-
 ## P For Physical Evidence (Examples)
 ![[Pasted image 20261016152454.png]]
 - Students choosing a university for higher education will be interested in the physical environment as well as the quality of the courses on offer. For example, students (the customers) will be concerned about the quality of their accommodation and learning environment (such as learning spaces on campus and other on-site facilities).
@@ -35,7 +33,6 @@
 - This can have a direct impact on their level of productivity and motivation.
 
 ---
-
 ## Appropriate Marketing Mixes
 ![[Pasted image 20261016152508.png]]
 An effective marketing mix, be it the traditional 4 Ps for the marketing of goods or the 7 Ps for the marketing of services, helps to ensure that a business meets the needs of its customers. Getting the marketing mix right requires an integrated approach, i.e., all elements of the 7 Ps are complementary (work together) and consistent (reinforce each other).

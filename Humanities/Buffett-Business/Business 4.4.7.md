@@ -11,7 +11,6 @@ Two excellent websites that contain data from governments, which could be useful
 - **CIA World Factbook (www.cia.gov/library/publications/the-world-factbook/)**
 
 ---
-
 ## Government publications advantages
 ![[50395fd61227906012f2cc01702ee13b.jpg]]
 - Official data and statistics from the government are usually comprehensive, reliable and up-to-date.
@@ -19,18 +18,15 @@ Two excellent websites that contain data from governments, which could be useful
 - A lot of government publications are available for free.
 
 ---
-
 ## Government publications disadvantages
 ![[555dfff05ee60b424243201374b35249.jpg]]
 Due to the vast amount of information available, identifying and locating government publications can be difficult.
 
 ---
-
 ## Media articles
 Media articles are professional documents or articles in print or online media. Unlike academic journals, media articles are written by trained journalists and authors, rather than by academics at university. Like government publications, media articles provide a very vast range of market research information.
 
 ---
-
 ## Examples of media articles include:
 - Newspapers (published and online), such as The New York Times, The Guardian, Daily Mail, The Times of India, China Daily, The Washington Post, and USA Today.
 - News magazines, such as Newsweek, TIME, Businessweek, and The Economist.

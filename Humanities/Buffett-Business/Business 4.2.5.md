@@ -8,7 +8,6 @@ Several categories of products can be identified from a typical position map tha
 - Cowboy products are those perceived by customers to be of low quality but high price. This strategy is not sustainable, as customers regard these as 'rip off' products. However, it may be used by firms to maximize sales in the short term.
 
 ---
-
 ## Mass markets vs niche markets
 ![[2af0e698041c5f0f76a26fa5a6461058.jpg]]
 Niche and mass markets are alternative approaches to marketing.
@@ -16,13 +15,11 @@ Niche marketing is an approach that involves businesses focusing on a relatively
 Mass marketing, by contrast, is an approach that involves businesses targeting all customers (all segments) in the market for a particular product. It focuses on selling standardized (homogeneous) products to the general public or a large group of customers.
 
 ---
-
 ## Niche marketing
 ![[7194dbe835cc8f6619e670e175b8a981.jpg]]
 Niche marketing is a specific marketing strategy or marketing approach that focuses on identifying and meeting the needs and wants of a small market segment. For example, the following are examples of niche market sports: Cliff diving, Curling, Drag racing, Horse riding, Snowboarding, Synchronised swimming, Ultimate frisbee, and Wakeboarding. Businesses operating in niche markets supply highly-specialized products to cater for a small and select target market. It is a clearly identifiable group of customers who have unique needs, tastes and preferences. It is usually a subset of a larger market. For example, the IB offers some niche subjects at Standard Level within the overall IBDP.
 
 ---
-
 ## Niche markets
 Niche markets often create business opportunities for small firms to compete with larger companies that may have an established customer base and larger market share.
 Prices in niche markets tend to be relatively high because:

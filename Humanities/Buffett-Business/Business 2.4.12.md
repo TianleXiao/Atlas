@@ -31,7 +31,6 @@ It also helps workers develop their skills and expertise so that they become mor
 - Helps them integrate into the corporate culture more quickly.
 
 ---
-
 > [!note]- Source slides
 > ![[20261125_104229.jpg|560]]
 >

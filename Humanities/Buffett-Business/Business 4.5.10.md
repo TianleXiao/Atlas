@@ -8,7 +8,6 @@ For example, all major airlines use dynamic pricing to set ticket prices. When c
 - how far in advance customers book their flight (the earlier customers book, the cheaper the price tends to be).
 
 ---
-
 ## Dynamic Pricing Advs
 ![[b059d79b5875fe1ceab1f52dc4388c6a.jpg]]
 - Businesses that use dynamic (surge) pricing can increase sales revenue by capturing the willingness of customers to pay more during peak periods.
@@ -17,7 +16,6 @@ For example, all major airlines use dynamic pricing to set ticket prices. When c
 - Dynamic price changes are automated (based on computer software, data, and the use of mathematical algorithms) in order to adjust pricing accordingly.
 
 ---
-
 ## Dynamic Pricing Disadvs
 ![[b9c883317cf294b14ac28c6cacc36152 1.jpg]]
 - Consumers who are charged higher prices may feel disgruntled (ripped off or cheated).
@@ -26,7 +24,6 @@ For example, all major airlines use dynamic pricing to set ticket prices. When c
 - There is also the potentially high cost for the business to monitor and evaluate the data needed for dynamic pricing.
 
 ---
-
 ## Competitive Pricing (HL)
 Competitive pricing (often called competition-based pricing) is a pricing method where businesses set their prices based on what rivals are charging. Hence, competitive pricing is one of the simplest pricing methods available to businesses. It is suitable in highly competitive markets where products are homogeneous or have very similar attributes and functions.
 For example, mobile phones are often competitively priced.

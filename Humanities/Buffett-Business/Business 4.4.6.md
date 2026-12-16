@@ -6,7 +6,6 @@
 - The data is not exclusive to any organization, as rivals can also purchase these reports, or subscribe to agencies that provide up-to-date analyses.
 
 ---
-
 ## Academic journals
 ![[bca99d444ba9133b832b6c890e488d74.jpg]]
 Academic journals, also known as scholarly journals, are publications that contain the latest educational research and academic theory. They are written and produced by leading academics from universities across the world, in different academic disciplines, such as psychology, science and economics. Some examples include:
@@ -20,7 +19,6 @@ Examples of business management theories that first appeared in academic journal
 → Articles in academic journals are usually peer-reviewed to ensure credibility.
 
 ---
-
 ## Academic journals advantages
 ![[29faf7b6fa19712fc7581ce700b6bc7c.jpg]]
 - Articles published in scholarly journals contain the most up-to-date research in an academic discipline.
@@ -28,6 +26,5 @@ Examples of business management theories that first appeared in academic journal
 - The data and information in the academic journal is likely to be reliable as it has been produced by scholars in a systematic way, and with the feedback and assessment of peers.
 
 ---
-
 ## Academic journals disadvantages
 - The information is not always relevant and may not apply to some businesses, and the contents or findings are often contested, purely theoretical and may not be practical.

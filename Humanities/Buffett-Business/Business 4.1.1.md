@@ -4,7 +4,6 @@
 Marketing is the management task that links the business to the customer by identifying and meeting the needs and wants of customers in a profitable manner.
 
 ---
-
 ## Defining marketing
 ![[c39e530f453261aca397f2a19553fede.jpg]]
 Marketing is the art of determining the goods and services required to meet the needs and wants of customers in a sustainable way. Most marketing activities are concerned with anticipating, identifying and satisfying the needs and wants of the market, profitably.
@@ -16,7 +15,6 @@ Marketing is the art of determining the goods and services required to meet the 
 > - Marketing is about earning more profits.
 
 ---
-
 ## The marketing function
 ![[pic_20260513092453_0.jpg]]
 Marketing is the process of planning and undertaking the perception, pricing, promotion and distribution of goods and services to create and maintain relationships that will satisfy individual and organizational objectives.
@@ -27,7 +25,6 @@ The marketing function of an organization strives to provide the market with:
 - and with the right promotion (effective and adequate) to entice customers to buy the products.
 
 ---
-
 ## The marketing function
 The marketing function will discuss and negotiate with:
 - the operations function over how much can be produced and what the costs will be.

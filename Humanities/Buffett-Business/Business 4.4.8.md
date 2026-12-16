@@ -7,7 +7,6 @@
 - The growing popularity of social media and social media marketing (SMM) mean that news via media articles can be easily spread/shared via social networks (such as Twitter/X, Facebook and Instagram).
 
 ---
-
 ## Media articles disadvantages
 ![[92f64742e9c1382ff1e0e560432d83ff.jpg]]
 - There is potential bias from the journalists and authors, especially op-eds, opinions and editorials, which are usually subjective commentaries on the zeitgeist.
@@ -15,7 +14,6 @@
 - Many magazines, such as IB Review, require a paid subscription in order for users to access the resource.
 
 ---
-
 ## Online content
 ![[8d771aa29393db534240e28b3ceddfdd.jpg]]
 Online content, in the context of market research, refers to the gathering of data and information from the Internet, such as company websites on the world wide web.
@@ -25,7 +23,6 @@ Market researchers may be able to use blogs, podcasts, vlogs, and social media p
 However, given the vast volume of information available online, market researchers need to consider how reliable the information is, irrespective of whether this has to be paid for.
 
 ---
-
 ## Online content advantages
 - Online content can provide market researchers with access to a large and broad range of data and information.
 - Information is generally available quickly and at relatively low cost. A lot of online content is readily available free of charge.

@@ -6,14 +6,12 @@
 - There is flexibility as the business can make changes to prices to accommodate changes in the industry.
 
 ---
-
 ## Competitive Pricing Disadvs (HL)
 ![[fa529e1950d8ccbc7a318ab407b9fd5e 1.jpg]]
 - It is difficult to stand out in a highly competitive market if prices are similar to those of rivals. The business will therefore have to compete on non-price factors, such as improved advertising, branding, packaging, and improved customer loyalty schemes - all of which can be rather expensive.
 - The task of collecting and comparing price data from competitors can be time-consuming and expensive, especially for smaller businesses. This could include the cost of purchasing monitoring software.
 
 ---
-
 ## Contribution Pricing (HL)
 ![[ba65ba52d9be534b4f126fa6f2f9c0a8.jpg]]
 Contribution pricing is a pricing method that involves setting a price greater than the per unit variable costs of production to ensure that a positive contribution is made towards the firm's fixed costs. For example, if a firm has variable costs per unit of \(\$5\) and a selling price of \(\$9\), then each unit sold earns a contribution of \(\$4\) towards the payment of fixed costs.
@@ -25,7 +23,6 @@ But if the selling price is \(\$12\), then:
 - Break-even = Fixed costs / Unit contribution = \(\$600 / \$8 = 75\) units (hotdogs).
 
 ---
-
 ## Contribution Pricing (Cont.)
 It can be seen that a higher contribution per unit leads to a quicker break-even. In the previous case, by raising the price by \(20\%\), the firm can break even at a much lower number of hotdogs. However, a higher price could mean fewer customers, so knowledge of price elasticity of demand (see next pricing method) can be beneficial prior to determining which price to set.
 Contribution pricing can be used by businesses to decide whether to accept special or additional orders. This is because the additional order contributes to the firm's fixed costs.

@@ -13,7 +13,6 @@ $$
 \frac{(\text{total returns} - \text{capital cost}) \div \text{years of use}}{\text{capital cost}} \times 100$$
 
 ---
-
 ## The arr method benefits
 ![[pic_20260427105223_0.jpg]]
 - It is relatively straightforward to calculate, and easy for people to understand.
@@ -22,7 +21,6 @@ $$
 - The method can be useful to help managers, shareholders and other decision-makers to compare the relative attractiveness of different investment projects that cost different amounts of money (as the ARR figure is expressed as a percentage of the initial costs).
 
 ---
-
 ## The arr method drawbacks
 - The **ARR** ignores the timings of future net cash flows, so money received in the future is worth less than it would be if received today. This means the **ARR** may overestimate the real or true value of the financial returns on an investment.
 - The **ARR** focuses on profits (which are estimates at best, and not entirely received until the distant future), rather than on cash flow (which is the 'lifeblood' of a business). Irrespective of the forecast **ARR**, without sufficient cash flow, the business will not survive.

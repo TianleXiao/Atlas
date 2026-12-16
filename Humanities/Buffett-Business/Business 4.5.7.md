@@ -10,7 +10,6 @@ Penetration pricing is setting a low price in order to enter an industry. It all
 Netflix, when it first started out as a DVD rental service, used penetration pricing ($1 monthly subscription!) to encourage customers to try their service which helped it create a large customer base.
 
 ---
-
 ## Penetration Pricing Advs
 ![[0054b8c1ef5a558387b29aa31c8cf550.jpg]]
 - Allows a business to enter a market and/or to launch a new product into an existing market, acquiring brand recognition rapidly.
@@ -20,7 +19,6 @@ Netflix, when it first started out as a DVD rental service, used penetration pri
 - Low prices (and hence lower profit margins) can force businesses to concentrate on improved cost control and higher levels of productivity.
 
 ---
-
 ## Penetration Pricing Disadvs
 - Penetration pricing is not a sustainable (long-term) pricing strategy as low prices can lead to losses or very low profit margins.
 - If costs rise suddenly due to external factors, the business could find the low prices are no longer a profitable option.

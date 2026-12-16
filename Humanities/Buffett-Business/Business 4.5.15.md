@@ -9,7 +9,6 @@ As newspaper firms have their own dedicated websites, they can have a much wider
 Unlike other print media, such as magazines or outdoor posters, newspapers have a very short shelf-life.
 
 ---
-
 ## Outdoor Advertising
 ![[5afafa4d5c719c410d504905255e099b.jpg]]
 Outdoor advertising refers to the use of commercial billboards, banners and posters to promote a business, its brands or its products.
@@ -21,7 +20,6 @@ Billboards may have become overused that critics may argue that it creates adver
 Outdoor advertising media is prone to damage from vandalism or extreme weather conditions.
 
 ---
-
 ## Celebrity Endorsements
 ![[9885f84161f53379e9a2d2d5082af33d.jpg]]
 Celebrity endorsement (or celebrity branding) refers to the use of celebrities (such as famous film stars, musicians, singers and sports personalities) to promote a brand or an organization. E.g. celebrities used by Pepsi to endorse its products have included: Britney Spears, David Beckham, Beyoncé, One Direction, Nicole Kidman and Michael Jackson.
@@ -32,7 +30,6 @@ Some of the world's top athletes earn more from sponsorship contracts than they 
 Celebrity scandals can create a negative image for the brand that the celebrity is associated with, thus negatively affecting sales of the branded product.
 
 ---
-
 ## Below-The-Line (Btl) Promotion
 Below the line (BTL) promotion refers to the use of non-mass media promotional activities, allowing the business to have direct control as it is mainly aimed at a targeted audience.
 The main methods of BTL promotion include:

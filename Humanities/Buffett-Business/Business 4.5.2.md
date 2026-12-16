@@ -7,11 +7,9 @@ To remain successful:
 - Apple would also need to ensure an appropriate marketing mix (the 7 Ps) is devised and implemented.
 
 ---
-
 ## Farewell iPod:
 
 ---
-
 ## The rise and fall of an icon
 ![[319dda0b70a94492f0f5680f2fe57d57.jpg]]
 iPod sales in units and as a percentage of Apple's total revenue*
@@ -20,11 +18,9 @@ iPod sales in units and as a percentage of Apple's total revenue*
 (Chart data ranges from 0m to over 495m units with corresponding revenue share percentages over time.)
 
 ---
-
 ## The relationship between the plc and the marketing mix
 
 ---
-
 ## Research & development (pre-launch)
 - Market research conducted to discover what products would appeal to potential customers.
 - Creating prototypes and test marketing activities.
@@ -33,17 +29,14 @@ iPod sales in units and as a percentage of Apple's total revenue*
 - Investment costs will be very high (especially for R&D), profit will be negative, and cash flow will be negative.
 
 ---
-
 ## Development
 ![[a26d4e76819156b1fefb55d8aa240b58.jpg]]
 - Start of the product journey. Market research & product development stage.
 
 ---
-
 ## The relationship between the plc and the marketing mix
 
 ---
-
 ## Introduction (launch)
 - A promotional mix is used to raise awareness of the product (a question mark in the Boston Matrix), e.g. advertising and sales promotions.
 - A high price might be set in an attempt to recoup the costs of R&D, especially if there is very limited competition in the market. Alternatively, for some products, a low price may be suitable to establish itself in an existing market and/or to gain market share.

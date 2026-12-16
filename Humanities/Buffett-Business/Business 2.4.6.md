@@ -15,7 +15,6 @@ Expectancy x Instrumentality x Valence = Motivation
 - Reward: Do I find the rewards desirable?
 
 ---
-
 ## Employee Turnover: Causes and Costs
 ![[38bab8c8fb9565714cb7a70c6f2010c6.jpg]]
 Employee turnover
@@ -32,7 +31,6 @@ Causes of employee turnover:
 Employee turnover cost as annual direct cost of turnover: $5,500 COST OF TURNOVER
 
 ---
-
 ## Performance Appraisal and Its Objectives
 ![[e1d7642a10933738d0ac0223b21e308e.jpg]]
 Appraisal
@@ -46,7 +44,6 @@ The appraisal is the regular review of an employee's job performance and overall
 Appraisal: assessment of an individual's performance in line with his/her job description and the tasks and responsibilities set in their job description.
 
 ---
-
 ## Appraisal: Objectives and Outcomes
 ![[e5114240218210d172ffda1f302ac34b.jpg]]
 Appraisal objectives:

@@ -6,7 +6,6 @@
 - Results are likely to be accurate, realistic and representative as behaviours are monitored. In any case, observations tend to be more objective than interviews or surveys as bias is largely removed.
 
 ---
-
 ## Secondary market research
 Secondary market research, also known as desk research, refers to the collection of data and information that was previously collected by another source, i.e. the data or information already exists about a product, business, or market.
 Examples include gathering sources from:
@@ -18,7 +17,6 @@ Examples include gathering sources from:
 Information available on the internet
 
 ---
-
 ## Methods of secondary research
 ![[e95865e3b8fbf2213372ee18912aed1c.jpg]]
 - Government & non-government agencies
@@ -26,7 +24,6 @@ Information available on the internet
 - Educational institutions
 
 ---
-
 ## Market analyses
 ![[bca38b6a4651adc162aa4bf8110e4fe2.jpg]]
 A market analysis report contains data and information about a particular product, market or industry. The market research information might include up-to-date data such as market size, market growth, and information on competitors.
@@ -37,7 +34,6 @@ The market leaders and key market trends, market share analysis for major player
 ➔ Businesses often use market analyses to help prepare their business plans and corporate strategies.
 
 ---
-
 ## Market analyses advantages
 - **Market analyses are generally cheaper, and less time-consuming to gather, than primary market research as an alternative.**
 - **In addition, as a form of secondary research, the information has already been gathered and is available. This helps firms to quickly access up-to-date detailed market data and trends, about various aspects of a product, market or industry.**

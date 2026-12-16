@@ -9,7 +9,6 @@ There are a number of reasons why businesses may undertake investment:
 - The final decision will depend upon managers/BoD's assessment of these two factors.**
 
 ---
-
 ## Risk & investment appraisal
 ![[5c0ee6da51d9f933cc132f47e378ce1a.jpg]]
 Risk can be defined as uncertainty that is quantifiable, or that can be measured.
@@ -21,7 +20,6 @@ There are two major types of risk:
 - More sophisticated techniques use the theory of probability to attempt to arrive at more accurate and less risky predictions.
 
 ---
-
 ## Assumptions & considerations for investment appraisal
 ![[596bb475cd3a779f3faa8d4717557cc3.jpg]]
 These financial techniques are valuable but do depend upon a number of assumptions:
@@ -35,7 +33,6 @@ There are two major considerations for managers when deciding whether or not to 
 The amount of time it takes to recover the cost of an investment.
 
 ---
-
 ## 3 main methods of investment appraisal
 **Measured in:**
 - **Payback period**

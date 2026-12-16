@@ -6,14 +6,12 @@ The focus group members are assembled together so that researchers can ask and d
 A consumer panel refers to a **focus group** comprised of people who belong to the firm's target segment(s). For example, a motorcycle manufacturer is likely to include (loyal) motorcycle riders and enthusiasts in the group, to provide expert feedback. Typically, the researcher will observe, record and analyse the behaviour or responses of the members of the focus group.
 
 ---
-
 ## Focus groups advantages
 ![[pic_20260605104930_0.jpg]]
 - They help the business to identify the desires and preferences of different segments of the market. This helps the organization to improve its marketing mix and strategy.
 - They enable market researchers to gather the opinions and attitudes of customers, and what appeals to them as consumers of the particular product.
 
 ---
-
 ## Focus groups disadvantages
 ![[pic_20260605111116_0.jpg]]
 - They can be time-consuming and expensive, as the participants of a focus group are usually paid for their time.
@@ -21,7 +19,6 @@ A consumer panel refers to a **focus group** comprised of people who belong to t
 - Similarly, peer pressure and courtesy may force participants to give more polite or somewhat unreliable answers.
 
 ---
-
 ## Observations
 Observations are a form of primary market research that involve researchers watching, monitoring and recording how customers behave or react to certain situations.
 For example:

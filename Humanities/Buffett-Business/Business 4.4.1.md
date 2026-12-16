@@ -6,7 +6,6 @@
 - **Patagonia's USP** isn't a product, a quality, or feature, but their reason for existing (its mission) - "We're In Business To Save Our Home Planet." This mission establishes the company as more than just a clothing brand, with 1% of its sales revenues being pledged to the preservation and restoration of the planet.
 
 ---
-
 ## Advantages of differentiation
 ![[951a31186e7fa03e8c6755c453542437.jpg]]
 - Differentiation enables businesses to charge higher prices due to the distinctive features or aspects of the products they sell.
@@ -17,7 +16,6 @@
 - Ultimately, successful differentiation creates competitive advantages for a business, such as market leadership and dominance.
 
 ---
-
 ## Market research
 ![[d1f45bfef132c8e62c5391b54b0c3161.jpg]]
 + Market research is the process of gathering, analyzing and producing data relevant to the marketing activities of a business.
@@ -26,11 +24,9 @@
 + Essentially, market research is carried out so that the organization can get a better understanding of its customers, competitors, and markets.
 
 ---
-
 ## Why market research?
 
 ---
-
 ## Reasons why organizations carry out market research include the need to:
 - Gather information regarding customer tastes and preferences, such as product design.
 - Determine the likelihood of customers buying certain products (particularly important for product innovation).

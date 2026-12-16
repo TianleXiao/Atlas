@@ -8,7 +8,6 @@ The learning outcomes (or assessment objectives) for this section are:
 → Investment appraisal enables decision makers to make a more informed decision, based on quantitative methods. Whilst qualitative factors may also be considered in decision-making, these are rather subjective in nature.
 
 ---
-
 ## The importance of investment decisions
 ![[03b65d43d00c947c4852cd6923061b59.jpg]]
 - Along with Steve Wozniak and Steve Jobs, Ronald Wayne co-founded Apple. Ronald Wayne sold his shares for only $800 after just 12 days with the company. He had a 10% stake in the company, which would be worth over $200 billion today (with Apple's valuation being around $2 trillion). This could have made Wayne one of the top 5 richest people on the planet.
@@ -16,7 +15,6 @@ The learning outcomes (or assessment objectives) for this section are:
 - Blockbuster refused a partnership proposal made by Netflix back in 2000. Blockbuster went bankrupt in 2011. At the start of 2021, Netflix had more than 200 million paid subscribers. The company had sales revenues in excess of $25 billion in 2020 – or more than $68.49 million per day.
 
 ---
-
 ## Investing or not investing?
 ![[26cdc3d25d096a918d705444d1a439b9.jpg]]
 **Investment refers to the capital expenditure of a business (i.e. the purchase of fixed assets or a business venture by acquisition/takeover) with the intention of a financial return on the investment in the future.**
@@ -27,7 +25,6 @@ The essential questions that managers need to ask regarding any investment are:
 **Investment appraisal is the formal process of quantifying the financial risks of an investment decision. It helps to determine if a capital investment project is worthwhile, by examining the costs of the investment and the expected return on investment.**
 
 ---
-
 ## Investment opportunities
 **Investment opportunities can exist in a variety of situations:**
 - **When contemplating introducing new products:** A business may assess the likely costs and returns from investing in one or more new products.
