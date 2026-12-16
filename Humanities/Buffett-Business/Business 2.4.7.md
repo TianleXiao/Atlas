@@ -33,7 +33,7 @@ Typical drawbacks:
 - Employees may distrust its anonymity and, if feedback is not handled carefully, it can damage working relationships.
 
 ---
-## Structured Interview Questions
+## Effective Interviews: Behavioural and Situational Questions
 ![[20261123_133239.jpg]]
 Behavioural-based questions are used to assess a candidate's behavioural pattern and initiative. Such questions typically start off as "Explain an example of when you..." or "Tell me about..."
 

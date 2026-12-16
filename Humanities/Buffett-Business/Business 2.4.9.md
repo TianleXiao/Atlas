@@ -1,4 +1,4 @@
-## Financial Rewards: Salary
+## Financial Rewards (Overview)
 ![[20261124_092434.jpg]]
 Salary
 

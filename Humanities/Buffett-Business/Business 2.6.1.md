@@ -1,10 +1,10 @@
-![[20261202_102348 2.jpg]]
+## Formal Methods of Communication
+![[20261202_102348.jpg]]
 
 ---
-![[20261202_102348 3.jpg]]
-
----
+## Formal Communication in the IB World
 ![[20261202_103446.jpg]]
 
 ---
+## Advantages of Formal Communication
 ![[20261202_103901.jpg]]
