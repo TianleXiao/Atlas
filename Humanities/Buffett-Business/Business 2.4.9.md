@@ -1,116 +1,115 @@
 ## Financial Rewards (Overview)
-![[20261124_092434.jpg]]
-Salary
 
-Advantages:
-- It gives security of income.
-- It gives status compared to time-rate or piece-rate payment systems.
-- It aids in costing — the salaries will not vary for one year.
-- It is suitable for jobs where output is not measurable.
-- It is suitable for management positions where staff are expected to put in extra time to complete a task or assignment.
-
-Disadvantages:
-- Income is not related to effort levels or productivity.
-- It may lead to complacency of the salary earner.
-- Regular appraisal may be needed to assess whether an individual should move up a salary band, although this could be an advantage if this becomes a positive form of worker appraisal.
+Financial rewards can be linked to time worked, output, sales or business performance. Each method has different effects on motivation, cost control and teamwork.
 
 ---
 
-## Wages vs Salaries, Gross and Net Earnings
-![[20261124_092945.jpg]]
-Wages vs salaries
+## Salary
 
-It is a common mistake to use "salary" and "wage" interchangeably.
+**Salary** is a fixed payment, usually expressed as an annual amount and paid regularly.
 
-- Salaries are a fixed cost whereas wages are a variable cost.
-- The term "remuneration" or "earnings" might be better to use.
+| Advantages | Disadvantages |
+|---|---|
+| Provides security of income. | Income is not related to effort or productivity. |
+| Gives status compared with time-rate or piece-rate systems. | May lead to complacency. |
+| Aids costing because salaries remain fixed for the year. | Regular appraisal may be needed to decide whether an employee should move up a salary band. |
+| Suitable where output is difficult to measure. | |
+| Suitable for managerial roles where staff are expected to work extra time when needed. | |
 
-Gross earnings means the total amount earned during a period of time.
+---
 
-Net earning is the take-home pay after income tax and other deductions are paid.
+## Wages vs Salaries; Gross and Net Earnings
+
+It is a common mistake to use **salary** and **wage** interchangeably.
+
+| Salary | Wage |
+|---|---|
+| A fixed cost for the business. | A variable cost for the business. |
+| Usually paid monthly or annually. | Usually paid per hour worked or per unit produced. |
+
+- **Remuneration** or **earnings** may be better general terms because they cover both.
+- **Gross earnings:** the total amount earned during a period before deductions.
+- **Net earnings:** take-home pay after income tax and other deductions have been paid.
 
 ---
 
 ## Commission and Bonus
-![[20261124_093327.jpg]]
-Commission and bonus
 
-Commission: payment to sales staff based on the value of the items they sell.
+**Commission:** payment to sales staff based on the value of the items they sell.
 
-Advantage:
-- Pay linked with sales.
+| Advantage | Disadvantages |
+|---|---|
+| Pay is directly linked to sales. | Pay is not guaranteed and may not cover basic needs. |
+| | May damage team cohesiveness if it encourages unhealthy competition between colleagues. |
 
-Disadvantages:
-- Pay is not guaranteed, and it may not be enough pay for basic needs.
-- It may be harmful to team cohesiveness if it encourages unhealthy competition between colleagues.
-
-Bonus: additional reward paid to workers for achieving targets set by managers.
+**Bonus:** an additional reward paid to workers for achieving targets set by managers.
 
 ---
 
-## Performance-Related Pay
-![[20261124_093531.jpg]]
-Performance-related pay (PRP)
+## Performance-Related Pay (PRP)
 
-Performance-related pay: a bonus scheme used to reward staff for performing to the required standard or above-average work performance.
+**Performance-related pay** is a bonus scheme that rewards staff for meeting the required standard or for above-average performance.
 
-It requires the following procedure:
-- Regular target-setting, establishing specific objectives for the individual
-- Annual appraisals of the worker's performance against the pre-set targets
-- Paying each worker a bonus according to the degree to which the targets have been exceeded
+**How PRP works**
 
----
+1. Set regular targets and specific objectives for each individual.
+2. Conduct annual appraisals of the worker's performance against those targets.
+3. Pay each worker a bonus according to how far the targets have been exceeded.
 
-## Advantages and Disadvantages of Performance-Related Pay
-![[20261124_093744.jpg]]
-Advantages and disadvantages of PRP
+| Advantages | Disadvantages |
+|---|---|
+| Motivates staff who want to earn additional financial rewards. | Fails to motivate staff who are not driven by extra pay. |
+| Target-setting gives purpose and direction to an individual's work. | Competition can damage team spirit and create rivalry. |
+| Annual appraisal provides feedback on performance. | Claims of manager favouritism can harm manager–subordinate relationships. |
+| | Can increase managerial control because bonuses may be withheld if workers do not conform. |
 
-Advantages:
-- Staff are motivated to improve performance if they are seeking increases in financial rewards.
-- Target-setting can help to give purpose and direction to the work of an individual.
-- Annual appraisal offers the opportunity for feedback on the performance of an individual, but as it tends to occur only once a year this is not usually sufficient to achieve a key feature of job enrichment.
-
-Disadvantages:
-- It can fail to motivate if staff are not driven by the need to earn additional financial rewards.
-- Team spirit can be damaged by the rivalry generated by the competitive nature of PRP.
-- Claims of manager favouritism can harm manager-subordinate relationships.
-- It may lead to increased control over staff by managers because of the danger that bonuses may not be awarded if workers do not conform.
+> **Evaluation point:** An annual appraisal may be too infrequent to achieve a key feature of job enrichment.
 
 ---
 
-## Financial Rewards: Fringe Benefits
-![[20261124_094358.jpg]]
-Financial rewards: fringe benefits
+## Fringe Benefits
 
-Fringe benefit / perks: non-cash rewards often used to recruit or retain workers and to recognize the status of certain employees.
+**Fringe benefits (perks)** are non-cash rewards used to recruit or retain workers and to recognise the status of certain employees.
 
-Examples: company car, subsidized healthcare, discount schemes, travel facilities, employee stock plans, meal discounts.
+**Examples:** company car, private healthcare, discounts on company products, travel facilities, meal plans, employee stock plans.
 
-Advantage: they can help in the recruitment and retention of workers.
-
-Disadvantage: they are often linked to status and
+| Advantages | Disadvantages |
+|---|---|
+| Help recruit and retain workers. | Often linked to status rather than performance. |
 
 ---
 
-## Financial Rewards: Profit Sharing
-![[20261124_094656.jpg]]
-Financial rewards: profit sharing
+## Profit Sharing
 
-Profit sharing / profit-related pay: an incentive payment to workers based on the profits of the business, usually paid once a year in the form of cash payment or shares.
+**Profit sharing / profit-related pay** is an additional payment to workers based on business profits. It is usually paid once a year as cash or shares.
 
-Profit sharing is a type of pre-tax contribution plan for employees that gives workers a portion of a company's profits.
+**Aims**
 
-The essential idea is that staff will feel more committed to the success of the business and will strive to achieve higher performances and cost savings.
+- Make staff feel more committed to the success of the business.
+- Encourage higher performance and cost savings.
+- Strengthen employee loyalty and team spirit.
+- Increase labour productivity and reduce the possibility of worker–employer conflict.
 
-It is used to strengthen employee loyalty and to foster team spirit. It should boost labour productivity and limit the possibility of worker-employer conflict.
+**Advantages**
 
----
+- Reduces potential conflict between owners and workers because both gain from higher profits.
+- Attracts better recruits who value the chance to share profits.
+- Because bonuses are paid out of profits, the scheme does not add to business costs in the same way as a normal pay rise.
+- If it increases motivation effectively, it can improve overall profitability.
 
-## Advantages of Profit Sharing
-![[20261124_095018.jpg]]
-Advantages of profit sharing
-
-- Potential conflict between owners and workers is reduced as everyone now has an interest in higher profits.
-- The business is likely to attract better recruits drawn by the chance of sharing profits.
-- Unlike a normal increase in pay levels, as the bonuses are paid out of profits, the scheme does not add to business costs.
-- If successful in increasing motivation, then the schemes could lead to an increase in overall business profitability.
+> [!note]- Source slides
+> ![[20261124_092434.jpg|560]]
+>
+> ![[20261124_092945.jpg|560]]
+>
+> ![[20261124_093327.jpg|560]]
+>
+> ![[20261124_093531.jpg|560]]
+>
+> ![[20261124_093744.jpg|560]]
+>
+> ![[20261124_094358.jpg|560]]
+>
+> ![[20261124_094656.jpg|560]]
+>
+> ![[20261124_095018.jpg|560]]
