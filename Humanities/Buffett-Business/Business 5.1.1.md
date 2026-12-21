@@ -1,6 +1,5 @@
-## Business Operations
-
 ![[20261209_105023.jpg|560]]
+## Business Operations
 
 Operations management is about the management process of creating goods and services that people want to purchase, using resources available to the organization.
 
@@ -14,9 +13,8 @@ Operations management, often referred to as production, is concerned with –
 This is only possible by combining the various functions of a business (namely human resource management, finance and accounts, and marketing) to produce outputs of goods and services to meet the needs and wants of customers.
 
 ---
-## Operations & Business Functions
-
 ![[20261209_110849.jpg|560]]
+## Operations & Business Functions
 
 Operations management is an integral part of an organization's decision-making process as it directly impacts the other functional areas of the business:
 
@@ -29,16 +27,14 @@ Operations management is an integral part of an organization's decision-making p
 - A crisis management team might need to be created and trained appropriately.
 
 ---
-## Labour-Intensive Production
-
 ![[20261209_111142.jpg|560]]
+## Labour-Intensive Production
 
 Labour-intensive production is where more workers are employed than other factors, say capital. Production is mainly dependent on labour. It is usually adopted in small-scale industries, especially those that produce personalised, handmade products. Examples: hotels and restaurants.
 
 ---
-## Capital-Intensive Production
-
 ![[20261209_111329.jpg|560]]
+## Capital-Intensive Production
 
 Capital refers to the machinery, equipment, tools, buildings and vehicles used in production. It also means the investment required to carry out production.
 
