@@ -29,7 +29,7 @@ $$ATC=\frac{TC}{Output}$$
 
 - Average Fixed Cost (AFC) is the fixed cost per unit of output.
 
-| Output | Total fixed cost ($) | Average fixed cost ($) |
+| Output | Total fixed cost (\$) | Average fixed cost (\$) |
 | ------ | -------------------- | ---------------------- |
 | 0      | 10                   | -                      |
 | 1      | 10                   | 10                     |
@@ -37,6 +37,7 @@ $$ATC=\frac{TC}{Output}$$
 | 3      | 10                   | 3.33                   |
 | 4      | 10                   | 2.5                    |
 | 5      | 10                   | 2                      |
+
 **Table 22.2: Average fixed cost**
 $$Average \ Fixed \ Cost \ (AFC) = \frac{Total \ Fixed \ Cost \ (TFC)}{Total \ Output}$$
 
@@ -54,13 +55,15 @@ $$Average \ Fixed \ Cost \ (AFC) = \frac{Total \ Fixed \ Cost \ (TFC)}{Total \ O
 ---
 ## Average Variable Cost
 Variable Cost (AVC) is the variable cost per unit of output.
-| Total variable cost ($) | Average variable cost ($) |
+
+| Total variable cost (\$) | Average variable cost (\$) |
 |---|---|
 | 40    | 40    |
 | 70    | 35    |
 | 90    | 30    |
 | 120    | 30    |
 | 175    | 35    |
+
 $$ATC = AVC + AFC$$
 
 ---

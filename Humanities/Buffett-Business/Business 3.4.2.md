@@ -2,6 +2,7 @@
 
 ---
 ## Financial Questions and Affected Stakeholders
+
 | **Question**                                                                                     | **Groups Affected**                            |
 | :----------------------------------------------------------------------------------------------- | :--------------------------------------------- |
 | How much did we buy from our suppliers and have they been paid yet?                              | Managers and suppliers (creditors)             |
@@ -12,6 +13,7 @@
 
 ---
 ## The Purpose of Final Accounts
+
 | **Stakeholder**         | **Purpose / Interest**                                                                                      |
 | ----------------------- | ----------------------------------------------------------------------------------------------------------- |
 | **Shareholders**        | Interested to see where their money was spent. Will decide to hold, buy or sell their shares.               |
@@ -30,6 +32,7 @@ STATEMENT OF PROFIT OR LOSS - the contents of a statement of profit and loss for
 The statement of profit or loss, commonly known as the profit and loss account, shows a firm's profit (or loss) after all production costs have been subtracted from the organization's revenues, each year.
 A profit and loss (P&L) statement is a financial statement that outlines a company's revenue, costs, and expenses over a specified period of time.
 Figure 3.4.2 The format of a statement of profit or loss (with annotations)
+
 | Item | Note |
 | --- | --- |
 | Business revenue from sales |

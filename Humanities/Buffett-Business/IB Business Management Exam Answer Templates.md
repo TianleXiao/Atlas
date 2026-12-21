@@ -47,6 +47,7 @@
 
 ---
 ## Structure:
+
 | Section          | Content Requirements                                                               |
 | :--------------- | :--------------------------------------------------------------------------------- |
 | **Introduction** | Define the main term and state its relevance to the specific business in the case. |

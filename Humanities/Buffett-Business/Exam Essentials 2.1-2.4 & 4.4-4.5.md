@@ -132,6 +132,7 @@ Migrant workers 带来的商业机会：
 - 传统"好领导"：强势果断、业务专家、相当程度独裁、重利润、擅长**自上而下**沟通。
 - 现代"好领导"：有魅力与公关能力、有原则（做道德决策）、优秀沟通者兼倾听者、欢迎专家建议、灵活并能适应变化。
 ### 2.3.2–2.3.4 五种领导风格（必背：定义+适用+优劣）
+
 | 风格 | 定义 | 适用 | 缺点 |
 |---|---|---|---|
 | **Autocratic** | 独自决策，不咨询、不听意见；单向沟通 | 需快速决策（军队/国防）、危机、员工非技术性 | 压制创造力、不培养人才、士气低、离职率高 |
@@ -139,7 +140,9 @@ Migrant workers 带来的商业机会：
 | **Democratic** | 授权并咨询下属，鼓励双向反馈 | 企业期望员工贡献、需要新思路时 | 不可能人人满意；咨询耗时；敏感（裁员）或机密（新品研发）议题不宜 |
 | **Laissez-faire** | 法语"let them be"；授权下属自主完成任务，指示监督极少；沟通多由下向上，反馈少 | R&D、创意工作（游戏软件设计） | 缺乏方向与问责、生产力难保证 |
 | **Situational** | 按任务、情境调整风格（如放任型领导在危机中转为独裁） | 几乎所有企业；外部环境动态 | 员工习惯了某风格会不适应；领导自己难以切换 |
+
 ### 2.3.5 Manager vs Leader（对照表，**必背**）
+
 | Manager | Leader |
 |---|---|
 | Do things right（达成目标） | Do the right thing（设定目标） |
@@ -156,6 +159,7 @@ Migrant workers 带来的商业机会：
 | 被别人听从（listened to） | 被别人敬重（respected） |
 | Analysis | Decisiveness |
 | Learned skills | Natural instincts |
+
 ### 2.3.5+ 领导风格是否有效取决于（5 因素）
 1. 领导者的特质、性格与经历；2. 员工的技能、经验、动机与自信水平；3. 时间框架（决策需多快）；4. 任务性质（常规 vs 危机）；5. 决策重要程度（战术 vs 战略）。
 ### 2.3.6 Tannenbaum-Schmidt 连续体（补充）
@@ -186,6 +190,7 @@ Migrant workers 带来的商业机会：
 ### 2.4.4 Herzberg 双因素理论（1959，必背对照）
 - **Hygiene/maintenance factors**：不激励，但**必须满足以防不满**（基本需求）。例：可接受工资、同事关系、工作条件、监督（领导风格）、公司政策与行政。一旦成为理所当然（如养老金缴款）便不再有激励作用。
 - **Motivators**：带来积极工作满足感。例：成就、认可、有趣且有意义的**工作本身**、责任、晋升与成长。
+
 | Hygiene factors | Motivators |
 |---|---|
 | Working conditions：干净、安全 | The work itself：多样、有挑战 |
@@ -193,6 +198,7 @@ Migrant workers 带来的商业机会：
 | Salary：够用 | Advancement：晋升机会 |
 | Supervision：领导风格 | Achievement：达成挑战性目标 |
 | Company policy & administration：规则程序 | Recognition：成就被认可 |
+
 - 判断口诀：**Hygiene = 围绕工作的因素**（ dissatisfy 潜力）；**Motivators = 工作本身的因素**（satisfy 潜力）。
 ### 2.4.5 Herzberg 的实践含义与评价
 - 对企业的启示：①改善薪酬与工作条件只能**消除不满**；②**钱让人做工作，但不让人把工作做好**；③必须有 motivators 员工才愿全力以赴；④工作本身要有趣、有回报、有挑战。
@@ -249,6 +255,7 @@ Migrant workers 带来的商业机会：
 - 优：数据面广量大；获取快、成本低（大量免费）；公司官网最新。
 - 缺：海量信息→必须评估**可靠性**（付费与否都一样）。
 ### 4.4.9 定性 vs 定量研究（必背对照）
+
 | | Qualitative | Quantitative |
 |---|---|---|
 | 问题 | "**why**"（开放式） | "**what**"（封闭、可量化） |
@@ -257,6 +264,7 @@ Migrant workers 带来的商业机会：
 | 难度 | 更困难耗时（收集、整理、诠释） | 需大量参与者才具代表性 |
 | 样本 | 少量受访者即可产生大量信息 | 数字本身不足以支持理性决策 |
 | 来源 | 多依赖一手研究 | — |
+
 ### 4.4.10–4.4.11 抽样（三种方法优缺点必背）
 - **Sample** = 为研究目的从总体中选出的子集；核心问题：样本大小决定结果是否代表总体——太小不具统计效力，太大推高成本与复杂度。
 - **Quota sampling（配额抽样）**：按人口特征分配配额。
@@ -287,12 +295,14 @@ Migrant workers 带来的商业机会：
   - **People**：employees、standardization、organisation culture。
 - **为何 Product 最关键**（引语可引用）：Meyer "The best advert is a good product"；Akio Morita（Sony）" Advertising and promotion alone will not sustain a bad product…"；Henry Ford "It is the product who pays the wages"；Mateschitz（Red Bull）"…cannot win back a disappointed consumer. Long-term success is based on product quality and repurchase rate."→ 没有产品，就没有东西可推广、分销、定价。
 ### 4.5.1+ BCG Matrix（必背四象限决策）
+
 | 象限 | 增长率/相对份额 | 策略 |
 |---|---|---|
 | **Star** | 高增长 / 高份额 | 大量投资 |
 | **Question mark** | 高增长 / 低份额 | 视其成为 star 的可能性决定是否投资 |
 | **Cash cow** | 低增长 / 高份额 | "挤奶"，把资金再投入 star 与 question mark |
 | **Dog** | 低增长 / 低份额 | 清算、剥离（divest）或重新定位 |
+
 ### 4.5.2–4.5.3 产品生命周期（PLC）五阶段
 - 纵轴：sales/volume；横轴：time。阶段：**R&D(Development) → Launch(Introduction) → Growth → Maturity → Decline**。
 - **R&D**：无销售；做市场研究、原型与试销、与关键利益相关者讨论定价/包装/推广/分销；投资极高、利润为负、现金流极负。
@@ -301,6 +311,7 @@ Migrant workers 带来的商业机会：
 - **Maturity**：作为 **cash cow**，尽量延长、最大化并稳定利润；**品牌忠诚与品牌价值**是差异化关键；价格竞争激烈；常需 extension strategies（新特性、限量版）；投资低、利润**达峰**、现金流保持为正。
 - **Decline**：顾客失去兴趣→沦为 **dogs**；必须降价（尤其面临淘汰、即将被新品取代者）；决定是否继续营销或退出；利润下降甚至亏损；可能 divestment；现金流可能转负。
 **★ PLC 与投资/利润/现金流关系表（必背）**
+
 | 阶段 | 投资支出 | 利润 | 现金流 |
 |---|---|---|---|
 | Research & development | 极高（R&D） | 亏损 | 极负 |
@@ -308,6 +319,7 @@ Migrant workers 带来的商业机会：
 | Growth | 中等（推广） | 上升 | 正 |
 | Maturity | 低（主要促销） | 高（峰值） | 极正 |
 | Decline | 极小或无（延寿策略） | 下降 | 较不利 |
+
 ### 4.5.4 Extension strategies（延寿策略，必背）
 用于产品进入/处于 **decline** 时（市场已饱和）：延长成熟产品往往比让其衰退更有利可图。
 1. **降价**（前提：PED 为**弹性**，对价格敏感）。
@@ -386,6 +398,7 @@ Migrant workers 带来的商业机会：
 - **Digital / 360 marketing**：用搜索引擎、社媒、email 等线上渠道触达目标市场（在线 banner、弹窗广告、社媒帖文/stories/reels、博客与 vlog）；可用嵌入式视频、音频、图片统一推广；banner 与弹窗可按平台与设备（手机/平板/笔记本；Android/iOS/Windows）定向；企业常设 FAQ 区、群发邮件（email 成本极低）。
 - 挑战：网络广告噪音巨大，营销者必须更有创意才能脱颖而出。
 **ATL/BTL/TTL 三维对比（必背表）**
+
 | | ATL | TTL | BTL |
 |---|---|---|---|
 | 对象 | 大众（mass media） | 多触点 | 个人/定向 |
@@ -393,6 +406,7 @@ Migrant workers 带来的商业机会：
 | 测量 | **难衡量** | — | **高度可测量** |
 | 效果显现 | 长期才观察到销售影响 | — | 销售影响**立即**可见 |
 | 成本 | 高 | 中 | 较低 |
+
 **ATL 各渠道优缺点（必背要点）**
 - **电视**：优——声音+动态影像，信息冲击力强。缺——制作与播出成本极高；黄金时段更贵；时长通常仅 **30 秒**。
 - **广播**：优——受众大、比电视便宜；听众可边做别的事边听。缺——**只有声音**、无视觉冲击；注意力低于电视。
@@ -421,12 +435,14 @@ Migrant workers 带来的商业机会：
 - 定义：在正确的时间、以最便利且最划算的方式把正确产品送到正确顾客手中的计划与流程；越易买到越可能卖出去；核心是**便利**。
 - **Distribution channel** = 产品从生产者到消费者的路径；中间商（intermediaries）包括代理商、零售商、批发商、电商卖家。
 **四种分销网络（必背链路）**
+
 | 网络 | 链路 | 适用 |
 |---|---|---|
 | Zero-channel / direct | Producer → Consumers | 农民直销；航司与影院官网直销；定制西装/婚纱 |
 | One-channel | Producer → Retailer → Consumers | Coca-Cola、Kraft 经超市；航司/酒店经旅行社 |
 | Two-channel | Producer → Wholesaler → Retailer → Consumers | 大规模生产的 FMCG、需长距离分销（城市超市+偏远便利店） |
 | Three-channel | Producer → Agent → Wholesaler → Retailer → Consumers | 代理在海外市场代销（如无人机公司的海外独家代理） |
+
 **各渠道利弊（必背）**
 - **Direct**：优——100% 保留收入（无佣金/费用）；直接个人接触→建立关系；到货更快。缺——需自行营销（耗时费钱，缺营销专长）；自担仓储与配送成本。
 - **Agents（代理商）**：优——专业服务提升销量；生产者可能缺乏触达人力的资源；代理商靠佣金→有动力努力。缺——需付佣金（压低收入份额）；依赖第三方；代理服务差会损害生产者声誉。

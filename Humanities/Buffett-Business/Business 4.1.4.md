@@ -2,6 +2,7 @@
 ## Market orientation vs product orientation
 
 - Table 4.1.1 Comparison of market orientation and product orientation
+
 | Market orientation                             | Product orientation                                                                               |
 | ---------------------------------------------- | ------------------------------------------------------------------------------------------------- |
 | Outward looking                                | Inward looking                                                                                    |
@@ -23,7 +24,8 @@ The chart hereby shows the number of final year candidates that took the DP Busi
 
 | Year         | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | ------------ | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| Sales ($ tr) | 0.32 | 0.35 | 0.36 | 0.39 | 0.4  | 0.42 | 0.45 | 0.42 | 0.48 |
+| Sales (\$ tr) | 0.32 | 0.35 | 0.36 | 0.39 | 0.4  | 0.42 | 0.45 | 0.42 | 0.48 |
+
 An example of an industry with positive market growth is smartphones, as shown in the table below (sales expressed in trillions of USD).
 Although the smartphone market is dominated by Samsung and Apple, the positive market growth has attracted many more manufacturers to the industry, such as Xiaomi, Oppo, Vivo, Huawei, LG, ZTE, and Lenovo.
 By contrast, some markets have seen a decline in the size of the market (negative market growth), such as the markets for CDs and digital cameras.
@@ -45,10 +47,12 @@ $$
 (27,239 / 3,622) \times 100 = 804.83\%
 $$
 Hence, the growth in the market is **804.83%**.
+
 | Year | Candidates |
 |------|------------|
 | 2005 | 3,622      |
 | 2022 | 32,773     |
+
 2. The data below shows the number of IB World Schools that offer Business Management as a subject. Calculate the market growth based on the given data. [2 marks]
 $$
 1,468 - 497 = 870
@@ -57,10 +61,12 @@ $$
 (870 / 497) \times 100 = 195.37\%
 $$
 Hence, the growth in the market is **195.37%**.
+
 | Year | IB World Schools |
 |------|------------------|
 | 2013 | 497              |
 | 2022 | 1,468            |
+
 A key problem with calculating market size and therefore market growth is how to define a particular market. For example, does the "public transport market" include all forms of transportation taken by the general public? What about private taxis and share rides?
 It is not always easy to clearly define the market that a business operates in, especially for large multinational companies that have operations in multiple countries across the world.
 

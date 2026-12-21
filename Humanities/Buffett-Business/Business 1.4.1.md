@@ -10,6 +10,7 @@
 
 ---
 ## Stakeholders’ Interests
+
 | Stakeholder                         | Mainly interested in...                                                                                                                                                                          |
 | :---------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Shareholders / Owners**           | Return on investment + profits and dividends<br>Success and growth of the business<br>Proper running of the business                                                                             |
@@ -22,6 +23,7 @@
 
 ---
 ## Summary of stakeholders’ roles, rights and responsibilities
+
 | Stakeholders | Possible rights include | Possible responsibilities include |
 | :--- | :--- | :--- |
 | **Employees** | To be treated fairly.<br>To be paid fairly.<br>To be kept informed. | To work effectively.<br>To turn up for work on time. |

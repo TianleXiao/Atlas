@@ -13,6 +13,7 @@
 
 ---
 ## 🔑 Key Terminology
+
 | Term | Symbol | Definition |
 | :--- | :--- | :--- |
 | **Demand** | $D$ or $Q_d$ | The quantity consumers are willing and able to buy at a given price. |

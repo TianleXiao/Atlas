@@ -23,10 +23,12 @@ However, in recent years many businesses have operated successfully with acid-te
 A more typical figure of an acid-test ratio might now be 0.7:1.
 # Ratio analysis
 - Table 3.5.1 The profits and sales figures for two companies
+
 |    | Company X | Company Y |
 |---|---|---|
-| Profit   | $20 million | $2 million |
-| Sales    | $240 million | $10 million |
+| Profit   | \$20 million | \$2 million |
+| Sales    | \$240 million | \$10 million |
+
 Which company makes more profit?
 
 ---

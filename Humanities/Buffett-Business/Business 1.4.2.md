@@ -20,6 +20,7 @@ The stakeholder concept fits in with corporate social responsibility in that it 
 
 ---
 ## Conflicts Between Stakeholders
+
 | Business Decision | Likely to be SUPPORTED by | Likely to be OPPOSED by |
 | :--- | :--- | :--- |
 | Cut jobs or close business units | Shareholders, Banks | Employees, Local community, Management |

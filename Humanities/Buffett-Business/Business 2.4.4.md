@@ -19,6 +19,7 @@ Herzberg's research identified two groups of factors that motivated people at wo
 | Salary or wage: enough | Advancement (opportunity of promotion) |
 | Supervision (leadership style) | Achievement (reach challenging goals) |
 | Company policy and administration (rules and procedures): rules and procedures | Recognition of achievement |
+
 - Factors surrounding the job (Hygiene factors)
 - Factors about the job itself (Motivators)
 

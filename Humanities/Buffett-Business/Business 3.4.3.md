@@ -22,7 +22,7 @@ $$Equity = Share \ Capital + Retained \ Profit$$
 - Shareholders' Equity: Generally includes preferred stock values, common stock values, total equity values, par values (if the company issues bonds), and retained earnings.
 Statement of financial position date: 31 March 2021 ($m)
 
-| Item | $m | Note |
+| Item | \$m | Note |
 | --- | --- | --- |
 | **Non-current assets** | | Assets are listed in liquidity order with the most difficult to sell (illiquid) first. |
 | Property | 200 | |
@@ -49,6 +49,7 @@ Statement of financial position date: 31 March 2021 ($m)
 | Share capital | 180 | |
 | Retained profits | 190 | |
 | **Total equity** | **270** | These two figures must be equal (or balanced) - hence the name 'balance sheet', although it is now mainly known as a statement of financial position. |
+
 Figure 3.4.5 The format of a statement of financial position
 
 ---

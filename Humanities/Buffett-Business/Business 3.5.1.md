@@ -12,10 +12,12 @@ The following liquidity ratios:
 
 ---
 ## The profits and sales figures for two companies
+
 |        | Company X    | Company Y   |
 | ------ | ------------ | ----------- |
-| Profit | $20 million  | $2 million  |
-| Sales  | $240 million | $10 million |
+| Profit | \$20 million  | \$2 million  |
+| Sales  | \$240 million | \$10 million |
+
 Which company makes more profit?
 Now which one is more profitable?
 Let's calculate ratios to express profits as a percentage of sales:
@@ -53,6 +55,7 @@ The purpose of ratio analysis is to:
 
 ---
 ## Table 3.5.2 Profitability and liquidity ratios, their purposes and their users
+
 |Type of ratio|Profitability ratios|Liquidity ratios|
 |---|---|---|
 |**Ratios used:**|Gross profit margin|Current ratio|

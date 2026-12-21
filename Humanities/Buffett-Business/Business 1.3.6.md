@@ -9,6 +9,7 @@
 
 ---
 ## SWOT Analysis Adv/ Disadv
+
 | Advantages | Disadvantages |
 | :--- | :--- |
 | Completing a SWOT analysis can be quite simple and quick. | It is rather simplistic and does not demand detailed analysis. |
