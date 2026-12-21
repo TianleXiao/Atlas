@@ -25,3 +25,7 @@ The formula for calculating the BEQ is:
 $$\text{Break-even quantity} = \frac{\text{Fixed costs}}{\text{Selling price} - \text{Average variable cost}}$$
 
 ---
+![[20261221_140037.jpg]]
+
+---
+![[2994d18b29a32651204cd30f05cbd237.jpg]]
