@@ -23,3 +23,5 @@ Break-even exists when a firm's sales revenues cover all of its production costs
 The formula for calculating the BEQ is:
 
 $$\text{Break-even quantity} = \frac{\text{Fixed costs}}{\text{Selling price} - \text{Average variable cost}}$$
+
+---
