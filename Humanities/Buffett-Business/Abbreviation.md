@@ -30,3 +30,4 @@
 **PLC:** Product Life Cycle
 **ATL:** Above the line
 **SMM:** Social Media Marketing
+**BEP:** Break Even Point
