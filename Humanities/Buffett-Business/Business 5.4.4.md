@@ -27,4 +27,10 @@ Where U.S. companies are reshoring jobs from — estimated share of reshored U.S
 - Job creation: Reshoring brings back employment opportunities, boosting the GDP of the home country.
 
 ---
-![[e3db99a44d172414ed915ba8d34d6f64.jpg]]
+![[e3db99a44d172414ed915ba8d34d6f64.jpg|560]]
+## Reshoring: Disadvantages
+
+- Cost concerns: Reshoring can be costly due to high expenses associated with establishing domestic production facilities, including wages and rent. This initial investment may impact short-term profits negatively.
+- Resourcing challenges: Lack of local expertise may pose a hurdle for reshoring, requiring access to sufficient human and capital resources. Managers must ensure the availability of necessary resources for successful reshoring.
+- International relations impact: Reshoring decisions could strain relationships with foreign producers and suppliers, affecting businesses engaged in global trade.
+- Time constraints: Existing offshoring contracts may delay reshoring efforts, requiring time for termination and legal considerations to avoid lawsuits and disputes.
