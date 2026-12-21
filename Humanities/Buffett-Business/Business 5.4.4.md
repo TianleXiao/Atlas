@@ -25,3 +25,6 @@ Where U.S. companies are reshoring jobs from — estimated share of reshored U.S
 - Operational efficiency: Domestic operations streamline decision-making and shorten lead times in the production process.
 - Tariff avoidance: It helps avoid import tariffs, lowering production costs, thus more sales due to competitive prices for consumers.
 - Job creation: Reshoring brings back employment opportunities, boosting the GDP of the home country.
+
+---
+![[e3db99a44d172414ed915ba8d34d6f64.jpg]]
