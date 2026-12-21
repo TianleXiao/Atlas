@@ -10,11 +10,11 @@
 - An expanding business that may want to help pay suppliers promptly will use overdraft as a source of finance, since the funding will only be required for a short period of time until the business achieves an increased inflow of revenue which will automatically repay the overdraft.
 
 ---
+![[7.png|260]]
 ## The Benefits and Drawbacks of the Major Sources of Finance.
 
-![[7.png|260]]
-
 Table 3.2.3 Advantages and disadvantages of the major sources of finance
+
 | Source of finance | Advantages | Disadvantages |
 | --- | --- | --- |
 | Personal funds | Avoids interest payments.; Use of this source may help to attract funds from others. | Funds available are likely to be limited.; May result in personal assets (such as property) being put at risk. |

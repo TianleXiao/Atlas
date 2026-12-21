@@ -1,6 +1,5 @@
-## Vroom's Expectancy Theory of Motivation
-
 ![[c6e445ce8142d9428a0d3fd048922f7e.jpg|560]]
+## Vroom's Expectancy Theory of Motivation
 
 Vroom's Expectancy Theory of Motivation (1964)
 
@@ -17,9 +16,8 @@ Expectancy x Instrumentality x Valence = Motivation
 - Reward: Do I find the rewards desirable?
 
 ---
-## Employee Turnover: Causes and Costs
-
 ![[38bab8c8fb9565714cb7a70c6f2010c6.jpg|560]]
+## Employee Turnover: Causes and Costs
 
 Employee turnover
 
@@ -35,9 +33,8 @@ Causes of employee turnover:
 Employee turnover cost as annual direct cost of turnover: $5,500 COST OF TURNOVER
 
 ---
-## Performance Appraisal and Its Objectives
-
 ![[e1d7642a10933738d0ac0223b21e308e.jpg|560]]
+## Performance Appraisal and Its Objectives
 
 Appraisal
 
@@ -50,9 +47,8 @@ The appraisal is the regular review of an employee's job performance and overall
 Appraisal: assessment of an individual's performance in line with his/her job description and the tasks and responsibilities set in their job description.
 
 ---
-## Appraisal: Objectives and Outcomes
-
 ![[e5114240218210d172ffda1f302ac34b.jpg|560]]
+## Appraisal: Objectives and Outcomes
 
 Appraisal objectives:
 - Assess and record an employee's performance in line with his/her job description and targets.

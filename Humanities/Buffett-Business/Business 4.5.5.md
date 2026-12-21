@@ -1,6 +1,5 @@
-## Branding
-
 ![[711b9f07999ec199526255f220e3c098.jpg|560]]
+## Branding
 
 **Branding is a marketing technique used to give a product or business a unique name or identity.**
 Examples include: Amazon, Lego, IKEA, Apple, McDonald's, Nintendo, and BMW.
@@ -20,9 +19,8 @@ Examples include: Amazon, Lego, IKEA, Apple, McDonald's, Nintendo, and BMW.
 - **brand value.**
 
 ---
-## The Role Of Branding
-
 ![[3d596bcef03292753af457a5317db661.jpg|560]]
+## The Role Of Branding
 
 "It takes 20 years to build a reputation and five minutes to ruin it. If you think about that, you'll do things differently."
 - Warren Buffett (b. 1930), CEO of Berkshire Hathaway
@@ -35,9 +33,8 @@ The role, or purpose, of branding includes:
 A good brand name (good brand reputation) helps an organization to gain or sustain competitive advantages. Research has consistently shown that customer purchasing habits are affected by branding to a very large extent; and in many cases, $\rightarrow$ Branding is more important to customers than prices.
 
 ---
-## Brand Development
-
 ![[95119650fb648fd9d329e91be535ed9e.jpg|560]]
+## Brand Development
 
 "A product can be quickly outdated, but a successful brand is timeless."
 - Stephen King (b. 1947), author
@@ -51,9 +48,8 @@ Common steps in the development of a brand include:
 - Creating a focused marketing mix and marketing strategy for the brand.
 
 ---
-## Brand Loyalty
-
 ![[1297d2e10aecaa6b9cb0015ff8873674.jpg|560]]
+## Brand Loyalty
 
 "A brand that captures your mind gains behavior. A brand that captures your heart gains commitment."
 - Scott Talgo, management consultant

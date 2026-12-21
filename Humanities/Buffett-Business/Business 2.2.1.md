@@ -1,6 +1,5 @@
-## Sl/Hl Content
-
 ![[5d7101f64e1297706cac670fad180230.jpg|560]]
+## Sl/Hl Content
 
 - The following terminology to facilitate understanding of different types of organisational structures:
   - delegation
@@ -20,9 +19,8 @@
 - Changes in organizational structures (for example, project-based organization, Charles Handy's "Shamrock Organization") (HL only)
 
 ---
-## Job Roles Within an Organization
-
 ![[f11c67f42afd7b82a22a97b09c3bff18 1.jpg|560]]
+## Job Roles Within an Organization
 
 - Chief Executive Officer (CEO) or Managing Director (MD)
 - The CEO represents the head of the Board of Directors (BOD) and is ultimately responsible for the success of the business and implementing corporate strategy.
@@ -33,9 +31,8 @@
 - Collectively, they advise and support the CEO.
 
 ---
-## Benefits & Drawbacks of Delegation
-
 ![[f970b14073e7a3a9e350133e2d25e410.jpg|560]]
+## Benefits & Drawbacks of Delegation
 
 Effective delegation has major benefits for both managers and employees:
 - The manager can save time on single tasks, so can focus more on the strategic issues facing the organization.
@@ -52,9 +49,8 @@ Delegation process:
 - Evaluate or review
 
 ---
-## Wide Span of Control
-
 ![[3da16e94f407d502cc9bcf9fc86e8288.jpg|560]]
+## Wide Span of Control
 
 - Fewer layers helps with cost control as there are less managerial positions in the firm.
 - The flatter structure also means that communications between the different levels of the hierarchy should be more effective (in terms of speed and accuracy).

@@ -21,8 +21,8 @@ A Strategic Alliance (SA) is similar to a joint venture in that two or more busi
 - **High success rate:** Joint ventures tend to be friendly and receptive, thus more successful. By contrast, takeovers often fall due to their unfriendly and hostile nature.
 
 ---
-## Joint Venture Vs Strategic Alliance
 ![alt text](Humanities/Buffett-Business/Assets/4.png)
+## Joint Venture Vs Strategic Alliance
 
 ---
 ## Benefits of Joint Ventures

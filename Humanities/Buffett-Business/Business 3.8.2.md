@@ -1,6 +1,5 @@
-## Why do businesses invest?
-
 ![[3815cff2c0b6fdad4e2af5725420a746.jpg|560]]
+## Why do businesses invest?
 
 There are a number of reasons why businesses may undertake investment:
 - **Spending**: Businesses may use techniques of investment appraisal before spending on promotional campaigns, developing new products or retraining the workforce.
@@ -10,9 +9,8 @@ There are a number of reasons why businesses may undertake investment:
 - The final decision will depend upon managers/BoD's assessment of these two factors.**
 
 ---
-## Risk & investment appraisal
-
 ![[ddb79e9ee4f9f84b53608981fbb21f6e.jpg|560]]
+## Risk & investment appraisal
 
 Risk can be defined as uncertainty that is quantifiable, or that can be measured.
 Risk is an important factor within investment decision-making.
@@ -23,9 +21,8 @@ There are two major types of risk:
 - More sophisticated techniques use the theory of probability to attempt to arrive at more accurate and less risky predictions.
 
 ---
-## Assumptions & considerations for investment appraisal
-
 ![[5c0ee6da51d9f933cc132f47e378ce1a.jpg|560]]
+## Assumptions & considerations for investment appraisal
 
 These financial techniques are valuable but do depend upon a number of assumptions:
 - that all costs and revenues can be forecast easily and accurately for some years into the future.
@@ -38,9 +35,8 @@ There are two major considerations for managers when deciding whether or not to 
 The amount of time it takes to recover the cost of an investment.
 
 ---
-## 3 main methods of investment appraisal
-
 ![[596bb475cd3a779f3faa8d4717557cc3.jpg|560]]
+## 3 main methods of investment appraisal
 
 **Measured in:**
 - **Payback period**

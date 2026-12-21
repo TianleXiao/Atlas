@@ -1,19 +1,18 @@
-## The Expected Timescale
-
 ![[Humanities/Buffett-Business/Assets/5.png|560]]
+## The Expected Timescale
 
 - Short-term sources of finance are needed for a limited period of time, normally less than one year.
 - Long-term sources of finance are those that are needed over a longer period of time, usually over a year.
 Internal sources of finance vs external sources of finance, split by timescale:
+
 | | Short-term sources of finance | Long-term sources of finance |
 | --- | --- | --- |
 | Internal sources | Retained profits | Retained profits, Sale of assets |
 | External sources | Overdrafts, Trade credit | Loan capital, Crowdfunding, Microfinance, Business angels, Share capital, Leasing |
 
 ---
-## The Business's Legal Structure
-
 ![[Humanities/Buffett-Business/Assets/6.png|560]]
+## The Business's Legal Structure
 
 | Legal form of business | Possible sources of finance | Key issues for consideration |
 | --- | --- | --- |

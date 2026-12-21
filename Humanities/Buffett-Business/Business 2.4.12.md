@@ -1,3 +1,4 @@
+![[20261125_104229.jpg|560]]
 ## Training
 
 **Training** is the process of instructing, teaching or mentoring employees in how to perform particular tasks in their jobs.
@@ -14,6 +15,7 @@ It also helps workers develop their skills and expertise so that they become mor
 - Improves relationships with consumers.
 
 ---
+![[20261125_104832.jpg|560]]
 ## Induction Training
 
 **Induction training** introduces new employees to the organisation and helps them settle in more quickly.
@@ -31,7 +33,3 @@ It also helps workers develop their skills and expertise so that they become mor
 - Helps them integrate into the corporate culture more quickly.
 
 ---
-> [!note]- Source slides
-> ![[20261125_104229.jpg|560]]
->
-> ![[20261125_104832.jpg|560]]

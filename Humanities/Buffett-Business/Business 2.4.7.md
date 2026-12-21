@@ -1,3 +1,4 @@
+![[3153f3ea0409dd4f4ba4903d91f1e797.jpg|560]]
 ## Formative Appraisal
 
 **Formative appraisal** is a planned, ongoing process. Appraisal evidence is used to inform employees about what they should do to improve their work practices.
@@ -9,6 +10,7 @@
 - Help managers recognise where staff are struggling so that problems can be addressed promptly.
 
 ---
+![[3d3c6fa3cbad225dc3a5fc8fd5ff7b67.jpg|560]]
 ## Summative Appraisal
 
 **Summative appraisal** is a written description of an employee's performance at work, with recommendations for improvement.
@@ -18,6 +20,7 @@
 - Evaluate the performance or contribution of workers by comparing it with a predetermined standard or benchmark.
 
 ---
+![[0dff4ccb1d7466f34b30c350001aee49.jpg|560]]
 ## 360-Degree Appraisal
 
 A **360-degree appraisal** gathers feedback on an employee's performance from a range of people who work with them — subordinates, peers, line managers and, in some schemes, external stakeholders such as customers and suppliers — rather than relying on the line manager alone.
@@ -29,6 +32,7 @@ A **360-degree appraisal** gathers feedback on an employee's performance from a 
 | Encourages teamwork because peers have a formal voice in assessing one another. | Employees may distrust its anonymity; poorly handled feedback can damage working relationships. |
 
 ---
+![[20261123_133239.jpg|560]]
 ## Effective Interviews: Behavioural and Situational Questions
 
 There are two broad categories of interview questions.
@@ -46,12 +50,3 @@ Research suggests that the most effective interviews tend to:
 - Use the same core questions for all candidates.
 - Allow some flexibility, such as asking follow-up questions based on what the respondent says.
 - Reduce interview bias by asking the same fundamental questions to every candidate.
-
-> [!note]- Source slides
-> ![[3153f3ea0409dd4f4ba4903d91f1e797.jpg|560]]
->
-> ![[3d3c6fa3cbad225dc3a5fc8fd5ff7b67.jpg|560]]
->
-> ![[0dff4ccb1d7466f34b30c350001aee49.jpg|560]]
->
-> ![[20261123_133239.jpg|560]]

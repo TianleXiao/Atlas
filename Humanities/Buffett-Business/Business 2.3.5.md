@@ -1,6 +1,5 @@
-## Activity - Leadership Style
-
 ![[32356dd702195c750401a46df3364dd7.jpg|560]]
+## Activity - Leadership Style
 
 - 4. A business that operates in a market where competitors are constantly changing their marketing decisions.
   - More autocratic than democratic
@@ -10,9 +9,8 @@
   - Democratic
 
 ---
-## Managers vs Leaders
-
 ![[8618c552d2121bf7d07ea5eab2f7dc23.jpg|560]]
+## Managers vs Leaders
 
 | Manager | Leaders |
 | --- | --- |
@@ -32,9 +30,8 @@
 | Learned skills | Natural instincts |
 
 ---
-## Effective Leadership Style
-
 ![[c2070723b29cdf793afab7aaa7474d39.jpg|560]]
+## Effective Leadership Style
 
 Whether a leadership style will be effective will depend on several factors such as:
 - The traits, personality and experiences of the manager or leader
@@ -44,9 +41,8 @@ Whether a leadership style will be effective will depend on several factors such
 - The degree of importance of the decision, e.g. tactical or strategic decision-making.
 
 ---
-## Management vs Leadership
-
 ![[9ff67bbde8858764fe6c5e4924325279.jpg|560]]
+## Management vs Leadership
 
 Management
 - Deal with tactical decisions (task-orientated)

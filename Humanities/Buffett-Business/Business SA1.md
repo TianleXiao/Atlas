@@ -1,5 +1,6 @@
-## Mind Map
 ![alt text](Humanities/Buffett-Business/Assets/1.jpg)
+## Mind Map
+
 5: 50% 6: 65% 7:75%
 
 ---

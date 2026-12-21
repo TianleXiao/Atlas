@@ -1,6 +1,5 @@
-## Qualitative vs quantitative research
-
 ![[ab000281bd5e39b443f523bef22e430a.jpg|560]]
+## Qualitative vs quantitative research
 
 ---
 ## Qualitative research
@@ -22,9 +21,8 @@
 - Numbers alone do not reveal all the information to make rational decisions.
 
 ---
-## Sampling
-
 ![[849dbe5c8305f10b4cecc06164f119ac.jpg|560]]
+## Sampling
 
 A sample refers to the proportion or subgroup of the population selected for market research purposes.
 There are three sampling methods that can be used:
@@ -35,9 +33,8 @@ There are three sampling methods that can be used:
 > If the sample size is too small, the results are unlikely to be statistically valid (representative of the population). However, very large sample sizes increase the costs and complexities of market research.
 
 ---
-## Quota sampling advantages
-
 ![[a94f2bf7021da30b55382cc250c50bc5.jpg|560]]
+## Quota sampling advantages
 
 - It is suitable when researchers want to detect possible relationships between sub-groups.
 - It enables researchers to investigate particular traits (characteristics) of a certain sub-group in order to improve its marketing strategies.
@@ -45,9 +42,8 @@ There are three sampling methods that can be used:
 - The findings are usually more reliable than those collected from random sampling, especially where the proportions of the different sub-groups of the population are known in advance.
 
 ---
-## Quota sampling disadvantages
-
 ![[a510886c7b354494d84ee7318cd5f4ab.jpg|560]]
+## Quota sampling disadvantages
 
 - Researchers need time to determine the characteristics on which they will base the quota sample in order to generate representative results.
 - Selection is not random, so can be subject to researcher bias and sampling errors. This means that results might not be statistically representative.

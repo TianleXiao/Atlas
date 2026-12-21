@@ -1,6 +1,5 @@
-## Economics of Scale
-
 ![[d7bffe8d9d644159a5a3ffb3e5cdfdae.jpg|282]]
+## Economics of Scale
 
 + **LRAC:** Long Run Average Cost
 As a firm's scale of production increases, its average costs decrease. Cost saving from a large-scale production is called economies of scale.

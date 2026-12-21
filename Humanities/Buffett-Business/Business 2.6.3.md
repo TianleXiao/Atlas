@@ -1,3 +1,4 @@
+![[20261204_154335.jpg|560]]
 ## Physical Barriers to Communication
 
 Physical conditions in the workplace can create communication challenges.
@@ -10,6 +11,7 @@ Physical conditions in the workplace can create communication challenges.
 - **Status-related facilities:** reserved parking, separate catering and toilets for different hierarchical levels can make staff feel detached from senior management.
 
 ---
+![[20261204_154622.jpg|560]]
 ## Technological Barriers to Communication
 
 Technological barriers arise from inadequate tools and technology for effective communication.
@@ -26,6 +28,7 @@ Technological barriers arise from inadequate tools and technology for effective 
 - **Technological failures:** software crashes and poor internet connectivity.
 
 ---
+![[20261204_155109.jpg|560]]
 ## Organizational Barriers to Communication
 
 Organizational barriers result from a lack of understanding of internal functions, structures and individual roles within a business. They affect businesses of all sizes and stem from workers being unaware of, or only partly understanding, internal structures and procedures.
@@ -38,6 +41,7 @@ Organizational barriers result from a lack of understanding of internal function
 - **Grapevine communication:** informal channels such as gossip cause information to be misinterpreted.
 
 ---
+![[20261204_155456.jpg|560]]
 ## Psychological Barriers to Communication
 
 Psychological barriers arise from individuals with contrasting mindsets, opinions or priorities. Differences in how people interpret the world can lead to disagreement and conflict, hindering effective communication.
@@ -48,12 +52,3 @@ Psychological barriers arise from individuals with contrasting mindsets, opinion
 - **Low staff morale:** workers feel unheard, unsupported and undervalued.
 - **Bitterness and rivalry:** unfriendly competition affects workplace dynamics.
 - **Harassment and exclusion:** bullying, harassment and exclusion disrupt the workplace.
-
-> [!note]- Source slides
-> ![[20261204_154335.jpg|560]]
->
-> ![[20261204_154622.jpg|560]]
->
-> ![[20261204_155109.jpg|560]]
->
-> ![[20261204_155456.jpg|560]]

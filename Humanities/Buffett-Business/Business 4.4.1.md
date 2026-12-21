@@ -1,15 +1,13 @@
-## Usp examples
-
 ![[5cde58091ef5eaa682efdcf97a12e535.png|560]]
+## Usp examples
 
 - **DeBeers** - "A diamond is forever." This famous slogan has been used by DeBeers since 1948, and was named by Advertising Age magazine as the best corporate slogan of the 20th century. The association of diamonds (from DeBeers) lasting forever made its products the perfect symbol for eternal love and the most popular choice for engagement rings.
 - **Domino's Pizza** - "You get fresh, hot pizza delivered to your door in 30 minutes or less or it's free." This slogan makes the company's USP clear as it spells out a guarantee with absolute clarity for customers.
 - **Patagonia's USP** isn't a product, a quality, or feature, but their reason for existing (its mission) - "We're In Business To Save Our Home Planet." This mission establishes the company as more than just a clothing brand, with 1% of its sales revenues being pledged to the preservation and restoration of the planet.
 
 ---
-## Advantages of differentiation
-
 ![[49a9057c61f9dd6b755d11f3dc040781.jpg|560]]
+## Advantages of differentiation
 
 - Differentiation enables businesses to charge higher prices due to the distinctive features or aspects of the products they sell.
 - It creates brand awareness and develops customer loyalty.
@@ -19,9 +17,8 @@
 - Ultimately, successful differentiation creates competitive advantages for a business, such as market leadership and dominance.
 
 ---
-## Market research
-
 ![[951a31186e7fa03e8c6755c453542437.jpg|560]]
+## Market research
 
 + Market research is the process of gathering, analyzing and producing data relevant to the marketing activities of a business.
 + These marketing activities are designed to determine the opinions, beliefs and feelings of existing and potential customers.
@@ -29,9 +26,8 @@
 + Essentially, market research is carried out so that the organization can get a better understanding of its customers, competitors, and markets.
 
 ---
-## Why market research?
-
 ![[d1f45bfef132c8e62c5391b54b0c3161.jpg|560]]
+## Why market research?
 
 ---
 ## Reasons why organizations carry out market research include the need to:

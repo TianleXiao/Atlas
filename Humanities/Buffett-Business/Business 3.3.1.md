@@ -24,11 +24,11 @@ $$ATC=\frac{TC}{Output}$$
 - Fixed Costs (FC) are sometimes referred to as overhead or indirect costs.
 
 ---
+![[3519e7c8ab30dea146c8c3a7ad255ac0.jpg|243]]
 ## Average Fixed Cost
 
-![[3519e7c8ab30dea146c8c3a7ad255ac0.jpg|243]]
-
 - Average Fixed Cost (AFC) is the fixed cost per unit of output.
+
 | Output | Total fixed cost ($) | Average fixed cost ($) |
 | ------ | -------------------- | ---------------------- |
 | 0      | 10                   | -                      |
@@ -64,11 +64,10 @@ Variable Cost (AVC) is the variable cost per unit of output.
 $$ATC = AVC + AFC$$
 
 ---
-## Total Costs
-
 ![[a17c80f6a51d5abd70a3ef07594b81ba.jpg|115]]
 
 ![[f5c22e68662df89f805c1f57664ef706.png|264]]
+## Total Costs
 
 + **Total Costs (TC) = Total Fixed Costs (TFC) + Total Variable Costs (TVC)**
 *This is a simple graph showing the relationship between TC, FC and VC. The gap between the TC and the TVC indicates the TFC.*

@@ -1,6 +1,5 @@
-## External Factors That Influence HR Planning — Demographic Change
-
 ![[Pasted image 20261020093247.png|560]]
+## External Factors That Influence HR Planning — Demographic Change
 
 - Demographic change
 - Demographic trends have led to an ageing population which has several impacts on human resource planning. For example, the retirement age in many countries has increased, as shown in the table hereby. Labour mobility and labour productivity may both fall, as younger workers tend to be more mobile whilst elderly workers may be less productive.
@@ -19,9 +18,8 @@ Country | Men | Women
 - United States | 66 | 66
 
 ---
-## External Factors That Influence HR Planning — Change in Labour Mobility
-
 ![[Pasted image 20261020093304.png|560]]
+## External Factors That Influence HR Planning — Change in Labour Mobility
 
 - Change in labour mobility
 - The mobility of labor is the extent to which labor can move to different locations (known as geographical mobility) and their flexibility in changing to different jobs (known as occupational mobility). The more mobile workers are, the higher labor supply tends to be.
@@ -31,9 +29,8 @@ Country | Men | Women
   - Some workers are immobile because they are highly specialized in their area of expertise, as they find it difficult to seek employment opportunities in other industries.
 
 ---
-## External Factors That Influence HR Planning — Geographical Mobility
-
 ![[Pasted image 20261020093320.png|560]]
+## External Factors That Influence HR Planning — Geographical Mobility
 
 - Change in labour mobility
 - (ii) Geographical mobility
@@ -43,9 +40,8 @@ Country | Men | Women
   - Language and cultural differences tend to limit international mobility.
 
 ---
-## External Factors That Influence HR Planning — Immigration
-
 ![[Pasted image 20261020093342.png|560]]
+## External Factors That Influence HR Planning — Immigration
 
 - Immigration
 - Migrant workers are people who move to other locations or countries in search of job opportunities. The influx of migrant workers from overseas can provide many business opportunities, such as:
