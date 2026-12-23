@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "Business 5.5.2"
             }
+          },
+          {
+            "id": "38eaa4963f7e7dba",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Humanities/Buffett-Business/Business 5.5.3.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Business 5.5.3"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -203,12 +221,16 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "0e295b2af488c5dc",
+  "active": "0b05d76b87745fb1",
   "lastOpenFiles": [
+    "20261223_104015.jpg",
+    "20261223_103823 1.jpg",
+    "Humanities/Buffett-Business/Business 5.5.2.md",
+    "Humanities/Buffett-Business/Business 5.5.3.md",
+    "20261223_103823.jpg",
     "Humanities/Buffett-Business/Assets/break-even.svg",
     "Humanities/Buffett-Business/Assets/break-even_0.excalidraw.md",
     "Humanities/Buffett-Business/Assets/break-even.excalidraw",
-    "Humanities/Buffett-Business/Business 5.5.2.md",
     "Humanities/Buffett-Business/Assets/break-even.excalidraw.md",
     "ab4cd4dc3755b1f0a5b799977b57b227.jpg",
     "20261222_095715.jpg",
@@ -226,9 +248,6 @@
     "Humanities/Buffett-Business/Assets/20261221_140037.jpg",
     "Humanities/Buffett-Business/Business 5.4.3.md",
     "Humanities/Buffett-Business/Abbreviation.md",
-    "2994d18b29a32651204cd30f05cbd237.jpg",
-    "20261221_140037.jpg",
-    "Humanities/Buffett-Business/Assets/20261221_134805.jpg",
     "Humanities/Buffett-Business/Business 5.4.4.md",
     "Humanities/Buffett-Business/Business 3.3.2.md",
     "Humanities/Buffett-Business/Business 3.3.1.md",
@@ -241,7 +260,6 @@
     "Humanities/Buffett-Business/Business 2.4.9.md",
     "Humanities/Buffett-Business/Business 3.8.2.md",
     "Humanities/Buffett-Business/Business 4.2.1.md",
-    "Humanities/Buffett-Business/Business 4.4.2.md",
     "A",
     "Humanities/Laozi-Chinese/2026 May Paper 2 范文/2026_05_21_08_0128.pdf",
     "Humanities/Laozi-Chinese/2026 May Paper 2 范文/2026_05_20_17_2016.pdf",

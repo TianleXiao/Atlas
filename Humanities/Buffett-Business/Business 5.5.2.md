@@ -48,4 +48,4 @@ $$\text{Profit} = TR - TC = 48,000 - 41,000 = \$7,000$$
 
 ![[break-even.svg|700]]
 
-    
+
