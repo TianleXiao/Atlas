@@ -24,7 +24,7 @@ $$ATC=\frac{TC}{Output}$$
 - Fixed Costs (FC) are sometimes referred to as overhead or indirect costs.
 
 ---
-![[3519e7c8ab30dea146c8c3a7ad255ac0.jpg|243]]
+![[3519e7c8ab30dea146c8c3a7ad255ac0.jpg|600]]
 ## Average Fixed Cost
 
 - Average Fixed Cost (AFC) is the fixed cost per unit of output.
