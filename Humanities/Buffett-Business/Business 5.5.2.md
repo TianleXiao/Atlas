@@ -46,5 +46,14 @@ $$\text{Profit} = TR - TC = 48,000 - 41,000 = \$7,000$$
 | $150$ | $21,000$ | $36,000$ | $36,000$ |
 | $200$ | $21,000$ | $41,000$ | $48,000$ |
 
+```mermaid
+xychart-beta
+    title "Break-Even Chart (BEP 150, MoS 50, Profit 7000)"
+    x-axis "Output (Customers)" [0, 50, 100, 150, 200]
+    y-axis "Costs and Revenue ($)" 0 --> 50000
+    line "TR" [0, 12000, 24000, 36000, 48000]
+    line "TC" [21000, 26000, 31000, 36000, 41000]
+    line "FC" [21000, 21000, 21000, 21000, 21000]
+```
 
-![[break-even.excalidraw]]
+    
