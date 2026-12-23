@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 305.5
+    "width": 305.5,
+    "collapsed": true
   },
   "right": {
     "id": "91552e0d0671fa4d",
@@ -204,6 +205,7 @@
   },
   "active": "465357eef3c57226",
   "lastOpenFiles": [
+    "ab4cd4dc3755b1f0a5b799977b57b227.jpg",
     "20261222_095715.jpg",
     "Pasted image 20261222095330.png",
     "Humanities/Buffett-Business/Assets/20261222_094739.jpg",
@@ -224,7 +226,6 @@
     "20261221_140037.jpg",
     "Humanities/Buffett-Business/Assets/20261221_134805.jpg",
     "20261221_134805.jpg",
-    "Humanities/Buffett-Business/Assets/20261221_134128.jpg",
     "Humanities/Buffett-Business/Business 5.4.4.md",
     "Humanities/Buffett-Business/Business 3.3.2.md",
     "Humanities/Buffett-Business/Business 3.3.1.md",
