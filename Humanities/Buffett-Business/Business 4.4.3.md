@@ -1,4 +1,4 @@
-![[7ada8a543eaf727427d39049df20a3c0.jpg|560]]
+![[7ada8a543eaf727427d39049df20a3c0.jpg|700]]
 ## Surveys disadvantages
 
 - Surveys conducted face-to-face can be expensive and time consuming, especially when trying to obtain a large sample (not representative of a target market).
@@ -9,7 +9,7 @@
 - Even with well-designed surveys and questions, participants may not be entirely truthful due to strategic reasons.
 
 ---
-![[bf2955b551436c4be4603d1593e537aa.jpg|560]]
+![[bf2955b551436c4be4603d1593e537aa.jpg|700]]
 ## Interviews
 
 Interviews involve dialogue between the interviewer (the market researcher) and the interviewees (respondents to the market research).
@@ -18,7 +18,7 @@ They are similar to surveys but tend to be much more detailed.
 Interviews are usually conducted face-to-face, using online technologies (such as Skype or Zoom) or using the telephone.
 
 ---
-![[dd1fdd875261f66372274b734840acb1.jpg|560]]
+![[dd1fdd875261f66372274b734840acb1.jpg|700]]
 ## Interviews advantages
 
 - Interviews are specifically designed to meet the needs of the individual organization.
@@ -26,7 +26,7 @@ Interviews are usually conducted face-to-face, using online technologies (such a
 - Clarification of questions or responses can take place as the researcher can ask follow-up questions. This helps to resolve potential biases in the answers.
 
 ---
-![[pic_20260605102320_0.jpg|560]]
+![[pic_20260605102320_0.jpg|700]]
 ## Interviews disadvantages
 
 - As only a small number of respondents are involved, the findings might not be representative of the opinions of the market.

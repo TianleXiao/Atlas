@@ -1,4 +1,4 @@
-![[20261218_154354 1.jpg|560]]
+![[20261218_154354 1.jpg|700]]
 ## Potential Problems of Offshoring
 
 However, offshoring has often been associated with unethical practices, e.g.
@@ -8,7 +8,7 @@ However, offshoring has often been associated with unethical practices, e.g.
 - Offshoring can also be vulnerable to external influences such as economic and political instability.
 
 ---
-![[20261218_154646.jpg|560]]
+![[20261218_154646.jpg|700]]
 ## Reorganizing Production: Insourcing
 
 Insourcing is the use of an organization's own employees and resources to accomplish a certain function or task which would otherwise have been outsourced to an external third party.
@@ -23,7 +23,7 @@ There are two main reasons for insourcing to occur:
 - There are no longer cost-saving benefits from using a subcontractor and the function or task can be assigned to people in-house to cut costs.
 
 ---
-![[Pasted image 20261218155324.png|560]]
+![[Pasted image 20261218155324.png|700]]
 ## Insourcing: Advantages
 
 - Cost-effectiveness: Utilizing existing resources and employees can be cheaper than outsourcing, especially if the capital investment required is minimal.
@@ -32,7 +32,7 @@ There are two main reasons for insourcing to occur:
 - Accessibility for startups and small organizations: It is well-suited for startups and smaller businesses with limited experience in utilizing subcontractors, providing a feasible operational approach.
 
 ---
-![[20261218_155748.jpg|560]]
+![[20261218_155748.jpg|700]]
 ## Insourcing: Disadvantages
 
 - Skills and expertise limitations: Employees may lack the necessary knowledge, skills, or experience to effectively perform tasks, whereas outsourced specialists could offer higher productivity and efficiency.

@@ -6,7 +6,7 @@ The statement of financial position (also known as the balance sheet) shows the 
 A financial statement that reports a company's assets, liabilities, and shareholder equity at a specific point in time.
 
 ---
-![[Pasted image 20260306102753.png|560]]
+![[Pasted image 20260306102753.png|700]]
 ## How To Read a Balance Sheet
 
 **Balance sheets are based upon the equation:**

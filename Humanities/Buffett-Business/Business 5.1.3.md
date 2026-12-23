@@ -1,4 +1,4 @@
-![[20261211_150011.jpg|560]]
+![[20261211_150011.jpg|700]]
 ## Factors That Influence Productivity
 
 - Division of labour: is when tasks are divided among labourers. Each labourer specializes in a particular task, and thus this will increase productivity.
@@ -6,7 +6,7 @@
 - Workers' motivation: the more motivated the workforce is, the more productive they will be. Better pay, working conditions, reasonable working hours etc. can improve productivity.
 
 ---
-![[20261211_152112.jpg|560]]
+![[20261211_152112.jpg|700]]
 ## Factors That Influence Productivity (2)
 
 - Technology: more technology introduced into the production process will increase productivity.
@@ -16,7 +16,7 @@
 8 Wastes of Lean: Waiting, Defects, Non-utilised Talent, Inventory, Transportation, Motion, Extra Processing, Overproduction.
 
 ---
-![[20261211_154751.jpg|560]]
+![[20261211_154751.jpg|700]]
 ## Operations Management and Sustainable Practices
 
 "If it can't be reduced, reused, repaired, rebuilt, refurbished, refinished, resold, recycled or composted, then it should be restricted, redesigned, or removed from production." – Pete Seeger (1919 - 2014), American folk singer and social activist
@@ -28,7 +28,7 @@ Operations management has an important role in ensuring sustainability by creati
 3. environmental – to protect the environment and to manage the business in an environmentally sustainable way.
 
 ---
-![[20261211_155143.jpg|560]]
+![[20261211_155143.jpg|700]]
 ## Ecologically Sustainable Practices
 
 - Green technology—environmentally-friendly innovations that consider the long-term impact on the environment, e.g. renewable energy sources such as wind turbines.

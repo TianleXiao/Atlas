@@ -1,4 +1,4 @@
-![[5cfffd30612e06b4149aaf4456e71d0f.jpg|560]]
+![[5cfffd30612e06b4149aaf4456e71d0f.jpg|700]]
 ## Tannenbaum-Schmidt Continuum
 
 TANNENBAUM-SCHMIDT CONTINUUM

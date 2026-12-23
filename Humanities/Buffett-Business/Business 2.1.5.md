@@ -1,4 +1,4 @@
-![[Pasted image 20261020093540.png|560]]
+![[Pasted image 20261020093540.png|700]]
 ## External Factors That Influence HR Planning
 
 5. The gig economy (disadvantages)
@@ -8,7 +8,7 @@
 - The lack of a full-time employment contract also means gig workers may miss out on employee rights and benefits, such as paid sick leave, holiday/redundancy pay and maternity leave.
 
 ---
-![[Pasted image 20261020093601.png|560]]
+![[Pasted image 20261020093601.png|700]]
 ## Reasons for Resistance to Change
 
 "It is easier to change mountains and rivers than to alter one's character" - Chinese Proverb
@@ -22,7 +22,7 @@ Employees are often more interested in and/or worried about the implications of 
 The reason for resistance to change may also occur from a perceived threat to a person's job security, status/rank, and financial position. It is human nature to pursue self-interest.
 
 ---
-![[Pasted image 20261020093617.png|560]]
+![[Pasted image 20261020093617.png|700]]
 ## Reasons for Resistance to Change (Continued)
 
 2. Low tolerance
@@ -31,7 +31,7 @@ People tend to like stability and normality (or inertia) in their personal and p
 If the purpose and potential benefits of change are not clearly and effectively communicated to the workforce, a lack of understanding arises, which creates opposition to change. Misperceptions may be widespread because of informal communications (such as gossip) and workers may feel that change is unnecessary, especially if the business is not in a crisis or faced with adverse conditions.
 
 ---
-![[Pasted image 20261020093633.png|560]]
+![[Pasted image 20261020093633.png|700]]
 ## Reasons for Resistance to Change (Continued)
 
 4. Interpretation of circumstances (different assessment of the situation)

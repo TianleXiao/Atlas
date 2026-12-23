@@ -1,4 +1,4 @@
-![[28a39fadbfe4b11cb8aa6680bb3724d6.jpg|560]]
+![[28a39fadbfe4b11cb8aa6680bb3724d6.jpg|700]]
 ## What Is Management?
 
 "How management chooses to treat its people impacts everything - for better or for worse."
@@ -20,7 +20,7 @@ Management Levels
   - Does not have line responsibility for employees assigned to project
 
 ---
-![[28893a79966d30228f02ba52d3b77d7d.jpg|560]]
+![[28893a79966d30228f02ba52d3b77d7d.jpg|700]]
 ## Roles and Functions of Management
 
 The roles and functions of management, as outlined by Henri Fayol, encompass the following key areas:
@@ -28,7 +28,7 @@ Planning: Managers establish specific, measurable, agreed, realistic, and time-c
 Organizing: Managers translate plans into actionable steps, organizing resources such as land, labor, and capital to meet the organization's objectives. This includes coordinating tasks in the short, medium, and long term.
 
 ---
-![[860d24e071d194722a1c78ab1aabef4f.jpg|560]]
+![[860d24e071d194722a1c78ab1aabef4f.jpg|700]]
 ## Roles and Functions of Management (Continued)
 
 The roles and functions of management encompass the following key areas:
@@ -37,7 +37,7 @@ Coordinating: Managers ensure a unified approach among employees in different se
 Controlling: Managers monitor individual employee performance to ensure it meets organizational standards. Through control mechanisms like budgetary control, managers oversee finances, ensuring the smooth operation of business activities and maintaining organizational efficiency.
 
 ---
-![[a7f7d6264264d57062a287a912ce89d9.jpg|560]]
+![[a7f7d6264264d57062a287a912ce89d9.jpg|700]]
 ## Who's a Leader?
 
 A leader is someone who influences and inspires others to get things done.

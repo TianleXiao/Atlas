@@ -1,4 +1,4 @@
-![[08dd588117afdc14c0da1496cc521cbd.jpg|560]]
+![[08dd588117afdc14c0da1496cc521cbd.jpg|700]]
 ## Mass markets
 
 - Businesses operating in mass markets supply goods and services to cater for large and undifferentiated target markets. Hence, mass marketing is the marketing strategy aimed at all customers in a market, without having to split them into separate market segments as the business provides products that appeal to wide-ranging groups of customers.
@@ -7,7 +7,7 @@
 - As mass market products are undifferentiated, firms use the same marketing mix to target all potential and existing customers. In some cases, the target markets may even include most of the population, such as bottled water, smartphones, and Internet services.
 
 ---
-![[175342165be26cc4013d6b2de1d47b01.jpg|560]]
+![[175342165be26cc4013d6b2de1d47b01.jpg|700]]
 ## Mass marketing
 
 - Mass marketing can lead to very high quantities of sales for a business. For example, according to its website, the Coca-Cola Company sells over 1.9 billion drinks each day.
@@ -15,7 +15,7 @@
 - Quite often, niche market products become so popular that they evolve into mass market products. Examples of formerly niche market products that are now mass market products include mobile phones, flatscreen televisions, and electric cars. However, the size of mass markets often means there is intense competition, which can harm sales, market share, and profit margins unless the business is able to establish brand loyalty and a unique selling point.
 
 ---
-![[5f08fb68814c4930993ec40021497915.jpg|560]]
+![[5f08fb68814c4930993ec40021497915.jpg|700]]
 ## Unique selling point (usp)
 
 - A unique selling point (USP) refers to any exclusive feature or aspect of a business, its products or brands that make it distinct from others in the same industry. Having a USP means a business, product, or brand has a distinctive factor that makes it one-of-a-kind and stand out/differentiate it in a positive way from the competition.
@@ -29,7 +29,7 @@
 ## Unique selling point (usp)
 
 ---
-![[39c2330b6f55f6128b72272425d9eb70.png|560]]
+![[39c2330b6f55f6128b72272425d9eb70.png|700]]
 ## A usp has several interrelated basic components:
 
 - **Benefits** - what attracts customers to the organization, its products, or its brands

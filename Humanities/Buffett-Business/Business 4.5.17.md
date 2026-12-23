@@ -1,4 +1,4 @@
-![[79bb10214ab5d0de89d862a76abd2efd.jpg|560]]
+![[79bb10214ab5d0de89d862a76abd2efd.jpg|700]]
 ## E-Mail
 
 Electronic mail (e-mail) is the use of Internet technologies used to send and receive electronic messages and attachments. It is still a popular form of below-the-line promotion.
@@ -10,7 +10,7 @@ Disadvantages—
 - In many countries, there may also be legal issues surrounding the use and storage of private data.
 
 ---
-![[5c378e67d77ea8b962c17793a1a04a58.jpg|560]]
+![[5c378e67d77ea8b962c17793a1a04a58.jpg|700]]
 ## Customer Loyalty Schemes
 
 Customer loyalty schemes reward those who make repurchases. Customers who are members of the loyalty programme can accumulate points to qualify for price discounts and free gifts.
@@ -23,7 +23,7 @@ Points Program
 Tier Program
 
 ---
-![[4e921e5ab1ca81dcb888f44a8a9c1506.jpg|560]]
+![[4e921e5ab1ca81dcb888f44a8a9c1506.jpg|700]]
 ## Merchandising
 
 Merchandising is any practice which contributes to the sale of products to a retail consumer. At a retail in-store level, merchandising refers to displaying products that are for sale in a creative way that entices customers to purchase more items or products. It is commonly used by operators of amusement parks (theme parks) such as Universal Studios and the Walt Disney Company.
@@ -35,7 +35,7 @@ Disadvantages—
 - Merchandising incurs additional costs, such as the costs of setup and adjustment of stock control systems.
 
 ---
-![[7e3ced22b362926ec378fbf274aeadde.jpg|560]]
+![[7e3ced22b362926ec378fbf274aeadde.jpg|700]]
 ## Sales Promotion
 
 Sales promotion is a short-term promotional tactic used to entice customers to buy a certain product. It is a temporary measure to boost sales using methods such as:

@@ -1,4 +1,4 @@
-![[18dfd8239d6bd7b32cf9b3bc7f257952.jpg|560]]
+![[18dfd8239d6bd7b32cf9b3bc7f257952.jpg|700]]
 ## Government publications
 
 Government publications are official documents released by governments and government agencies. Unlike academic journals, and more like market analyses, there is no standardized format in the presentation of government publications. Governments publish data and statistics that cover a wide range of topics, such as:
@@ -11,7 +11,7 @@ Two excellent websites that contain data from governments, which could be useful
 - **CIA World Factbook (www.cia.gov/library/publications/the-world-factbook/)**
 
 ---
-![[eae77f46eb540f0f6cbc75fc759edd14.jpg|560]]
+![[eae77f46eb540f0f6cbc75fc759edd14.jpg|700]]
 ## Government publications advantages
 
 - Official data and statistics from the government are usually comprehensive, reliable and up-to-date.
@@ -19,13 +19,13 @@ Two excellent websites that contain data from governments, which could be useful
 - A lot of government publications are available for free.
 
 ---
-![[50395fd61227906012f2cc01702ee13b.jpg|560]]
+![[50395fd61227906012f2cc01702ee13b.jpg|700]]
 ## Government publications disadvantages
 
 Due to the vast amount of information available, identifying and locating government publications can be difficult.
 
 ---
-![[555dfff05ee60b424243201374b35249.jpg|560]]
+![[555dfff05ee60b424243201374b35249.jpg|700]]
 ## Media articles
 
 Media articles are professional documents or articles in print or online media. Unlike academic journals, media articles are written by trained journalists and authors, rather than by academics at university. Like government publications, media articles provide a very vast range of market research information.

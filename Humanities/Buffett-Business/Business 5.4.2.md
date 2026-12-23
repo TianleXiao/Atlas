@@ -1,4 +1,4 @@
-![[20261218_150540.jpg|560]]
+![[20261218_150540.jpg|700]]
 ## Reorganizing Production: Outsourcing (or Subcontracting)
 
 - Outsourcing (or subcontracting) is the practice of transferring internal business activities to an external organization to reduce costs and increase productivity.
@@ -11,7 +11,7 @@
   - security systems and ICT maintenance.
 
 ---
-![[20261218_151042.jpg|560]]
+![[20261218_151042.jpg|700]]
 ## Advantages of Outsourcing
 
 - Outsourcing non-core functions to third parties allows the business to concentrate on its core activities.
@@ -19,7 +19,7 @@
 - Outsourcing is used if it leads to productivity gains and cost advantages, usually by subcontracting operations abroad to benefit from lower labour costs.
 
 ---
-![[20261218_153106.jpg|560]]
+![[20261218_153106.jpg|700]]
 ## Reorganizing Production: Offshoring
 
 Offshoring is an extension of outsourcing which involves relocating business functions and processes overseas.
@@ -39,7 +39,7 @@ There are two categories of offshoring:
 - Lower taxes, confidentiality, reduced administration, asset protection, lower capital requirement
 
 ---
-![[20261218_154011.jpg|560]]
+![[20261218_154011.jpg|700]]
 ## Offshoring Benefits
 
 - Outsourcing involves hiring external parties for tasks or services, which can be done within the same country or overseas.

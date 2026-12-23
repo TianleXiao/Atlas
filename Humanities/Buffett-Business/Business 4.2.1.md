@@ -1,4 +1,4 @@
-![[a0c08c937ad15d205f47268715c249c4.jpg|560]]
+![[a0c08c937ad15d205f47268715c249c4.jpg|700]]
 ## The role of marketing planning
 
 Marketing planning refers to the structured process of formulating marketing objectives and appropriate marketing strategies to achieve these goals.
@@ -9,7 +9,7 @@ A marketing plan shows the marketing objectives and marketing strategy of a part
 Marketing strategies are the different long-term actions used by an organization to achieve its marketing goals. A marketing plan is a prerequisite to formulating marketing strategies to achieve the objectives of the organization. This in turn requires careful consideration of the four components (4Ps) of the traditional marketing mix.
 
 ---
-![[11f28815db3ea3d77a2fc7df1ab5a230.jpg|560]]
+![[11f28815db3ea3d77a2fc7df1ab5a230.jpg|700]]
 ## The marketing plan
 
 A marketing plan requires consideration of all elements of the marketing mix (comprised of: product, price, promotion, place, people, processes, and physical evidence) in order to meet the marketing objectives of the organization.
@@ -25,7 +25,7 @@ The main elements of a marketing plan usually include:
 - marketing budgets, including the resources required to execute the marketing plan.
 
 ---
-![[4c20ec18a967899ab76b8fd9a93093ef.jpg|560]]
+![[4c20ec18a967899ab76b8fd9a93093ef.jpg|700]]
 ## Advantages of marketing plans
 
 Advantages of marketing plans (i.e. the role of marketing planning) include:
@@ -36,7 +36,7 @@ Advantages of marketing plans (i.e. the role of marketing planning) include:
 - **It can inform and improve financial decision-making. Marketing budgets can be more appropriately set to ensure that resources are used in the most cost-effective way.**
 
 ---
-![[434685e39d46b08dac90f3ac5f952410.jpg|560]]
+![[434685e39d46b08dac90f3ac5f952410.jpg|700]]
 ## Disadvantages of marketing plans
 
 However, marketing plans also have limitations. Disadvantages of marketing plans include:

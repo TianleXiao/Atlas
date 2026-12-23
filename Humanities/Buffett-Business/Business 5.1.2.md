@@ -1,4 +1,4 @@
-![[20261209_111846.jpg|560]]
+![[20261209_111846.jpg|700]]
 ## Labour-Intensive Production: Advantages
 
 - Flexibility: labour, unlike capital can be used flexibly to meet changing levels of consumer demand, e.g. part-time workers.
@@ -8,7 +8,7 @@
 - Necessity: labour is essential in case of machine breakdowns. After all, machines are only as good as the labour that builds, maintains and operates them.
 
 ---
-![[20261209_112234 1.jpg|560]]
+![[20261209_112234 1.jpg|700]]
 ## Labour-Intensive Production: Disadvantages
 
 - Relatively expensive: in the long-term, when compared to machinery, labour has higher per unit costs due to lower levels of productivity.
@@ -16,7 +16,7 @@
 - Labour relation problems: firms will have to put up with labour demands and grievances. They could stage an overtime ban or strike if their demands are not met.
 
 ---
-![[20261209_113205.jpg|560]]
+![[20261209_113205.jpg|700]]
 ## So What Is Production?
 
 - A firm combines scarce resources of land, labour and capital (inputs) to make (produce) goods and services (output).
@@ -27,7 +27,7 @@
 - Fixed factors: Land, Machine; Variable factor: Labor → Output: Product
 
 ---
-![[20261209_113737.jpg|560]]
+![[20261209_113737.jpg|700]]
 ## What About Productivity?
 
 Productivity measures the amount of output that can be produced from a given amount of input over a period of time.

@@ -25,7 +25,7 @@
 | **Potential investors** | Will use the accounts to assess whether an investment would be financially worthwhile.                      |
 
 ---
-![[lQLPKHERy69j6pfNAcLNAyCwJWJxLLWPOJQJM5NbUzi1AA_800_450.png|560]]
+![[lQLPKHERy69j6pfNAcLNAyCwJWJxLLWPOJQJM5NbUzi1AA_800_450.png|700]]
 ## Statement of profit or loss
 
 STATEMENT OF PROFIT OR LOSS - the contents of a statement of profit and loss for XYZ Ltd, a profit-making entity.

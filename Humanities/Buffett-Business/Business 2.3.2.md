@@ -1,4 +1,4 @@
-![[e2a5f04801d5d6ae2527a9b5dd3c3d6e.jpg|560]]
+![[e2a5f04801d5d6ae2527a9b5dd3c3d6e.jpg|700]]
 ## Who's a Leader?
 
 Leadership involves influencing people to achieve a shared vision or goal.
@@ -8,7 +8,7 @@ Leadership is the process of influencing and inspiring others to achieve organiz
 Leadership is Action not.. position
 
 ---
-![[d8920e5edcd934e96d84a48c974ed214.jpg|560]]
+![[d8920e5edcd934e96d84a48c974ed214.jpg|700]]
 ## What's a Good Leader?
 
 The traditional view of a 'good' leader
@@ -25,7 +25,7 @@ The modern view of a 'good' leader
 - Flexible and able to flourish in a changing environment.
 
 ---
-![[b2b9d188dc316f02cfbe00ed919b2882.jpg|560]]
+![[b2b9d188dc316f02cfbe00ed919b2882.jpg|700]]
 ## Styles of Leadership
 
 - Autocratic — The leader makes all the decisions.
@@ -35,7 +35,7 @@ The modern view of a 'good' leader
 - Situational — The leader is willing and able to change leadership style according to the situations being faced.
 
 ---
-![[b412e9bdda573cb4c0c2303480e203f7.jpg|560]]
+![[b412e9bdda573cb4c0c2303480e203f7.jpg|700]]
 ## Leadership Styles: Autocratic
 
 - An autocratic leader is one who centralises decision-making without consulting others or listening to their points of view.

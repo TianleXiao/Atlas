@@ -1,4 +1,4 @@
-![[2d17288f6d32c3d8a5fee2c3f4418830.jpg|560]]
+![[2d17288f6d32c3d8a5fee2c3f4418830.jpg|700]]
 ## Market orientation vs product orientation
 
 - Table 4.1.1 Comparison of market orientation and product orientation
@@ -11,7 +11,7 @@
 | Likely to invest in market research            | Less likely to invest in market research but may invest in research and development to innovate   |
 
 ---
-![[caa70c51d07666110f56bd3dfcc70ccd.jpg|560]]
+![[caa70c51d07666110f56bd3dfcc70ccd.jpg|700]]
 ## Market growth
 
 Market growth refers to an increase in the size of a market, usually measured by the rise in total sales revenue of the market or industry. Market growth is also a business objective.
@@ -19,7 +19,7 @@ Growth is generally beneficial for a business (such as the IBO) as it gains from
 The chart hereby shows the number of final year candidates that took the DP Business Management examinations from 2005 to 2021 (May and November centres). The numbers represent outstanding market growth of 752% during the period shown.
 
 ---
-![[da3ef7902acd197dfd2422860ac5fd04.jpg|560]]
+![[da3ef7902acd197dfd2422860ac5fd04.jpg|700]]
 ## Market growth
 
 | Year         | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
@@ -36,7 +36,7 @@ $$
 If the market growth rate is positive, it means the market size is growing. An example is the global market for electric cars. However, if the market growth rate is negative, it means the market size has shrunk, such as the market for sugary carbonated drinks.
 
 ---
-![[aea4cc6b56f79ff46483b23a09c73087.jpg|560]]
+![[aea4cc6b56f79ff46483b23a09c73087.jpg|700]]
 ## Worked examples
 
 1. Calculate the market growth in the market for candidates studying IB Diploma Business Management based on the following figures. [2 marks]
@@ -71,7 +71,7 @@ A key problem with calculating market size and therefore market growth is how to
 It is not always easy to clearly define the market that a business operates in, especially for large multinational companies that have operations in multiple countries across the world.
 
 ---
-![[2ac7f6d40de5013fa8bf9fc85fcd1182.jpg|560]]
+![[2ac7f6d40de5013fa8bf9fc85fcd1182.jpg|700]]
 ## Market growth trend
 
 ---

@@ -1,4 +1,4 @@
-![[5cde58091ef5eaa682efdcf97a12e535.png|560]]
+![[5cde58091ef5eaa682efdcf97a12e535.png|700]]
 ## Usp examples
 
 - **DeBeers** - "A diamond is forever." This famous slogan has been used by DeBeers since 1948, and was named by Advertising Age magazine as the best corporate slogan of the 20th century. The association of diamonds (from DeBeers) lasting forever made its products the perfect symbol for eternal love and the most popular choice for engagement rings.
@@ -6,7 +6,7 @@
 - **Patagonia's USP** isn't a product, a quality, or feature, but their reason for existing (its mission) - "We're In Business To Save Our Home Planet." This mission establishes the company as more than just a clothing brand, with 1% of its sales revenues being pledged to the preservation and restoration of the planet.
 
 ---
-![[49a9057c61f9dd6b755d11f3dc040781.jpg|560]]
+![[49a9057c61f9dd6b755d11f3dc040781.jpg|700]]
 ## Advantages of differentiation
 
 - Differentiation enables businesses to charge higher prices due to the distinctive features or aspects of the products they sell.
@@ -17,7 +17,7 @@
 - Ultimately, successful differentiation creates competitive advantages for a business, such as market leadership and dominance.
 
 ---
-![[951a31186e7fa03e8c6755c453542437.jpg|560]]
+![[951a31186e7fa03e8c6755c453542437.jpg|700]]
 ## Market research
 
 + Market research is the process of gathering, analyzing and producing data relevant to the marketing activities of a business.
@@ -26,7 +26,7 @@
 + Essentially, market research is carried out so that the organization can get a better understanding of its customers, competitors, and markets.
 
 ---
-![[d1f45bfef132c8e62c5391b54b0c3161.jpg|560]]
+![[d1f45bfef132c8e62c5391b54b0c3161.jpg|700]]
 ## Why market research?
 
 ---

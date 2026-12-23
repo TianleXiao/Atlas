@@ -1,4 +1,4 @@
-![[a4c357a52d2bdd046c73c7785b9e6b48.jpg|560]]
+![[a4c357a52d2bdd046c73c7785b9e6b48.jpg|700]]
 ## Cash Outflows
 
 $$ Cost \ of \ sales = Opening \ stock + Purchases - Closing \ stock$$
@@ -23,9 +23,9 @@ Examples of cash outflows include payments for:
 $$ Net \ cash \ flow = Cash \ inflows - Cash \ outflows $$
 
 ---
-![[6aa931b72bd3faae5ff92f9e4d64dfe6.jpg|560]]
+![[6aa931b72bd3faae5ff92f9e4d64dfe6.jpg|700]]
 
-![[12ba48e58bf0f2e132ee456cb7ba4002.jpg|560]]
+![[12ba48e58bf0f2e132ee456cb7ba4002.jpg|700]]
 ## Cash flow forecasting
 
 The opening balance in a cash flow forecast refers to the value of cash held by a business at the start of a trading period (usually the beginning of the month).
@@ -46,7 +46,7 @@ $$
 **Note:** these formulae are not provided in the final examinations.
 
 ---
-![[499c072ec896629ddd12a7f62ef67513.jpg|560]]
+![[499c072ec896629ddd12a7f62ef67513.jpg|700]]
 ## The uncertainty of cash flow forecasts
 
 Although the use of cash-flow forecasts can help businesses to plan and manage their finances, the process does involve a degree of uncertainty in certain situations:

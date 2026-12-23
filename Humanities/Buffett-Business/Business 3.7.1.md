@@ -1,4 +1,4 @@
-![[258085cec68fdb80a0fbd0bd2d5099da.jpg|560]]
+![[258085cec68fdb80a0fbd0bd2d5099da.jpg|700]]
 # Cash vs cash flow
 
 Cash is a business's most liquid asset – it is notes and coins held in hand/in a safe as well as funds held in the business's bank accounts.
@@ -11,7 +11,7 @@ Cash flow forecasting and cash flow statements are often used to measure the fin
 A financial statement that aggregates a company's cash inflows and outflows from operations, investing, and financing over a set period of time.
 
 ---
-![[21bdd1418efd3a3f5162964cd1acd563.jpg|560]]
+![[21bdd1418efd3a3f5162964cd1acd563.jpg|700]]
 ## Profit vs cash flow
 
 Cash flow is the movement of cash into and out of a business over a period of time.
@@ -27,7 +27,7 @@ Remember the good old formula: Profit = Sales revenue - Total costs
   - The initial hype for a new product may bring in plenty of cash, but unless the firm is able to control its costs (e.g. marketing costs), it will not be profitable.
 
 ---
-![[28dd225811155f7eaaf7f58e35fea984.jpg|560]]
+![[28dd225811155f7eaaf7f58e35fea984.jpg|700]]
 ## Tesla’s race towards profitability
 
 **Example: Tesla**
@@ -35,7 +35,7 @@ For example, both Amazon and Netflix took about 7 years of operation before beco
 → It is therefore more important to pay attention to the firm’s cash flow than to profit in the early stages. Ultimately, a business must have sufficient cash flow to continue operating, whether it is profitable or not.
 
 ---
-![[38b5b510d557c464d618c7d55237033e.jpg|560]]
+![[38b5b510d557c464d618c7d55237033e.jpg|700]]
 ## Working capital cycle / cash conversion cycle
 
 - Working capital (sometimes called **net current assets or circulating capital**) refers to cash or other liquid assets available to a business for its daily operations.

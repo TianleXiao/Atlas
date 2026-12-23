@@ -1,4 +1,4 @@
-![[9f88e6096c6cf37ec4d17fd0c1559207.jpg|560]]
+![[9f88e6096c6cf37ec4d17fd0c1559207.jpg|700]]
 ## Herzberg's Two Factor Theory – Consequences for Today's Business
 
 Herzberg suggested that managers could achieve worker motivation by using a relatively democratic leadership style in three key areas:
@@ -13,7 +13,7 @@ Empowerment
 Self-directed Teams
 
 ---
-![[ce24eec2f8629fa720ddacf86b268d3e.jpg|560]]
+![[ce24eec2f8629fa720ddacf86b268d3e.jpg|700]]
 ## Evaluation of Hertzberg's Work
 
 - The existence of hygiene factors meant it might be better for managers to ensure that workers are not demotivated first, rather than hypothesizing what might motivate them.
@@ -22,7 +22,7 @@ Self-directed Teams
 PEOPLE ARE DIFFERENT
 
 ---
-![[95e41e13691ecadad49ba761ac4c4e52.jpg|560]]
+![[95e41e13691ecadad49ba761ac4c4e52.jpg|700]]
 
-![[ab8d292db22db0e40d5b1e5fb0198557.jpg|560]]
+![[ab8d292db22db0e40d5b1e5fb0198557.jpg|700]]
 ## Vroom's Expectancy Theory of Motivation

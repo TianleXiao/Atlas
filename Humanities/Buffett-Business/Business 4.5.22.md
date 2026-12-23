@@ -1,4 +1,4 @@
-![[Pasted image 20261016151958.png|560]]
+![[Pasted image 20261016151958.png|700]]
 ## Distribution Networks
 
 - A two-channel distribution network involves the use of two intermediaries, usually wholesalers and retailers. This method is appropriate for products that are mass-produced, such as fast-moving consumer goods (FMCGs) found in supermarkets, and when goods need to be distributed over long geographical distances. For example, supermarkets in the cities and small convenience stores in remote areas of a country.
@@ -10,7 +10,7 @@ Producer → Agent → Wholesaler → Retailer → Consumers — Three-channel n
 Common distribution channels include: direct distribution, agents, retailers, and wholesalers.
 
 ---
-![[Pasted image 20261016152019.png|560]]
+![[Pasted image 20261016152019.png|700]]
 ## Direct Distribution
 
 Benefits—
@@ -22,7 +22,7 @@ Drawbacks—
 - The producer also has to be responsible for storage costs and delivery costs.
 
 ---
-![[Pasted image 20261016152036.png|560]]
+![[Pasted image 20261016152036.png|700]]
 ## Agents
 
 Benefits—
@@ -35,7 +35,7 @@ Drawbacks—
 - The reputation of the producer could be hindered if an agent delivers poor customer service.
 
 ---
-![[Pasted image 20261016152053.png|560]]
+![[Pasted image 20261016152053.png|700]]
 ## Retailers Advs
 
 - Retailers take responsibility for marketing the manufacturer's products.

@@ -1,4 +1,4 @@
-![[b2998ef8e9576c0f489de135d501964d.jpg|560]]
+![[b2998ef8e9576c0f489de135d501964d.jpg|700]]
 ## Leadership Styles: Autocratic
 
 Autocratic leadership style is suitable –
@@ -7,14 +7,14 @@ Autocratic leadership style is suitable –
 - when the workers are unskilled so depend on the directions and instructions of leaders.
 
 ---
-![[610831cfadabc411583caac38b2b6da4.jpg|560]]
+![[610831cfadabc411583caac38b2b6da4.jpg|700]]
 ## Leadership Styles: Paternalistic
 
 - Paternalistic leadership is a leadership style where the manager or leader makes decisions on behalf of his/her team in the belief that these are in the best interest of the workers.
 - Some consultation might take place, but final decisions are taken by managers.
 
 ---
-![[c6c029c59ad402a2ba8af6de486719eb.jpg|560]]
+![[c6c029c59ad402a2ba8af6de486719eb.jpg|700]]
 ## Leadership Styles: Paternalistic
 
 Paternalistic leaders see employees as family members, and do what they think is the best for the workers.
@@ -29,7 +29,7 @@ Disadvantages:
 - Paternalistic leaders may not always make the best decisions → can lead to conflict and disagreement.
 
 ---
-![[ed32a5bfa114d381f548eb0c4bee73c6.jpg|560]]
+![[ed32a5bfa114d381f548eb0c4bee73c6.jpg|700]]
 ## Leadership Styles: Democratic
 
 - A democratic leader is one who is willing to delegate authority and consult subordinates in decision-making.

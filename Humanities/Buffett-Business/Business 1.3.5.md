@@ -29,7 +29,7 @@ people car
 A firm’s objectives don’t remain the same forever. As market situations change (external factors) and as the business itself develops (internal factors), its objectives will change to reflect its current market and economic position. For example, a firm facing serious economic recession could change its objective from profit maximization to short term survival.
 
 ---
-![[0bcb513e40977873920b56fff1cb5b2f.png|560]]
+![[0bcb513e40977873920b56fff1cb5b2f.png|700]]
 ## SWOT Analysis
 
 SWOT analysis is a situational decision-making tool. It's an acronym for Strengths, Weaknesses, Opportunities, and Threats.

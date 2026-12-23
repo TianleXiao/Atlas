@@ -3,7 +3,7 @@
 Financial rewards can be linked to time worked, output, sales or business performance. Each method has different effects on motivation, cost control and teamwork.
 
 ---
-![[20261124_092434.jpg|560]]
+![[20261124_092434.jpg|700]]
 ## Salary
 
 **Salary** is a fixed payment, usually expressed as an annual amount and paid regularly.
@@ -17,7 +17,7 @@ Financial rewards can be linked to time worked, output, sales or business perfor
 | Suitable for managerial roles where staff are expected to work extra time when needed. | |
 
 ---
-![[20261124_092945.jpg|560]]
+![[20261124_092945.jpg|700]]
 ## Wages vs Salaries; Gross and Net Earnings
 
 It is a common mistake to use **salary** and **wage** interchangeably.
@@ -32,7 +32,7 @@ It is a common mistake to use **salary** and **wage** interchangeably.
 - **Net earnings:** take-home pay after income tax and other deductions have been paid.
 
 ---
-![[20261124_093327.jpg|560]]
+![[20261124_093327.jpg|700]]
 ## Commission and Bonus
 
 **Commission:** payment to sales staff based on the value of the items they sell.
@@ -45,9 +45,9 @@ It is a common mistake to use **salary** and **wage** interchangeably.
 **Bonus:** an additional reward paid to workers for achieving targets set by managers.
 
 ---
-![[20261124_093531.jpg|560]]
+![[20261124_093531.jpg|700]]
 
-![[20261124_093744.jpg|560]]
+![[20261124_093744.jpg|700]]
 ## Performance-Related Pay (PRP)
 
 **Performance-related pay** is a bonus scheme that rewards staff for meeting the required standard or for above-average performance.
@@ -68,7 +68,7 @@ It is a common mistake to use **salary** and **wage** interchangeably.
 > **Evaluation point:** An annual appraisal may be too infrequent to achieve a key feature of job enrichment.
 
 ---
-![[20261124_094358.jpg|560]]
+![[20261124_094358.jpg|700]]
 ## Fringe Benefits
 
 **Fringe benefits (perks)** are non-cash rewards used to recruit or retain workers and to recognise the status of certain employees.
@@ -80,9 +80,9 @@ It is a common mistake to use **salary** and **wage** interchangeably.
 | Help recruit and retain workers. | Often linked to status rather than performance. |
 
 ---
-![[20261124_094656.jpg|560]]
+![[20261124_094656.jpg|700]]
 
-![[20261124_095018.jpg|560]]
+![[20261124_095018.jpg|700]]
 ## Profit Sharing
 
 **Profit sharing / profit-related pay** is an additional payment to workers based on business profits. It is usually paid once a year as cash or shares.

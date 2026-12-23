@@ -1,4 +1,4 @@
-![[593c71fa0587523122119194c5f981ff.jpg|560]]
+![[593c71fa0587523122119194c5f981ff.jpg|700]]
 ## Taylor's Scientific Management Theory
 
 - To get workers to increase their efforts they had to be rewarded with more money. This is known as the theory of the economic man.
@@ -6,7 +6,7 @@
 homo oeconomicus?
 
 ---
-![[68eda436461c467d8252f4f293845e61.jpg|560]]
+![[68eda436461c467d8252f4f293845e61.jpg|700]]
 ## Taylor's Scientific Management Theory – How to Improve Output per Worker
 
 How to improve output per worker—
@@ -18,7 +18,7 @@ How to improve output per worker—
 - Pay workers on the basis of the results.
 
 ---
-![[0aa992f478ff358ff5bc1c7286d9bf84.jpg|560]]
+![[0aa992f478ff358ff5bc1c7286d9bf84.jpg|700]]
 ## Taylor's Approach: Limitations / Relevance to Modern Industry
 
 - The more general view today is that workers have a wide range of needs.
@@ -33,7 +33,7 @@ festgelegte Präferenzen
 QUALITY HAS MOVED ACROSS THE STREET
 
 ---
-![[c942d5aa41d76a8aa7f658aadb7c3cbe.jpg|560]]
+![[c942d5aa41d76a8aa7f658aadb7c3cbe.jpg|700]]
 ## Maslow's Hierarchy (1943)
 
 Maslow's hierarchy of needs: The 5S model

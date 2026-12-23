@@ -1,4 +1,4 @@
-![[Pasted image 20261020093413.png|560]]
+![[Pasted image 20261020093413.png|700]]
 ## External Factors That Influence HR Planning — Immigration
 
 3. Immigration
@@ -7,7 +7,7 @@
 - Net social benefits - The majority of migrants are of working age. They are likely to pay income tax (good news for the government and the general public). It also means they have income to spend on goods and services (good for marketers).
 
 ---
-![[Pasted image 20261020093428.png|560]]
+![[Pasted image 20261020093428.png|700]]
 ## External Factors That Influence HR Planning — Flexi-Time
 
 4. Flexi-time
@@ -16,7 +16,7 @@ Flexi-time is a form of flexible work practice that enables employees to work a 
 - However, flexi-time suffers from similar disadvantages to teleworking, such as the potential lack of accountability and productivity, as well as costs implications if managers have to check and approve flexi-time staff's claimed and worked hours.
 
 ---
-![[Pasted image 20261020093444.png|560]]
+![[Pasted image 20261020093444.png|700]]
 ## External Factors That Influence HR Planning — The Gig Economy
 
 5. The gig economy
@@ -37,7 +37,7 @@ In 2021, a report by the McKinsey Global Institute (MGI) suggested that more tha
 This gig/freelance trend was accelerated across the world following national lockdowns and safety measures introduced during the global coronavirus pandemic.
 
 ---
-![[Pasted image 20261020093507.png|560]]
+![[Pasted image 20261020093507.png|700]]
 ## External Factors That Influence HR Planning — The Gig Economy (Advantages)
 
 5. The gig economy (advantages)

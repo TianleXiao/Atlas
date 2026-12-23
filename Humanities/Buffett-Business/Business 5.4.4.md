@@ -1,4 +1,4 @@
-![[20261218_160723.jpg|560]]
+![[20261218_160723.jpg|700]]
 ## Reshoring
 
 Reshoring, also known as onshoring, involves bringing business functions back to the domestic country from overseas, contrasting with offshoring. The COVID-19 pandemic has underscored the risks of offshoring, prompting multinational businesses to reconsider their operations to prevent future disruptions.
@@ -16,7 +16,7 @@ Where U.S. companies are reshoring jobs from — estimated share of reshored U.S
 - Japan 5%, Singapore 3%, Germany 2%, Honduras 1%
 
 ---
-![[20261218_161238.jpg|560]]
+![[20261218_161238.jpg|700]]
 ## Reshoring: Advantages
 
 - Improved product quality: Reshoring often leads to higher-quality products due to better oversight.
@@ -27,7 +27,7 @@ Where U.S. companies are reshoring jobs from — estimated share of reshored U.S
 - Job creation: Reshoring brings back employment opportunities, boosting the GDP of the home country.
 
 ---
-![[e3db99a44d172414ed915ba8d34d6f64.jpg|560]]
+![[e3db99a44d172414ed915ba8d34d6f64.jpg|700]]
 ## Reshoring: Disadvantages
 
 - Cost concerns: Reshoring can be costly due to high expenses associated with establishing domestic production facilities, including wages and rent. This initial investment may impact short-term profits negatively.

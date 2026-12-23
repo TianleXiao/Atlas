@@ -1,4 +1,4 @@
-![[20261214_134045.jpg|560]]
+![[20261214_134045.jpg|700]]
 ## Batch Production
 
 Batch production is is a method of production that involves producing a set of identical products, with work on each batch being fully completed before production switches to another batch, which may have slightly different specifications.
@@ -15,7 +15,7 @@ For example, a clothes manufacturer might make a batch of 200 medium-sized white
 - Food items for buffet meals
 
 ---
-![[20261214_134712.jpg|560]]
+![[20261214_134712.jpg|700]]
 ## Batch Production: Advantages
 
 - Average costs of production are lower than if job production is used, because batch production enables the organization to have greater economies of scale. Fewer workers are needed as there is a reliance on machinery and mechanization.
@@ -24,7 +24,7 @@ For example, a clothes manufacturer might make a batch of 200 medium-sized white
 - It is suitable for making products for which the level of demand is not enough to justify using mass production.
 
 ---
-![[20261214_135408.jpg|560]]
+![[20261214_135408.jpg|700]]
 ## Batch Production: Disadvantages
 
 - There is less flexibility for customers, compared with job production, as they can only select from a range of standardized output.
@@ -33,7 +33,7 @@ For example, a clothes manufacturer might make a batch of 200 medium-sized white
 - Similarly, reliance on machinery and automation for batch production means that technical problems or breakdowns would be costly to the organization.
 
 ---
-![[20261215_092105.jpg|560]]
+![[20261215_092105.jpg|700]]
 ## Mass (Flow) Production
 
 Mass production (or flow production) is an operations method whereby different operations are continuously and progressively carried out in sequence, with a very large output of standardized products. It relies on using an automated production process, so is highly capital intensive. Standardization means that products are mass manufactured to an identical standard, with all output being homogeneous.

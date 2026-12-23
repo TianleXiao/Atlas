@@ -1,4 +1,4 @@
-![[20261202_104224.jpg|560]]
+![[20261202_104224.jpg|700]]
 ## Disadvantages of Formal Communication
 
 | Disadvantage | Explanation |
@@ -8,7 +8,7 @@
 | **Reduced initiative and creativity** | Rigid formal processes may stifle employee initiative and creative ideas, limiting innovation. |
 
 ---
-![[20261202_110623.jpg|560]]
+![[20261202_110623.jpg|700]]
 ## Disadvantages of Informal Methods of Communication
 
 | Problem | Explanation |
@@ -19,7 +19,7 @@
 | **Difficulty in control** | Informal conversations have no set rules or policies, making control difficult and the spread of sensitive information harder to manage. |
 
 ---
-![[20261202_111409.jpg|560]]
+![[20261202_111409.jpg|700]]
 ## Barriers to Communication
 
 **Barriers to communication** are factors that prevent information from being transferred effectively or accurately. They can cause messages to be misinterpreted or misunderstood.
@@ -33,7 +33,7 @@
 - Organizational barriers.
 - Psychological and perceptual barriers.
 
-![[20261204_151514.jpg|560]]
+![[20261204_151514.jpg|700]]
 ### Language Barriers
 
 - Lead to miscommunication and misunderstandings.

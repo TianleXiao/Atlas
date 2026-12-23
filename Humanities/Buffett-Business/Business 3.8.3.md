@@ -1,4 +1,4 @@
-![[fe0b5ce6edf55f946b9b13974fea1900.jpg|560]]
+![[fe0b5ce6edf55f946b9b13974fea1900.jpg|700]]
 ## The payback period method
 
 - The payback period (PBP) is a method of investment appraisal that considers the time it takes for the initial amount of money invested to be repaid using the gains from the original investment. This means the PBP calculates how long it will take a business to break-even on (or "pay back") its investment, usually measured in terms of months.
@@ -17,7 +17,7 @@ $$
 - A shorter payback period is preferred to a longer one, as it minimizes the risks of an investment project and earns profit for the business at an earlier date. The larger the contribution (or net cash flow) per month, the shorter the payback period.
 
 ---
-![[0bbcafa6f226b96db921961b605c1c0b.jpg|560]]
+![[0bbcafa6f226b96db921961b605c1c0b.jpg|700]]
 ## Calculating the pbp (1)
 
 - Example 1: Constant net cash flow contribution
@@ -30,11 +30,11 @@ $$
 - The cumulative net cash flow for a particular year is the net cash flow in the previous year plus the net cash flow of the current year.
 
 ---
-![[fbc3af46b5cdf503a4d142015f17db11.jpg|560]]
+![[fbc3af46b5cdf503a4d142015f17db11.jpg|700]]
 ## Calculating the pbp (2)
 
 ---
-![[4db15aa830d320adf38f9226122f68c1.jpg|560]]
+![[4db15aa830d320adf38f9226122f68c1.jpg|700]]
 ## Example 2: Changing net cash flow (contribution)
 
 Suppose that Thornton Inc. is deciding whether to spend $78,000 on a new machine that is expected to generate net cash flows over 5 years.

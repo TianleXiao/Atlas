@@ -1,4 +1,4 @@
-![[Pasted image 20261207133036.png|560]]
+![[Pasted image 20261207133036.png|700]]
 ## Sources of Conflict
 
 | Source of conflict | Explanation |
@@ -10,7 +10,7 @@
 | **Contrasting values and vision** | Different views and opinions (values, beliefs and attitudes) can lead to conflicting approaches and discrimination. |
 
 ---
-![[20261207_134236.jpg|560]]
+![[20261207_134236.jpg|700]]
 ## Costs of Conflicts (If Handled Improperly)
 
 Conflict in the workplace becomes a problem when it is not managed properly.
@@ -22,7 +22,7 @@ Conflict in the workplace becomes a problem when it is not managed properly.
 - Fewer opportunities for collaborative teams.
 
 ---
-![[Pasted image 20261207134641.png|560]]
+![[Pasted image 20261207134641.png|700]]
 ## Positive Side of Conflicts
 
 Some analysts believe conflict is often necessary in organisations.
@@ -33,7 +33,7 @@ Some analysts believe conflict is often necessary in organisations.
 - Conflict itself is not the real problem; the true problem can be how conflict arises and how it is managed.
 
 ---
-![[20261207_135325.jpg|560]]
+![[20261207_135325.jpg|700]]
 ## Approaches to Conflict by Employees (1)
 
 **Collective bargaining:** the process by which pay and conditions of work are settled through negotiations between employers and employees, or by their representatives.

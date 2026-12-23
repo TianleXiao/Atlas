@@ -1,4 +1,4 @@
-![[20261202_102348.jpg|560]]
+![[20261202_102348.jpg|700]]
 ## Formal Methods of Communication
 
 **Formal communication** is the official method endorsed by an organisation to convey information through established channels.
@@ -11,7 +11,7 @@
 - Information flows downward from senior managers to subordinates, while feedback moves upward through the chain of command.
 
 ---
-![[20261202_103901.jpg|560]]
+![[20261202_103901.jpg|700]]
 ## Advantages of Formal Communication
 
 | Advantage | Explanation |
@@ -22,7 +22,7 @@
 | **Error reduction** | Formal messages come from authoritative sources and are generally easier to understand, reducing mistakes. |
 
 ---
-![[20261202_103446.jpg|560]]
+![[20261202_103446.jpg|700]]
 ## Formal Communication in the IB World
 
 - **Structure:** Communication in the IB is organised through regional offices (IBA, IBAEM and IBAP).

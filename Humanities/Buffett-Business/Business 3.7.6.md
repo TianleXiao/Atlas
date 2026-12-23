@@ -1,4 +1,4 @@
-![[pic_20260413104221_0.jpg|560]]
+![[pic_20260413104221_0.jpg|700]]
 ## Strategies to seek additional sources of finance
 
 **Possible strategies to seek additional sources of finance include:**
@@ -9,7 +9,7 @@
 ## Strategies to seek additional source of finance
 
 ---
-![[ea6d9175d729fd6b90ee32b911b4c7d4.jpg|560]]
+![[ea6d9175d729fd6b90ee32b911b4c7d4.jpg|700]]
 ## Possible strategies to seek additional sources of finance include:
 
 - Share capital: Selling/issuing shares in a limited liability company in order to raise additional sources of finance. Whilst this could bring in additional cash, it can be an expensive operation, and such option is not available to sole traders and partnerships.
@@ -19,9 +19,9 @@
 ## Strategies to seek additional sources of finance
 
 ---
-![[pic_20260413105139_0.jpg|560]]
+![[pic_20260413105139_0.jpg|700]]
 
-![[Pasted image 20260420093536.png|560]]
+![[Pasted image 20260420093536.png|700]]
 ## Possible strategies to seek additional sources of finance include:
 
 - **Sale and leaseback**: It entails a business selling a major fixed asset – such as a building or an airplane – and then renting it from the new owner. This provides a significant inflow of cash, but commits the firm to regular payments to lease the asset.

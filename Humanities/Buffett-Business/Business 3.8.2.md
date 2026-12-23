@@ -1,4 +1,4 @@
-![[3815cff2c0b6fdad4e2af5725420a746.jpg|560]]
+![[3815cff2c0b6fdad4e2af5725420a746.jpg|700]]
 ## Why do businesses invest?
 
 There are a number of reasons why businesses may undertake investment:
@@ -9,7 +9,7 @@ There are a number of reasons why businesses may undertake investment:
 - The final decision will depend upon managers/BoD's assessment of these two factors.**
 
 ---
-![[ddb79e9ee4f9f84b53608981fbb21f6e.jpg|560]]
+![[ddb79e9ee4f9f84b53608981fbb21f6e.jpg|700]]
 ## Risk & investment appraisal
 
 Risk can be defined as uncertainty that is quantifiable, or that can be measured.
@@ -21,7 +21,7 @@ There are two major types of risk:
 - More sophisticated techniques use the theory of probability to attempt to arrive at more accurate and less risky predictions.
 
 ---
-![[5c0ee6da51d9f933cc132f47e378ce1a.jpg|560]]
+![[5c0ee6da51d9f933cc132f47e378ce1a.jpg|700]]
 ## Assumptions & considerations for investment appraisal
 
 These financial techniques are valuable but do depend upon a number of assumptions:
@@ -35,7 +35,7 @@ There are two major considerations for managers when deciding whether or not to 
 The amount of time it takes to recover the cost of an investment.
 
 ---
-![[596bb475cd3a779f3faa8d4717557cc3.jpg|560]]
+![[596bb475cd3a779f3faa8d4717557cc3.jpg|700]]
 ## 3 main methods of investment appraisal
 
 **Measured in:**

@@ -1,4 +1,4 @@
-![[pic_20260514152153_0.jpg|560]]
+![[pic_20260514152153_0.jpg|700]]
 ## Market orientation disadvantages
 
 The disadvantages of market orientation as an approach to marketing include:
@@ -7,7 +7,7 @@ The disadvantages of market orientation as an approach to marketing include:
 - There are limitations to how the market research could have been carried out, such as researcher bias, unrepresentative results from using an inappropriate sample size, and/or using outdated information.
 
 ---
-![[1256c1705ae446c7d8038d20d8a760e9.jpg|560]]
+![[1256c1705ae446c7d8038d20d8a760e9.jpg|700]]
 ## Product orientation advantages
 
 The advantages of product orientation as an approach to marketing include:
@@ -16,7 +16,7 @@ The advantages of product orientation as an approach to marketing include:
 - By focusing on R&D, rather than market research, it is harder for competitors to copy the products created by the firm. In particular, patenting the technology can also give the firm a competitive advantage.
 
 ---
-![[82c5a99e74640ba0be65791ffde5986a.jpg|560]]
+![[82c5a99e74640ba0be65791ffde5986a.jpg|700]]
 ## Product orientation disadvantages
 
 However, the disadvantages of product orientation as an approach to marketing include:
@@ -25,7 +25,7 @@ However, the disadvantages of product orientation as an approach to marketing in
 - Despite the need to invest a lot of money in research and development (R&D), there is no guarantee that customers will make the decision to buy the final product.
 
 ---
-![[0afc5696054cd99aec10640011c85d5d.jpg|560]]
+![[0afc5696054cd99aec10640011c85d5d.jpg|700]]
 ## Market share
 
 Market share refers to the sales revenue that an organization accounts for within a given market or industry. It is measured by expressing the firm's sales revenue as a percentage of the whole industry's sales revenue.

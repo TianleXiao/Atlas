@@ -1,4 +1,4 @@
-![[Pasted image 20261020093247.png|560]]
+![[Pasted image 20261020093247.png|700]]
 ## External Factors That Influence HR Planning — Demographic Change
 
 - Demographic change
@@ -18,7 +18,7 @@ Country | Men | Women
 - United States | 66 | 66
 
 ---
-![[Pasted image 20261020093304.png|560]]
+![[Pasted image 20261020093304.png|700]]
 ## External Factors That Influence HR Planning — Change in Labour Mobility
 
 - Change in labour mobility
@@ -29,7 +29,7 @@ Country | Men | Women
   - Some workers are immobile because they are highly specialized in their area of expertise, as they find it difficult to seek employment opportunities in other industries.
 
 ---
-![[Pasted image 20261020093320.png|560]]
+![[Pasted image 20261020093320.png|700]]
 ## External Factors That Influence HR Planning — Geographical Mobility
 
 - Change in labour mobility
@@ -40,7 +40,7 @@ Country | Men | Women
   - Language and cultural differences tend to limit international mobility.
 
 ---
-![[Pasted image 20261020093342.png|560]]
+![[Pasted image 20261020093342.png|700]]
 ## External Factors That Influence HR Planning — Immigration
 
 - Immigration

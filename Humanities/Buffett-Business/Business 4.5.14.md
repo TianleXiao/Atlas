@@ -1,4 +1,4 @@
-![[24cb1c9bcc981ff8559bfcec5728e7e4.jpg|560]]
+![[24cb1c9bcc981ff8559bfcec5728e7e4.jpg|700]]
 ## Television Advertising
 
 **Advantages—**
@@ -9,7 +9,7 @@
 - therefore, marketers must try to get their message across in a very short timeframe, usually within 30 seconds.
 
 ---
-![[183fbf3e9e5e53b792392353de3c964e.jpg|560]]
+![[183fbf3e9e5e53b792392353de3c964e.jpg|700]]
 ## Radio Advertising
 
 **Advantages—**
@@ -20,7 +20,7 @@ Radio advertising can only communicate audio messages, i.e. there is no visual i
 Audiences have lower attention levels compared with TV advertisements.
 
 ---
-![[d104416fcca540c528a4431bf6e937ae.jpg|560]]
+![[d104416fcca540c528a4431bf6e937ae.jpg|700]]
 ## Cinemas
 
 **Advantages—**
@@ -32,7 +32,7 @@ Marketers have a captured audience/viewers that can hardly ignore or switch off 
 The main drawback is its limited audience size compared with that of radio listeners and television viewers.
 
 ---
-![[6cb21386f57348b4acfb387af5929c9a.jpg|560]]
+![[6cb21386f57348b4acfb387af5929c9a.jpg|700]]
 ## Magazines
 
 **Advantages—**

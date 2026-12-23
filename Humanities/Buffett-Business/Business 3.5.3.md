@@ -39,7 +39,7 @@ Company Y: $2 million/$10 million × 100 = 20.0%
 → Company Y is therefore more profitable.
 
 ---
-![[02277c3ebd50191aa94e1b571a0efd43.jpg|560]]
+![[02277c3ebd50191aa94e1b571a0efd43.jpg|700]]
 ## Ratio analysis
 
 A method of quantifying a company's liquidity, operational efficiency, and profitability to evaluate its performance over time and relative to its peers.

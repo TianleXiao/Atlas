@@ -1,4 +1,4 @@
-![[20261216_103749.jpg|560]]
+![[20261216_103749.jpg|700]]
 ## Importance of Location
 
 Location refers to the geographical position of a business.
@@ -9,7 +9,7 @@ Location refers to the geographical position of a business.
 E.g. A well-positioned high-street shop will have the potential for high sales, but will have higher rental charges than a similar-sized shop out of town.
 
 ---
-![[20261216_104854.jpg|560]]
+![[20261216_104854.jpg|700]]
 ## Reasons for a Specific Location of Production
 
 - Cost and availability of land: Higher rents in busy urban areas can lead to higher prices for goods and services, potentially deterring customers and some businesses.
@@ -17,7 +17,7 @@ E.g. A well-positioned high-street shop will have the potential for high sales, 
 - Nearness to markets: Proximity to customers, whether domestic or international, reduces transportation costs and increases convenience for businesses such as retailers, hair salons, and fresh produce suppliers. Megacities can offer significant opportunities due to dense populations.
 
 ---
-![[20261216_110750.jpg|560]]
+![[20261216_110750.jpg|700]]
 ## Reasons for a Specific Location of Production (2)
 
 - Local infrastructure: includes transportation, communication networks, and social services like education and healthcare. It facilitates business operations and contributes to economic development.
@@ -26,7 +26,7 @@ E.g. A well-positioned high-street shop will have the potential for high sales, 
 - Strategic reasons: MNCs may establish operations overseas to circumvent trade barriers and protectionist measures.
 
 ---
-![[20261216_111946.jpg|560]]
+![[20261216_111946.jpg|700]]
 ## Reasons for a Specific Location of Production (3)
 
 - Bulk-gaining industries: These industries produce goods that weigh more after production, necessitating proximity to customers to reduce transportation costs. Examples include large furniture items and canned beverages.

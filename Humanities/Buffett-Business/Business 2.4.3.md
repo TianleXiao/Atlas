@@ -1,4 +1,4 @@
-![[b6e79adc280f125f53fbe8000c9bc0ea.jpg|560]]
+![[b6e79adc280f125f53fbe8000c9bc0ea.jpg|700]]
 ## Maslow's Hierarchy & Business Application (1)
 
 - Physiological needs--the amount of money workers earn determines the extent to which they are able to meet these basic needs.
@@ -6,7 +6,7 @@
 - Social needs (or love and belonging needs)--Business applications of social needs include opportunities to work in teams, and compliance with antidiscrimination laws (which help to promote a sense of worth and belonging at work).
 
 ---
-![[69b126ab7d748267344697dc31aa1f90.jpg|560]]
+![[69b126ab7d748267344697dc31aa1f90.jpg|700]]
 ## Maslow's Hierarchy & Business Application (2)
 
 Esteem needs (or ego needs)—
@@ -16,7 +16,7 @@ Internal esteem needs indicate that people need to feel good about themselves. E
 - Training and development opportunities suggest that the organization values its people.
 
 ---
-![[5f9ad3d2856aef54cd426d0557556aa3.jpg|560]]
+![[5f9ad3d2856aef54cd426d0557556aa3.jpg|700]]
 ## Maslow's Hierarchy & Business Application (3)
 
 Self-actualization refers to the forces that drive people to become the best that they can be.
@@ -24,7 +24,7 @@ Self-actualization refers to the forces that drive people to become the best tha
 - Maslow argued that people who achieve self-actualization are democratic in their outlook because to reach self-fulfillment, a person must have the freedom over what they do to exploit their talents and in a way that only they know best.
 
 ---
-![[6a7dcc21ea774700b77184411df9605d.jpg|560]]
+![[6a7dcc21ea774700b77184411df9605d.jpg|700]]
 ## Limitations of Maslow's Theory of Motivation
 
 - Difficult to identify how much of each need has been met and which level each worker is on.

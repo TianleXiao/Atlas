@@ -1,4 +1,4 @@
-![[f3697ca50650431fce4a7471d40e2879.jpg|560]]
+![[f3697ca50650431fce4a7471d40e2879.jpg|700]]
 ## Leadership Styles: Democratic
 
 - Democratic leadership style is suitable –
@@ -14,7 +14,7 @@ Disadvantages:
 - Some issues might be too sensitive (layoff labour) or too secret (new product development)
 
 ---
-![[3ee53bda5d9d6c274cb989a50b34cef2.jpg|560]]
+![[3ee53bda5d9d6c274cb989a50b34cef2.jpg|700]]
 ## Leadership Styles: Laissez-Faire
 
 The term 'laissez-faire' is French for 'let go' or 'let them be' (let them be).
@@ -24,7 +24,7 @@ The term 'laissez-faire' is French for 'let go' or 'let them be' (let them be).
 - Do it anyway what you feel is right!!
 
 ---
-![[da27021b3a324708af047d978ae8147d.jpg|560]]
+![[da27021b3a324708af047d978ae8147d.jpg|700]]
 ## Leadership Styles: Situational
 
 Sports coaches often use situational leadership during competitive games.
@@ -38,7 +38,7 @@ Disadvantages:
 - Most leaders have a preferred or natural leadership style, so changing or adopting a different style can be difficult for them.
 
 ---
-![[0d90e431894d94b39f05d8cd2a0b701b.jpg|560]]
+![[0d90e431894d94b39f05d8cd2a0b701b.jpg|700]]
 ## Effective Leadership Style
 
 Whether a leadership style will be effective will depend on several factors such as:

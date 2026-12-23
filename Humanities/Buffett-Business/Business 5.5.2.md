@@ -1,4 +1,4 @@
-![[efa6b0503d69832f6e3606f2cac1a875.png|560]]
+![[efa6b0503d69832f6e3606f2cac1a875.png|700]]
 ## Unit Contribution (or Contribution per Unit)
 
 Unit contribution (or contribution per unit) is important to understanding break-even analysis. The difference between a firm's selling price (P) and its average variable cost (AVC) is known as the unit contribution. It represents the amount of money earned from each unit of the product sold to customers, which contributes towards paying the firm's fixed costs.
@@ -12,7 +12,7 @@ where $P$ = selling price and $AVC$ = average variable cost.
 - To pay the weekly rent of £200, the market stall vendor needs to sell 250 oysters: £0.80 × 250 = £200.
 
 ---
-![[20261222_094739.jpg|560]]
+![[20261222_094739.jpg|700]]
 ## Unit Contribution vs Total Contribution
 
 The positive difference between a firm's selling price and its average variable cost is used to pay (or contribute to) its fixed costs. Hence, break-even occurs when a firm's total contribution equals its total fixed costs.
@@ -33,7 +33,7 @@ Contribution is not the same as value added, although the two terms are often co
 - **Value added per unit** = Price − Average total cost (P − ATC). It considers both variable and fixed costs of production.
 
 ---
-![[Pasted image 20261222095330.png|560]]
+![[Pasted image 20261222095330.png|700]]
 ## The Margin of Safety
 
 - The **margin of safety (MOS)**, or safety margin, is the numerical difference between how much the business sells and its break-even quantity (BEQ).
@@ -45,7 +45,7 @@ Contribution is not the same as value added, although the two terms are often co
 On the chart, TR intersects TC at the BEP of 250 oysters (£312.50). At a sales volume of 330 oysters, the margin of safety is the gap between BEQ (250) and actual sales (330). Sales beyond the BEP generate profit; sales below it generate loss.
 
 ---
-![[20261222_095715.jpg|560]]
+![[20261222_095715.jpg|700]]
 ## Target Profit & Target Profit Output
 
 **Target profit** is the amount (value) of profit that a firm aims to earn within a given time period. The target profit for each level of output can be seen in a break-even chart by comparing the total cost and total revenue lines.
@@ -61,7 +61,7 @@ $$\text{Target profit} = \text{Total revenue} - \text{Total costs}$$
 $$\text{Target profit quantity} = \frac{\text{Fixed cost} + \text{Target profit}}{\text{Price} - \text{Average variable cost}}$$
 
 ---
-![[ab4cd4dc3755b1f0a5b799977b57b227.jpg|560]]
+![[ab4cd4dc3755b1f0a5b799977b57b227.jpg|700]]
 ## Exam Practice 5.5.1
 
 The fixed costs of a business are \$21,000 per year. The variable costs per customer are \$100. The average price per customer is \$240. The business expects to have 200 customers in its first year of trading.

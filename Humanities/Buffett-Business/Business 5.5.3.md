@@ -1,4 +1,4 @@
-![[Pasted image 20261223104956.png|560]]
+![[Pasted image 20261223104956.png|700]]
 ## Target Price
 
 **Target price** is the amount customers need to pay per unit in order for the firm to break even or to reach a particular target profit.
@@ -16,7 +16,7 @@ To calculate a target price beyond break-even:
 $$\text{Target price} = \frac{\text{Target profit} + \text{Total cost}}{\text{Quantity of output}}$$
 
 ---
-![[20261223_105019.jpg|560]]
+![[20261223_105019.jpg|700]]
 ## Worked Example: Target Profit Output
 
 A restaurant sells dinner meals at an average price of \$26. The average variable cost (AVC) of each dinner meal is \$12. The restaurant's total fixed costs (TFC) are \$3,500 per week. The business wants to earn a target profit of \$5,600 per week.
@@ -32,7 +32,7 @@ $$\text{Target profit quantity} = \frac{\text{Fixed costs} + \text{Target profit
 **Answer:** 650 meals per week.
 
 ---
-![[20261223_111247.jpg|560]]
+![[20261223_111247.jpg|700]]
 ## Changes in Price and Costs
 
 An increase in the selling price reduces a firm's break-even level of output. Diagrammatically, the higher price results in a greater gradient of the total revenue line (from TR1 to TR2). This reduces the break-even quantity from BEQ1 to BEQ2.
@@ -49,7 +49,7 @@ An increase in the selling price reduces a firm's break-even level of output. Di
 3. Increases in fixed costs shift the total cost line upward, and vice versa.
 
 ---
-![[20261223_111951.jpg|560]]
+![[20261223_111951.jpg|700]]
 ## Limitations of Break-Even Analysis
 
 The limitations of break-even analysis as a decision-making tool include:

@@ -1,4 +1,4 @@
-![[Pasted image 20261016152424.png|560]]
+![[Pasted image 20261016152424.png|700]]
 ## P For Processes
 
 - Processes – the importance of delivery processes in the marketing of a service.
@@ -13,7 +13,7 @@
 - Queueing systems and waiting times.
 
 ---
-![[Pasted image 20261016152440.png|560]]
+![[Pasted image 20261016152440.png|700]]
 ## P For Physical Evidence
 
 - Physical evidence – the importance of tangible physical evidence in marketing a service.
@@ -27,7 +27,7 @@
 - Presentation of staff, such as uniforms and business attire
 
 ---
-![[Pasted image 20261016152454.png|560]]
+![[Pasted image 20261016152454.png|700]]
 ## P For Physical Evidence (Examples)
 
 - Students choosing a university for higher education will be interested in the physical environment as well as the quality of the courses on offer. For example, students (the customers) will be concerned about the quality of their accommodation and learning environment (such as learning spaces on campus and other on-site facilities).
@@ -36,7 +36,7 @@
 - This can have a direct impact on their level of productivity and motivation.
 
 ---
-![[Pasted image 20261016152508.png|560]]
+![[Pasted image 20261016152508.png|700]]
 ## Appropriate Marketing Mixes
 
 An effective marketing mix, be it the traditional 4 Ps for the marketing of goods or the 7 Ps for the marketing of services, helps to ensure that a business meets the needs of its customers. Getting the marketing mix right requires an integrated approach, i.e., all elements of the 7 Ps are complementary (work together) and consistent (reinforce each other).

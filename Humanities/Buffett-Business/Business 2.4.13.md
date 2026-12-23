@@ -1,4 +1,4 @@
-![[20261125_110021.jpg|560]]
+![[20261125_110021.jpg|700]]
 ## Induction Training: Benefits and Limitations
 
 | Benefits | Limitations |
@@ -8,7 +8,7 @@
 | New staff are more likely to perform tasks effectively from the start. | New employees may suffer from information overload. |
 
 ---
-![[20261125_110154.jpg|560]]
+![[20261125_110154.jpg|700]]
 ## On-the-Job Training
 
 **On-the-job training** is training carried out while the employee is at the workplace.
@@ -16,7 +16,7 @@
 It involves **learning by doing** — employees develop skills while performing real tasks in their normal working environment.
 
 ---
-![[20261125_110514.jpg|560]]
+![[20261125_110514.jpg|700]]
 ## On-the-Job Training: Benefits and Limitations
 
 | Benefits | Limitations |

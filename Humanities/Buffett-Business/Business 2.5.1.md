@@ -1,4 +1,4 @@
-![[20261125_112854.jpg|560]]
+![[20261125_112854.jpg|700]]
 ## Elements of Organizational Culture
 
 **Organizational culture** is reflected in the values, attitudes and beliefs of a business's employees and in "the way things are done around here".
@@ -10,7 +10,7 @@
 | **Leadership styles** | The way the organisation is led is a major element of its culture. |
 
 ---
-![[20261125_113212.jpg|560]]
+![[20261125_113212.jpg|700]]
 ## Importance of a Strong and Cohesive Organizational Culture
 
 - Creates a sense of belonging and security because staff feel part of the organisation. This supports teamwork and raises motivation.

@@ -1,4 +1,4 @@
-![[20261125_102438.jpg|560]]
+![[20261125_102438.jpg|700]]
 ## Employee Share Ownership Scheme (ESOP)
 
 **ESOP:** a financial payment system that gives workers shares in the company they work for.
@@ -16,7 +16,7 @@
 | **Recognition and reward:** shares provide tangible recognition of employee value and loyalty and act as a performance-based reward. | **Dilution:** ownership is spread among a larger pool of shareholders. |
 
 ---
-![[20261125_103226.jpg|560]]
+![[20261125_103226.jpg|700]]
 ## Non-Financial Methods: Empowerment, Delegation and Purpose
 
 | Method | Meaning | Link to motivation |
@@ -28,7 +28,7 @@
 > **Key point:** Many studies suggest that senior managers with satisfactory salaries need more than financial rewards to sustain motivation.
 
 ---
-![[20261125_103523.jpg|560]]
+![[20261125_103523.jpg|700]]
 ## Non-Financial Methods: Teamwork
 
 **Teamwork** refers to the combined efforts of a group of workers to achieve an organisational goal.
@@ -42,7 +42,7 @@
 - Better-motivated staff increase productivity and reduce labour turnover, helping to reduce business costs.
 
 ---
-![[20261125_103659.jpg|560]]
+![[20261125_103659.jpg|700]]
 ## Examples of Teamwork
 
 | Example | What it involves |

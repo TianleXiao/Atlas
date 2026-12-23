@@ -1,4 +1,4 @@
-![[Pasted image 20261207135901.png|560]]
+![[Pasted image 20261207135901.png|700]]
 ## Employee Approaches to Conflict (2)
 
 **Work-to-rule:** employees do the absolute minimum required by the rules set by the employer.
@@ -9,7 +9,7 @@
 **Overtime ban:** a directive from the labour union telling members not to work overtime beyond their contracted hours.
 
 ---
-![[20261207_140306.jpg|560]]
+![[20261207_140306.jpg|700]]
 ## Strike Action
 
 **Strike action** is the collective refusal of employees to work. It is usually the result of major industrial unrest, such as widespread pay disputes or serious grievances.
@@ -18,7 +18,7 @@
 - The union usually votes on strike action beforehand and then notifies management of its intention.
 
 ---
-![[20261208_094059.jpg|560]]
+![[20261208_094059.jpg|700]]
 ## Employer Approaches to Conflict
 
 | Method | Meaning | Key points |
@@ -27,7 +27,7 @@
 | **Closure** | The employer temporarily closes the business in response to extreme industrial action, such as a strike. | An extreme measure and a last resort, used when other approaches are exhausted and unions reject the employer's final offer. |
 
 ---
-![[20261208_095323.jpg|560]]
+![[20261208_095323.jpg|700]]
 ## Bargaining Strengths
 
 The bargaining strength of employers and employee representatives depends on several factors:

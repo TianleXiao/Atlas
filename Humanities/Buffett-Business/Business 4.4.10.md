@@ -1,4 +1,4 @@
-![[a22d9bbe77edd7ba8f55362fcbe46a02.jpg|560]]
+![[a22d9bbe77edd7ba8f55362fcbe46a02.jpg|700]]
 ## Random sampling
 
 As the name suggests, researchers using random sampling select anyone in the population for market research. It is based on an arbitrary method, allowing all respondents the same equal chance of being selected.
@@ -6,7 +6,7 @@ To avoid or minimise potential bias, a variation is to use a systematic method, 
 For example, if a sample of 20 employees are needed to gather some feedback, then a list of all workers could be entered into a random name generator, with the first 20 names listed being selected for interviews to determine their opinions on work-related matters.
 
 ---
-![[ee4210321f3f8fc323b9435842ed4013.jpg|560]]
+![[ee4210321f3f8fc323b9435842ed4013.jpg|700]]
 ## Random sampling advantages
 
 - Results are, in theory, random as everyone in the population has an equal chance of being selected for research.
@@ -14,7 +14,7 @@ For example, if a sample of 20 employees are needed to gather some feedback, the
 - It is a quick and simple method of sampling, particularly if research participants are freely available.
 
 ---
-![[5b2e923b97cce27bef1c001a5693f19f.jpg|560]]
+![[5b2e923b97cce27bef1c001a5693f19f.jpg|700]]
 ## Random sampling disadvantages
 
 - Random sampling only tends to work well if members of a population are likely to have similar views or characteristics.
@@ -22,7 +22,7 @@ For example, if a sample of 20 employees are needed to gather some feedback, the
 - The sample needs to be large enough to generate results consistent with the opinions and views of the target population, but this can be time consuming and costly to implement.
 
 ---
-![[a0048765c7380cec509f775ae1b31f0d.jpg|560]]
+![[a0048765c7380cec509f775ae1b31f0d.jpg|700]]
 ## Convenience sampling
 
 Convenience sampling refers to the practice of using people that are within easy reach, in an unplanned way, to conduct market research. The sample is simply made up of whoever is willing to participate in the research.

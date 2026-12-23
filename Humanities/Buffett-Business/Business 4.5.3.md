@@ -1,7 +1,7 @@
 ## The relationship between the plc and the marketing mix
 
 ---
-![[799f25326c71278a6c990d4ed5c7a7c0.jpg|560]]
+![[799f25326c71278a6c990d4ed5c7a7c0.jpg|700]]
 ## Growth
 
 - Sales revenue increases as marketing efforts make the product and brand known to the market. The rising star is likely to be earning profit.
@@ -14,7 +14,7 @@
 ## The relationship between the plc and the marketing mix
 
 ---
-![[1a8dc2781f504eeac2ec4d557fb50b52.jpg|560]]
+![[1a8dc2781f504eeac2ec4d557fb50b52.jpg|700]]
 ## Maturity
 
 - The marketing mix focuses on keeping the product as a cash cow for as long as possible in order to maximize and stabilize profits.
@@ -27,7 +27,7 @@
 ## The relationship between the plc and the marketing mix
 
 ---
-![[32ff61287709ed5cd8dd96cdcf0e18fc.jpg|560]]
+![[32ff61287709ed5cd8dd96cdcf0e18fc.jpg|700]]
 ## Decline
 
 - Customers have lost interest in the product at this stage of its life cycle with products eventually becoming dogs (products with low market share in declining markets).
@@ -37,7 +37,7 @@
 - Divestment is likely to occur at some point during this stage as profits drop (even financial losses). Cash flow is likely to become negative.
 
 ---
-![[5bd34a896fece4e4ac5ce90ea971b52f.jpg|560]]
+![[5bd34a896fece4e4ac5ce90ea971b52f.jpg|700]]
 ## Extension strategies
 
 Extension strategies are marketing approaches used to lengthen the product life cycle.

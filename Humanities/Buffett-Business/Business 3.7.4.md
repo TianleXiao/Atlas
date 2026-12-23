@@ -1,4 +1,4 @@
-![[bd38fa3e5e1ad45201a8982f62f6e16d.jpg|560]]
+![[bd38fa3e5e1ad45201a8982f62f6e16d.jpg|700]]
 ## Amending cash flow forecasts
 
 Changes in a business's circumstances can have a substantial effect on a business's cash-flow forecast and it may have to be amended as a consequence. A cash-flow forecast may need amending for two main reasons:
@@ -6,7 +6,7 @@ Changes in a business's circumstances can have a substantial effect on a busines
 - Outflows are different from the forecast: It is common for a business to experience higher outflows than forecast or for outflows to take place earlier than expected.
 
 ---
-![[Pasted image 20260410111553.png|560]]
+![[Pasted image 20260410111553.png|700]]
 
 ![[5040bf1b2c0d4de0b1fd579537362396.jpg|691]]
 ## Investment, profit and cash flow
@@ -17,7 +17,7 @@ Changes in a business's circumstances can have a substantial effect on a busines
 - The challenge for managers is to strike the right balance between capital and revenue expenditure. This will largely depend on the business objectives of the organization (such as growth or profit).
 
 ---
-![[c07249bbe914e4bc7affea6d8cdd9317.jpg|560]]
+![[c07249bbe914e4bc7affea6d8cdd9317.jpg|700]]
 ## Causes of cash flow problems
 
 Cash flow problems arise when an organization has insufficient funds to run its business, i.e. when net cash flow is negative. Examples of causes of cash flow problems include:

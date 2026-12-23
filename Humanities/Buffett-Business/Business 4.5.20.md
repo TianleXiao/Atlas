@@ -1,4 +1,4 @@
-![[Pasted image 20261016151618.png|560]]
+![[Pasted image 20261016151618.png|700]]
 ## Atl-Btl-Ttl
 
 **Above the Line**
@@ -20,7 +20,7 @@
 - The effect on sales can be measured immediately
 
 ---
-![[Pasted image 20261016151645.png|560]]
+![[Pasted image 20261016151645.png|700]]
 ## Social Media Marketing (Smm)
 
 "If you do build a great experience, customers tell each other about that. Word of mouth is very powerful."
@@ -48,7 +48,7 @@ Online Advertising
 Pyramid labels (bottom to top): IYP Saturation, ARM, Lead-Gen Website, SEO, Paid Traffic, Affiliates, Social
 
 ---
-![[Pasted image 20261016151702.png|560]]
+![[Pasted image 20261016151702.png|700]]
 ## Social Media Marketing (Smm)
 
 - SMM enables users to use social media platforms to directly promote their goods and services. It is often considered as a 'one to many' method of online communication and promotion, with the user owning the content (even if others can respond with 'likes' or personal comments).
@@ -57,7 +57,7 @@ Pyramid labels (bottom to top): IYP Saturation, ARM, Lead-Gen Website, SEO, Paid
   - The changing technologies have therefore provided people and businesses with a potentially wide-reaching yet cost-effective method of promotion.
 
 ---
-![[Pasted image 20261016151723.png|560]]
+![[Pasted image 20261016151723.png|700]]
 ## Smm Viral Marketing
 
 Viral marketing is the creative use of social media sites to increase brand awareness or sell products.

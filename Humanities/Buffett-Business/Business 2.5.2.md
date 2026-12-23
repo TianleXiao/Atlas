@@ -1,4 +1,4 @@
-![[20261125_113437.jpg|560]]
+![[20261125_113437.jpg|700]]
 ## Types of Organizational Culture: Charles Handy's Gods of Management
 
 Charles Handy's **Gods of Management** (*The Changing Work of Organizations*, 1978) uses Greek gods to describe four organisational cultures: **power, role, task and person**.
@@ -11,7 +11,7 @@ Charles Handy's **Gods of Management** (*The Changing Work of Organizations*, 19
 | Dionysus | Person culture |
 
 ---
-![[20261130_134157.jpg|560]]
+![[20261130_134157.jpg|700]]
 ## Zeus: Power/Club Culture
 
 A **power culture** exists when a dominant individual or group seeks absolute control over employees. Leaders are autocratic.
@@ -30,7 +30,7 @@ A **power culture** exists when a dominant individual or group seeks absolute co
 **Examples:** investment banks.
 
 ---
-![[20261130_135715.jpg|560]]
+![[20261130_135715.jpg|700]]
 ## Athena: Task Culture
 
 A **task culture** exists in organisations focused on getting results from work. Individuals and teams are empowered and have some discretion over their responsibilities.
