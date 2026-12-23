@@ -4,19 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "b6913e627ef0c518",
+        "id": "c1581dab4da0621a",
         "type": "tabs",
         "children": [
           {
-            "id": "ef8f2da204015af9",
+            "id": "8b3bdcb37b284bb4",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Humanities/Buffett-Business/Assets/break-even.excalidraw"
+                "file": "Humanities/Buffett-Business/Business 5.5.2.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "excalidraw-icon",
-              "title": "break-even"
+              "icon": "lucide-file",
+              "title": "Business 5.5.2"
             }
           }
         ]
@@ -198,10 +203,11 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "ef8f2da204015af9",
+  "active": "8b3bdcb37b284bb4",
   "lastOpenFiles": [
-    "Humanities/Buffett-Business/Business 5.5.2.md",
+    "Humanities/Buffett-Business/Assets/break-even.excalidraw.md",
     "Humanities/Buffett-Business/Assets/break-even.excalidraw",
+    "Humanities/Buffett-Business/Business 5.5.2.md",
     "ab4cd4dc3755b1f0a5b799977b57b227.jpg",
     "20261222_095715.jpg",
     "Pasted image 20261222095330.png",
