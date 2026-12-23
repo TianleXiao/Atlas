@@ -46,12 +46,3 @@ $$\text{Profit} = TR - TC = 48,000 - 41,000 = \$7,000$$
 | $150$ | $21,000$ | $36,000$ | $36,000$ |
 | $200$ | $21,000$ | $41,000$ | $48,000$ |
 
-```mermaid
-xychart-beta
-    title "Break-Even Chart"
-    x-axis "Output (Number of Customers)" [0, 50, 100, 150, 200]
-    y-axis "Costs and Revenue ($)" 0 --> 50000
-    line "Total Revenue (TR)" [0, 12000, 24000, 36000, 48000]
-    line "Total Costs (TC)" [21000, 26000, 31000, 36000, 41000]
-    line "Fixed Costs (FC)" [21000, 21000, 21000, 21000, 21000]
-```

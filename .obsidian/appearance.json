@@ -1,4 +1,5 @@
 {
   "enabledCssSnippets": [],
-  "showRibbon": true
+  "showRibbon": true,
+  "theme": "moonstone"
 }
