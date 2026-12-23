@@ -67,9 +67,9 @@ Variable Cost (AVC) is the variable cost per unit of output.
 $$ATC = AVC + AFC$$
 
 ---
-![[a17c80f6a51d5abd70a3ef07594b81ba.jpg|115]]
+![[a17c80f6a51d5abd70a3ef07594b81ba.jpg|600]]
 
-![[f5c22e68662df89f805c1f57664ef706.png|264]]
+![[f5c22e68662df89f805c1f57664ef706.png|600]]
 ## Total Costs
 
 + **Total Costs (TC) = Total Fixed Costs (TFC) + Total Variable Costs (TVC)**
